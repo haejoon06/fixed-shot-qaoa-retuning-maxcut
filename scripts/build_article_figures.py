@@ -47,7 +47,7 @@ def _mx_edge(
     src: str,
     dst: str,
     label: str = "",
-    style: str = "edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Times New Roman;fontSize=11;",
+    style: str = "edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;",
 ) -> str:
     esc = sax.escape(label, {'"': "&quot;"})
     return (
@@ -74,130 +74,186 @@ def _wrap_drawio(name: str, width: int, height: int, cells: list[str]) -> str:
 
 
 def build_drawio_fig1() -> Path:
-    """Fig 1: End-to-End Experimental Architecture & Preregistered Workflow."""
-    box_hdr = "rounded=1;whiteSpace=wrap;html=1;fillColor=#E2E8F0;strokeColor=#334155;strokeWidth=1.6;fontFamily=Times New Roman;fontSize=12;fontStyle=1;fontColor=#0F172A;"
-    box_blue = "rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1D4ED8;strokeWidth=1.4;fontFamily=Times New Roman;fontSize=11;fontColor=#0F172A;"
-    box_teal = "rounded=1;whiteSpace=wrap;html=1;fillColor=#F0FDFA;strokeColor=#0F766E;strokeWidth=1.4;fontFamily=Times New Roman;fontSize=11;fontColor=#0F172A;"
-    box_amber = "rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#B45309;strokeWidth=1.4;fontFamily=Times New Roman;fontSize=11;fontColor=#0F172A;"
-    box_slate = "rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#475569;strokeWidth=1.4;fontFamily=Times New Roman;fontSize=11;fontColor=#0F172A;"
-    lane = "rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1.2;dashed=1;verticalAlign=top;fontFamily=Times New Roman;fontSize=12;fontStyle=1;fontColor=#334155;"
+    """Fig 1: End-to-End Experimental Architecture (4 uniform grid-aligned stage columns)."""
+    base_card = "rounded=1;arcSize=8;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10.5;fontColor=#0F172A;spacingLeft=8;spacingRight=8;spacingTop=4;spacingBottom=4;"
+    box_blue = f"{base_card}fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=1.4;"
+    box_teal = f"{base_card}fillColor=#F0FDFA;strokeColor=#0D9488;strokeWidth=1.4;"
+    box_amber = f"{base_card}fillColor=#FFFBEB;strokeColor=#D97706;strokeWidth=1.4;"
+    box_green = f"{base_card}fillColor=#F0FDF4;strokeColor=#16A34A;strokeWidth=1.4;"
+    box_slate = f"{base_card}fillColor=#F8FAFC;strokeColor=#64748B;strokeWidth=1.3;"
 
+    lane_bg = "rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1.2;dashed=1;dashPattern=5 4;"
+    hdr_base = "rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11.5;fontStyle=1;fontColor=#FFFFFF;strokeWidth=0;"
+    hdr1 = f"{hdr_base}fillColor=#1E3A8A;"
+    hdr2 = f"{hdr_base}fillColor=#0F766E;"
+    hdr3 = f"{hdr_base}fillColor=#B45309;"
+    hdr4 = f"{hdr_base}fillColor=#166534;"
+
+    # 4 columns: lane_x in (14, 282, 550, 818), lane_w=240, gutter=28; card_x = lane_x + 8, card_w = 224
+    # Uniform rows across all columns: hdr y=14 h=38 | R1 y=68 h=102 | R2 y=198 h=102 | R3 y=328 h=102 | R4 y=458 h=76
     cells = [
-        # Title banner
-        _mx_cell("title", "Preregistered Fixed-Shot QAOA Retuning Architecture (Zero Data Leakage & Atomic Checkpointing)", 20, 15, 1080, 34, box_hdr),
+        # Lane backdrops
+        _mx_cell("lane1", "", 14, 14, 240, 534, lane_bg),
+        _mx_cell("lane2", "", 282, 14, 240, 534, lane_bg),
+        _mx_cell("lane3", "", 550, 14, 240, 534, lane_bg),
+        _mx_cell("lane4", "", 818, 14, 240, 534, lane_bg),
 
-        # Column 1: Graphs & Shifts
-        _mx_cell("lane1", "1. Split-Isolated Graph & Shift Ensembles", 20, 65, 250, 445, lane),
-        _mx_cell("g1", "3-Regular Connected Topologies\nn ∈ {12, 16, 20}, p ∈ {1, 2}\nWL + Exact Isomorphism Deduplication", 35, 105, 220, 75, box_blue),
-        _mx_cell("g2", "Train & Validation Splits (Source Only)\nSource: w_ij ~ Uniform{1, 2, 3, 4, 5}\n(Mean = 3.0, RMS = 3.32, CV ≈ 0.43)", 35, 200, 220, 75, box_blue),
-        _mx_cell("g3", "Locked Unseen Test Topologies (60 Pairs)\n1) source  2) target_shift {1, 9}\n3) heavy_tail_shift {0.5, 25.5}\n4) scale_and_heavy_shift exp(N(1.5, 1.1))", 35, 295, 220, 95, box_amber),
-        _mx_cell("g4", "Separate Exact MaxCut Table\n2^(n-1) Reduced Enumeration (Numba)\nStores C_G* and Degeneracy k (Unseen by Policies)", 35, 410, 220, 80, box_slate),
+        # Stage headers
+        _mx_cell("h1", "1. Graph &amp; Shift Ensembles", 14, 14, 240, 38, hdr1),
+        _mx_cell("h2", "2. Scaling &amp; Validation Lock", 282, 14, 240, 38, hdr2),
+        _mx_cell("h3", "3. Hybrid GPU + CPU Executor", 550, 14, 240, 38, hdr3),
+        _mx_cell("h4", "4. Post-Hoc Oracle &amp; Audit", 818, 14, 240, 38, hdr4),
 
-        # Column 2: Scaling & Validation Lock
-        _mx_cell("lane2", "2. Scaling & Source Validation Lock", 290, 65, 255, 445, lane),
-        _mx_cell("s1", "Three Cost-Operator Scaling Modes\n• none: H_C = C_G\n• mean: H_C = C_G / mean(w)\n• rms (Shaydulin): H_C = C_G / rms(w)", 305, 105, 225, 95, box_teal),
-        _mx_cell("s2", "Train Bank Calibration (CUDA)\nShared Transfer Angles (γ*, β*)\nLinear Ramp Baseline + ±0.1 rad Probe", 305, 220, 225, 80, box_teal),
-        _mx_cell("s3", "Validation Sweep & Config Lock\nSelects Best Fixed (A vs B), Optimizer,\nProbe Threshold τ ∈ {0,1,2}, CV Threshold\nSHA-256 Locked Before Test Opening", 305, 320, 225, 100, box_teal),
-        _mx_cell("s4", "Literature Parity Cross-Checks\nQiskit Statevector (max diff 4.3e-18)\nHao et al. (2025) & Shaydulin (2023)", 305, 435, 225, 60, box_slate),
+        # Stage 1 cards (x=22, w=224)
+        _mx_cell("g1", "<b>Connected 3-Regular Graphs</b><br/><i>n</i> ∈ {12, 16, 20}, depth <i>p</i> ∈ {1, 2}<br/>WL hash + isomorphism deduplication", 22, 68, 224, 102, box_blue),
+        _mx_cell("g2", "<b>Train &amp; Validation (Source Only)</b><br/><i>w<sub>ij</sub></i> ~ Uniform{1, 2, 3, 4, 5}<br/>Mean = 3.0, RMS = 3.32, CV ≈ 0.43", 22, 198, 224, 102, box_blue),
+        _mx_cell("g3", "<b>Locked Test Shifts (60 Pairs)</b><br/>source {1..5} &amp; target {1, 9}<br/>heavy_tail {0.5, 25.5} &amp; lognormal", 22, 328, 224, 102, box_amber),
+        _mx_cell("g4", "<b>Isolated Exact Optima Table</b><br/>2<sup><i>n</i>−1</sup> enumeration (<i>C<sub>G</sub></i><sup>*</sup> &amp; degeneracy <i>k</i>)<br/>Hidden from all policies &amp; tuners", 22, 458, 224, 76, box_slate),
 
-        # Column 3: Hybrid Execution Engine
-        _mx_cell("lane3", "3. Hybrid Dual-GPU + CPU Executor", 565, 65, 265, 445, lane),
-        _mx_cell("e1", "Workstation Hardware Scheduler\n• n ≤ 12: 14 Threadripper CPU Workers\n• n = 16: 2× RTX 3080 Ti + 10 CPU Workers\n• n = 20: 2× RTX 3080 Ti (cuda:0, cuda:1)", 580, 105, 235, 95, box_blue),
-        _mx_cell("e2", "Strict ShotBuyer & RunLedger\nIsolated Blake2b Seeds (graph, rep, policy)\nEvery Shot Tracked (Σ shots = B)\nTracks Running Best Cut max_{t≤B} C_G(z_t)", 580, 220, 235, 95, box_amber),
-        _mx_cell("e3", "Crash-Resilient Atomic Checkpoints\nWrite JSON → fsync() → os.replace()\nOrphan .tmp Cleanup & Idempotent --resume\n(38,520+ Validated Runs Completed)", 580, 335, 235, 95, box_slate),
-        _mx_cell("e4", "Sensitivity & Noise Isolation\nB ∈ {256, 1024, 4096} & 2% Readout Flip\nStored Strictly Outside Primary Matrix", 580, 445, 235, 50, box_slate),
+        # Stage 2 cards (x=290, w=224)
+        _mx_cell("s1", "<b>Cost-Operator Weight Scaling</b><br/>• <i>none</i>: unscaled <i>w<sub>ij</sub></i><br/>• <i>mean</i>: <i>w<sub>ij</sub></i> / mean(<i>w</i>)<br/>• <i>rms</i>: <i>w<sub>ij</sub></i> / rms(<i>w</i>) (Shaydulin)", 290, 68, 224, 102, box_teal),
+        _mx_cell("s2", "<b>Source Angle Calibration</b><br/>Shared transfer bank (<i>γ</i><sup>*</sup>, <i>β</i><sup>*</sup>)<br/>Linear ramp &amp; ±0.1 rad probe step", 290, 198, 224, 102, box_teal),
+        _mx_cell("s3", "<b>Validation Sweep &amp; Hash Lock</b><br/>Selects fixed baseline, optimizer, <i>τ</i>, CV thr<br/>SHA-256 locked before test split opens", 290, 328, 224, 102, box_teal),
+        _mx_cell("s4", "<b>Solver Parity Cross-Check</b><br/>PyTorch vs. Qiskit diff ≤ 4.34 × 10<sup>−18</sup><br/>Shaydulin &amp; Hao literature checks", 290, 458, 224, 76, box_slate),
 
-        # Column 4: Post-Hoc Oracle & Audit
-        _mx_cell("lane4", "4. Post-Hoc Oracle & Audit", 850, 65, 250, 445, lane),
-        _mx_cell("a1", "Per-Graph Exact QAOA Oracle\n240 Test Graphs Optimized on Dual GPUs\nDecomposes Landscape Headroom vs\nFinite-Shot Tuning Tax", 865, 105, 220, 95, box_teal),
-        _mx_cell("a2", "Topology-Clustered Bootstrap\nAverage Within-Topology Replicates First\n10,000 Resamples Over 60 Topologies\n95% CI Half-Width ≤ 0.14 pp", 865, 220, 220, 95, box_blue),
-        _mx_cell("a3", "Saturation & Objective Diagnostics\nUniform Exact Bound 1 - (1 - k/2^(n-1))^B\nE[Cut] vs Best-of-B Tail Divergence\nAmortized Offline Cost (H = 1, 10, 100)", 865, 335, 220, 95, box_amber),
-        _mx_cell("a4", "Manuscript Outputs\nVerified Tables, SVG & 300 DPI Figures,\nReproducible Jupyter Notebooks", 865, 445, 220, 50, box_slate),
+        # Stage 3 cards (x=558, w=224)
+        _mx_cell("e1", "<b>Hybrid Hardware Scheduler</b><br/>• <i>n</i> ≤ 12: 14 Threadripper CPU workers<br/>• <i>n</i> = 16: 2× RTX 3080 Ti + 10 CPUs<br/>• <i>n</i> = 20: 2× RTX 3080 Ti (cuda:0, cuda:1)", 558, 68, 224, 102, box_blue),
+        _mx_cell("e2", "<b>Strict ShotBuyer &amp; RunLedger</b><br/>Blake2b seeds (graph, rep, policy)<br/>Enforces Σ shots = <i>B</i>; tracks running best", 558, 198, 224, 102, box_amber),
+        _mx_cell("e3", "<b>Atomic Checkpoint Persistence</b><br/>JSON → <i>fsync()</i> → <i>os.replace()</i><br/>38,520+ audited runs completed", 558, 328, 224, 102, box_slate),
+        _mx_cell("e4", "<b>Sensitivity &amp; Readout Matrix</b><br/><i>B</i> ∈ {256, 1,024, 4,096} &amp; 2% bit-flip<br/>Isolated from primary confirmation", 558, 458, 224, 76, box_slate),
 
-        # Flow arrows: clean intra-lane vertical + inter-lane horizontal (zero box crossings)
-        _mx_edge("v1a", "g1", "g2", style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#475569;strokeWidth=1.4;endArrow=block;endFill=1;"),
-        _mx_edge("v1b", "g2", "g3", style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#475569;strokeWidth=1.4;endArrow=block;endFill=1;"),
-        _mx_edge("v2a", "s1", "s2", style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#0F766E;strokeWidth=1.4;endArrow=block;endFill=1;"),
-        _mx_edge("v2b", "s2", "s3", style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#0F766E;strokeWidth=1.4;endArrow=block;endFill=1;"),
-        _mx_edge("v3a", "e1", "e2", style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#1D4ED8;strokeWidth=1.4;endArrow=block;endFill=1;"),
-        _mx_edge("v3b", "e2", "e3", style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#1D4ED8;strokeWidth=1.4;endArrow=block;endFill=1;"),
-        _mx_edge("v4a", "a1", "a2", style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#0F766E;strokeWidth=1.4;endArrow=block;endFill=1;"),
-        _mx_edge("v4b", "a2", "a3", style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#0F766E;strokeWidth=1.4;endArrow=block;endFill=1;"),
-        _mx_edge("l12", "lane1", "lane2", style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#0F172A;strokeWidth=2.0;endArrow=block;endFill=1;"),
-        _mx_edge("l23", "lane2", "lane3", style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#0F172A;strokeWidth=2.0;endArrow=block;endFill=1;"),
-        _mx_edge("l34", "lane3", "lane4", style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#0F172A;strokeWidth=2.0;endArrow=block;endFill=1;"),
+        # Stage 4 cards (x=826, w=224)
+        _mx_cell("a1", "<b>Exact Per-Graph QAOA Oracles</b><br/>240 depth-2 oracles on dual GPUs<br/>Splits headroom vs. finite-shot tax", 826, 68, 224, 102, box_green),
+        _mx_cell("a2", "<b>Topology-Clustered Bootstrap</b><br/>Averages 5 replicates per graph first<br/>10,000 resamples (CI half-width ≤ 0.14 pp)", 826, 198, 224, 102, box_blue),
+        _mx_cell("a3", "<b>Saturation &amp; Tail Diagnostics</b><br/>Exact uniform bound <i>P</i><sub>unif</sub> &amp; E[Cut] vs. best<br/>Amortized offline cost (<i>H</i> = 1, 10, 100)", 826, 328, 224, 102, box_amber),
+        _mx_cell("a4", "<b>Publication Artifacts</b><br/>ACM TQC paper, booktabs tables, 6 SVGs<br/>GitHub repo, 39 refs &amp; 6 notebooks", 826, 458, 224, 76, box_slate),
     ]
+
+    v_solid = "edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#475569;strokeWidth=1.5;endArrow=block;endFill=1;"
+    v_dashed = "edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#64748B;strokeWidth=1.3;dashed=1;dashPattern=4 3;endArrow=block;endFill=1;"
+    h_stage = "edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.455;entryX=0;entryY=0.455;strokeColor=#0F172A;strokeWidth=2.2;endArrow=block;endFill=1;"
+
+    for s, d in [("g1", "g2"), ("g2", "g3"), ("s1", "s2"), ("s2", "s3"), ("e1", "e2"), ("e2", "e3"), ("a1", "a2"), ("a2", "a3")]:
+        cells.append(_mx_edge(f"v_{s}_{d}", s, d, style=v_solid))
+    for s, d in [("g3", "g4"), ("s3", "s4"), ("e3", "e4"), ("a3", "a4")]:
+        cells.append(_mx_edge(f"vd_{s}_{d}", s, d, style=v_dashed))
+    for i, (s, d) in enumerate([("lane1", "lane2"), ("lane2", "lane3"), ("lane3", "lane4")], 1):
+        cells.append(_mx_edge(f"hl_{i}", s, d, style=h_stage))
+
     out_drawio = DRAWIO_DIR / "fig1_experimental_architecture.drawio"
-    out_drawio.write_text(_wrap_drawio("ExperimentalArchitecture", 1120, 530, cells), encoding="utf-8")
+    out_drawio.write_text(_wrap_drawio("ExperimentalArchitecture", 1072, 562, cells), encoding="utf-8")
     return out_drawio
 
 
 def build_drawio_fig2() -> Path:
-    """Fig 2: Fixed-Shot Policy & Budget Accounting Architecture (B = 1,024)."""
-    hdr = "rounded=1;whiteSpace=wrap;html=1;fillColor=#E2E8F0;strokeColor=#334155;strokeWidth=1.6;fontFamily=Times New Roman;fontSize=12;fontStyle=1;fontColor=#0F172A;"
-    label_box = "rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#475569;strokeWidth=1.3;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#0F172A;"
-    blk_probe = "rounded=0;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;strokeWidth=1.3;fontFamily=Times New Roman;fontSize=10.5;fontColor=#0F172A;"
-    blk_tune = "rounded=0;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#2563EB;strokeWidth=1.3;fontFamily=Times New Roman;fontSize=10.5;fontColor=#0F172A;"
-    blk_final = "rounded=0;whiteSpace=wrap;html=1;fillColor=#D1FAE5;strokeColor=#059669;strokeWidth=1.3;fontFamily=Times New Roman;fontSize=10.5;fontColor=#0F172A;"
-    blk_dec = "rhombus;whiteSpace=wrap;html=1;fillColor=#F3E8FF;strokeColor=#7C3AED;strokeWidth=1.3;fontFamily=Times New Roman;fontSize=10;fontColor=#0F172A;"
-    blk_ora = "rounded=0;whiteSpace=wrap;html=1;fillColor=#E0E7FF;strokeColor=#4338CA;strokeWidth=1.3;fontFamily=Times New Roman;fontSize=10.5;fontColor=#0F172A;"
-    blk_sink = "rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#0F172A;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#0F172A;"
+    """Fig 2: Fixed-Shot Policy & Budget Accounting Architecture (B = 1,024, clean parallel routing)."""
+    hdr_pill = "rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#0F172A;strokeColor=#0F172A;fontFamily=Helvetica;fontSize=12;fontStyle=1;fontColor=#FFFFFF;"
+    leg_base = "rounded=1;arcSize=18;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10;fontStyle=1;fontColor=#0F172A;strokeWidth=1.2;"
+    label_box = "rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#475569;strokeWidth=1.3;fontFamily=Helvetica;fontSize=10.5;fontColor=#0F172A;"
+
+    blk_base = "rounded=1;arcSize=6;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10.5;fontColor=#0F172A;strokeWidth=1.4;"
+    blk_probe = f"{blk_base}fillColor=#FEF3C7;strokeColor=#D97706;"
+    blk_tune = f"{blk_base}fillColor=#DBEAFE;strokeColor=#2563EB;"
+    blk_final = f"{blk_base}fillColor=#D1FAE5;strokeColor=#059669;"
+    blk_dec = "rhombus;whiteSpace=wrap;html=1;fillColor=#F3E8FF;strokeColor=#7C3AED;strokeWidth=1.4;fontFamily=Helvetica;fontSize=10.5;fontStyle=1;fontColor=#0F172A;"
+    blk_ora = f"{blk_base}fillColor=#E0E7FF;strokeColor=#4338CA;"
+    blk_cls = f"{blk_base}fillColor=#F1F5F9;strokeColor=#64748B;"
+    blk_sink = "rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#0F172A;strokeWidth=1.7;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;spacingLeft=10;spacingRight=10;"
 
     cells = [
-        _mx_cell("t", "Fixed-Shot Policy Comparison Under Identical Total Budget (B = 1,024 Shots; All Samples Eligible for Best Cut)", 20, 15, 1080, 34, hdr),
+        # Top title pill + compact legend bar (y=12, h=36)
+        _mx_cell("title", "Fixed-Shot Budget Allocation Architecture (<i>B</i> = 1,024 Shots)", 20, 12, 460, 36, hdr_pill),
+        _mx_cell("leg1", "Probe Batches", 500, 15, 108, 30, f"{leg_base}fillColor=#FEF3C7;strokeColor=#D97706;"),
+        _mx_cell("leg2", "Tuning / Refine", 618, 15, 114, 30, f"{leg_base}fillColor=#DBEAFE;strokeColor=#2563EB;"),
+        _mx_cell("leg3", "Final Sampling", 742, 15, 114, 30, f"{leg_base}fillColor=#D1FAE5;strokeColor=#059669;"),
+        _mx_cell("leg4", "Per-Graph Oracle", 866, 15, 122, 30, f"{leg_base}fillColor=#E0E7FF;strokeColor=#4338CA;"),
+        _mx_cell("leg5", "Classical", 998, 15, 102, 30, f"{leg_base}fillColor=#F1F5F9;strokeColor=#64748B;"),
 
-        # Row A
-        _mx_cell("la", "A. Direct Transfer\n(0 Tuning Shots)", 20, 70, 175, 50, label_box),
-        _mx_cell("ba1", "1,024 Shots at Frozen Source Angles θ_0\n(mean, rms, or unscaled)", 215, 70, 680, 50, blk_final),
+        # Row A (y=66, h=54, cy=93)
+        _mx_cell("la", "<b>A. Direct Transfer</b><br/>(0 Tuning Shots)", 20, 66, 175, 54, label_box),
+        _mx_cell("ba1", "1,024 Shots at Frozen Source Angles <i>θ</i><sub>0</sub> &nbsp;(<i>mean</i>, <i>rms</i>, or <i>none</i> scaling)", 220, 66, 655, 54, blk_final),
 
-        # Row B
-        _mx_cell("lb", "B. Always Retune\n(25% Tuning Cap)", 20, 138, 175, 50, label_box),
-        _mx_cell("bb1", "256 Tuning Shots\n16 Evals × 16 Shots (COBYLA / CoordSearch)", 215, 138, 230, 50, blk_tune),
-        _mx_cell("bb2", "768 Final Shots at Best Sample-Mean Angles θ_hat", 460, 138, 435, 50, blk_final),
+        # Row B (y=136, h=54, cy=163)
+        _mx_cell("lb", "<b>B. Always Retune</b><br/>(25% Tuning Share)", 20, 136, 175, 54, label_box),
+        _mx_cell("bb1", "256 Tuning Shots<br/>16 Evals × 16 Shots (COBYLA / CoordSearch)", 220, 136, 255, 54, blk_tune),
+        _mx_cell("bb2", "768 Final Shots at Best Sample-Mean <i>θ</i><sub>best</sub> (Σ = 1,024)", 501, 136, 374, 54, blk_final),
 
-        # Row C
-        _mx_cell("lc", "C. Per-Graph Probe\n(Generic ±0.1 rad or\nPhysics Scale-Probe)", 20, 206, 175, 86, label_box),
-        _mx_cell("bc1", "Probe Base θ_0\n(m = 64 shots)", 215, 224, 120, 50, blk_probe),
-        _mx_cell("bc2", "Probe Cand θ_cand\n(m = 64 shots)", 345, 224, 125, 50, blk_probe),
-        _mx_cell("bc3", "T > τ ?", 485, 214, 75, 70, blk_dec),
-        _mx_cell("bc_yes", "Yes: 128 Refine Shots\n(8 Evals × 16 Shots)", 580, 204, 135, 42, blk_tune),
-        _mx_cell("bc_yes_f", "768 Final Shots at θ_hat\n(Σ = 1,024)", 725, 204, 170, 42, blk_final),
-        _mx_cell("bc_no", "No: 896 Reuse Shots at θ_0 (Σ = 1,024)", 580, 254, 315, 40, blk_final),
+        # Row C (y=206..316, h=110; upper cy=232, lower cy=290)
+        _mx_cell("lc", "<b>C. Per-Graph Probe</b><br/>Generic ±0.1 rad or<br/>Physics Scale-Probe", 20, 214, 175, 94, label_box),
+        _mx_cell("bc1", "Probe <i>θ</i><sub>0</sub><br/>(64 shots)", 220, 236, 114, 50, blk_probe),
+        _mx_cell("bc2", "Probe <i>θ</i><sub>cand</sub><br/>(64 shots)", 358, 236, 122, 50, blk_probe),
+        _mx_cell("bc3", "<i>T</i> &gt; <i>τ</i> ?", 504, 228, 76, 66, blk_dec),
+        _mx_cell("bc_yes", "Yes: 128 Refine<br/>(8 × 16 shots)", 612, 210, 128, 44, blk_tune),
+        _mx_cell("bc_yes_f", "768 at <i>θ</i><sub>best</sub><br/>(Σ = 1,024)", 764, 210, 111, 44, blk_final),
+        _mx_cell("bc_no", "No: 896 Reuse Shots at <i>θ</i><sub>0</sub> &nbsp;(Σ = 1,024)", 612, 268, 263, 44, blk_final),
 
-        # Row D
-        _mx_cell("ld", "D. Probe Controls\n(Paired Probe Seeds)", 20, 310, 175, 56, label_box),
-        _mx_cell("bd1", "Identical 2 × 64 Probe Observations as Policy C", 215, 310, 255, 56, blk_probe),
-        _mx_cell("bd2", "D_reuse: 896 at θ_0  |  D_retune: 128 Refine + 768 Final", 485, 310, 410, 56, blk_final),
+        # Row D (y=332, h=54, cy=359)
+        _mx_cell("ld", "<b>D. Probe Controls</b><br/>(Paired Probe Seeds)", 20, 332, 175, 54, label_box),
+        _mx_cell("bd1", "Identical 2 × 64 Probe Shots as Policy C", 220, 332, 255, 54, blk_probe),
+        _mx_cell("bd2", "<b>D_reuse:</b> 896 at <i>θ</i><sub>0</sub> &nbsp;|&nbsp; <b>D_retune:</b> 128 Refine + 768 Final", 501, 332, 374, 54, blk_final),
 
-        # Row F (Zero-shot CRN)
-        _mx_cell("lf", "F. Zero-Shot Selector\n(CRN CV(w) > thr)", 20, 384, 175, 52, label_box),
-        _mx_cell("bf1", "0 Probe Shots: Exact CRN Stream of A_transfer (if CV ≤ thr) or B_retune (if CV > thr)", 215, 384, 680, 52, blk_tune),
+        # Row F (y=402, h=54, cy=429)
+        _mx_cell("lf", "<b>F. Zero-Shot Selector</b><br/>(CRN CV(<i>w</i>) &gt; thr)", 20, 402, 175, 54, label_box),
+        _mx_cell("bf1", "0 Probe Shots: Exact CRN Bitstream of <b>A_transfer</b> (CV ≤ thr) or <b>B_retune</b> (CV &gt; thr)", 220, 402, 655, 54, blk_tune),
 
-        # Row O & E
-        _mx_cell("lo", "O. Exact Oracle &\nE. Classical Refs", 20, 454, 175, 52, label_box),
-        _mx_cell("bo1", "O_oracle_retune: 1,024 Shots at Exact Per-Graph θ*_G (Post-Hoc Upper Bound)", 215, 454, 415, 52, blk_ora),
-        _mx_cell("be1", "E_uniform (1,024 draws)\nE_local_search (1×/4×)", 645, 454, 250, 52, label_box),
+        # Row O (y=472, h=54, cy=499)
+        _mx_cell("lo", "<b>O. Exact Oracle</b><br/>(Post-Hoc Bound)", 20, 472, 175, 54, label_box),
+        _mx_cell("bo1", "<b>O_oracle_retune:</b> 1,024 Shots at Exact Per-Graph Depth-<i>p</i> Optimal Angles <i>θ</i><sub><i>G</i></sub><sup>*</sup>", 220, 472, 655, 54, blk_ora),
 
-        # Right sink
-        _mx_cell("sink", "Per-Run Audit &\nUser Objective\n\nBest Cut:\nmax_{t≤B} C_G(z_t)\n\nRelative Gap:\ng = (C* - best) / C*\n\nAll B Shots\nCounted Equally", 920, 70, 180, 436, blk_sink),
+        # Row E (y=542, h=56, cy=570)
+        _mx_cell("le", "<b>E. Classical Refs</b><br/>(Evaluation Matched)", 20, 542, 175, 56, label_box),
+        _mx_cell("be1", "<b>E_uniform:</b> 1,024 Random Bitstrings", 220, 542, 315, 56, blk_cls),
+        _mx_cell("be2", "<b>E_local_search:</b> Multi-Start 1-Flip (1× / 4× Cap)", 560, 542, 315, 56, blk_cls),
 
-        _mx_edge("e_a", "ba1", "sink"),
-        _mx_edge("e_b1", "bb1", "bb2"),
-        _mx_edge("e_b2", "bb2", "sink"),
-        _mx_edge("e_c1", "bc1", "bc2"),
-        _mx_edge("e_c2", "bc2", "bc3"),
-        _mx_edge("e_c3", "bc3", "bc_yes"),
-        _mx_edge("e_c4", "bc3", "bc_no"),
-        _mx_edge("e_c5", "bc_yes", "bc_yes_f"),
-        _mx_edge("e_c6", "bc_yes_f", "sink"),
-        _mx_edge("e_c7", "bc_no", "sink"),
-        _mx_edge("e_d1", "bd1", "bd2"),
-        _mx_edge("e_d2", "bd2", "sink"),
-        _mx_edge("e_f", "bf1", "sink"),
-        _mx_edge("e_e", "be1", "sink"),
+        # Right Sink Panel (x=910, y=66, w=190, h=532)
+        _mx_cell(
+            "sink",
+            "<b>Per-Run Audit &amp;<br/>User Objective</b><br/><br/>"
+            "<b>Best Cut:</b><br/>max<sub><i>t</i>≤<i>B</i></sub> <i>C<sub>G</sub></i>(<i>z<sub>t</sub></i>)<br/><br/>"
+            "<b>Relative Gap:</b><br/><i>g</i> = (<i>C<sub>G</sub></i><sup>*</sup> − best) / <i>C<sub>G</sub></i><sup>*</sup><br/><br/>"
+            "All <i>B</i> = 1,024 shots<br/>scored strictly with<br/>unscaled weights <i>w<sub>ij</sub></i>",
+            910,
+            66,
+            190,
+            532,
+            blk_sink,
+        ),
     ]
+
+    e_flow = "edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#334155;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;"
+    e_label = "edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#94A3B8;strokeWidth=1.2;endArrow=block;endFill=1;"
+    e_yes = "edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=0;entryX=0;entryY=0.5;strokeColor=#2563EB;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontStyle=1;fontColor=#1D4ED8;labelBackgroundColor=#FFFFFF;"
+    e_no = "edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0;entryY=0.5;strokeColor=#059669;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontStyle=1;fontColor=#047857;labelBackgroundColor=#FFFFFF;"
+
+    # Label -> first block connectors
+    for src, dst in [("la", "ba1"), ("lb", "bb1"), ("lc", "bc1"), ("ld", "bd1"), ("lf", "bf1"), ("lo", "bo1"), ("le", "be1")]:
+        cells.append(_mx_edge(f"el_{src}", src, dst, style=e_label))
+
+    # Intra-row horizontal connections (>= 24px gap)
+    for src, dst in [("bb1", "bb2"), ("bc1", "bc2"), ("bc2", "bc3"), ("bc_yes", "bc_yes_f"), ("bd1", "bd2"), ("be1", "be2")]:
+        cells.append(_mx_edge(f"ef_{src}_{dst}", src, dst, style=e_flow))
+
+    # Branching from T > tau?
+    cells.append(_mx_edge("eb_yes", "bc3", "bc_yes", label="Yes", style=e_yes))
+    cells.append(_mx_edge("eb_no", "bc3", "bc_no", label="No", style=e_no))
+
+    # Parallel straight horizontal arrows into sink (exact entryY matching row centers, ZERO overlap!)
+    sink_targets = [
+        ("ba1", 0.0508),
+        ("bb2", 0.1823),
+        ("bc_yes_f", 0.3120),
+        ("bc_no", 0.4211),
+        ("bd2", 0.5508),
+        ("bf1", 0.6823),
+        ("bo1", 0.8139),
+        ("be2", 0.9474),
+    ]
+    for src, ey in sink_targets:
+        st = f"edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY={ey};strokeColor=#334155;strokeWidth=1.5;endArrow=block;endFill=1;"
+        cells.append(_mx_edge(f"es_{src}", src, "sink", style=st))
+
     out_drawio = DRAWIO_DIR / "fig2_shot_budget_policies.drawio"
-    out_drawio.write_text(_wrap_drawio("FixedShotPolicies", 1120, 525, cells), encoding="utf-8")
+    out_drawio.write_text(_wrap_drawio("FixedShotPolicies", 1120, 616, cells), encoding="utf-8")
     return out_drawio
 
 
@@ -205,13 +261,13 @@ def export_drawio_to_svg_and_png(drawio_path: Path, stem: str) -> tuple[Path, Pa
     svg_path = FIG_DIR / f"{stem}.svg"
     png_path = FIG_DIR / f"{stem}.png"
     subprocess.check_call(
-        [str(DRAWIO_EXE), "--export", "--format", "svg", "--border", "10", "--output", str(svg_path), str(drawio_path)],
+        [str(DRAWIO_EXE), "--export", "--format", "svg", "--border", "12", "--output", str(svg_path), str(drawio_path)],
         stdout=subprocess.DEVNULL,
         stderr=subprocess.DEVNULL,
         timeout=60,
     )
     subprocess.check_call(
-        [str(DRAWIO_EXE), "--export", "--format", "png", "--scale", "3", "--border", "10", "--output", str(png_path), str(drawio_path)],
+        [str(DRAWIO_EXE), "--export", "--format", "png", "--scale", "3", "--border", "12", "--output", str(png_path), str(drawio_path)],
         stdout=subprocess.DEVNULL,
         stderr=subprocess.DEVNULL,
         timeout=60,
