@@ -1,0 +1,745 @@
+TY  - JOUR
+AU  - Shaydulin, Ruslan
+AU  - Lotshaw, Phillip C.
+AU  - Larson, Jeffrey
+AU  - Ostrowski, James
+AU  - Humble, Travis S.
+PY  - 2023
+TI  - Parameter Transfer for Quantum Approximate Optimization of Weighted MaxCut
+JO  - ACM Transactions on Quantum Computing
+VL  - 4
+IS  - 3
+SP  - 1-15
+DO  - 10.1145/3584706
+UR  - https://doi.org/10.1145/3584706
+ER  -
+
+TY  - JOUR
+AU  - Apte, Anuj
+AU  - Sureshbabu, Shree Hari
+AU  - Shaydulin, Ruslan
+AU  - Boulebnane, Sami
+AU  - He, Zichang
+AU  - Herman, Dylan
+AU  - Sud, James
+AU  - Pistoia, Marco
+PY  - 2026
+TI  - Iterative Interpolation Schedules for Quantum Approximate Optimization Algorithm
+JO  - ACM Transactions on Quantum Computing
+VL  - 7
+IS  - 4
+SP  - 1-18
+DO  - 10.1145/3815778
+UR  - https://doi.org/10.1145/3815778
+ER  -
+
+TY  - JOUR
+AU  - An, Dong
+AU  - Lin, Lin
+PY  - 2022
+TI  - Quantum Linear System Solver Based on Time-optimal Adiabatic Quantum Computing and Quantum Approximate Optimization Algorithm
+JO  - ACM Transactions on Quantum Computing
+VL  - 3
+IS  - 2
+SP  - 1-28
+DO  - 10.1145/3498331
+UR  - https://doi.org/10.1145/3498331
+ER  -
+
+TY  - JOUR
+AU  - Bremner, Michael
+AU  - Ji, Zhengfeng
+AU  - Li, Xingjian
+AU  - Mathieson, Luke
+AU  - Morales, Mauro
+PY  - 2025
+TI  - Parameterized Complexity of Weighted Local Hamiltonian Problems and the Quantum Exponential Time Hypothesis
+JO  - ACM Transactions on Quantum Computing
+VL  - 6
+IS  - 4
+SP  - 1-36
+DO  - 10.1145/3759156
+UR  - https://doi.org/10.1145/3759156
+ER  -
+
+TY  - JOUR
+AU  - Lubinski, Thomas
+AU  - Coffrin, Carleton
+AU  - McGeoch, Catherine
+AU  - Sathe, Pratik
+AU  - Apanavicius, Joshua
+AU  - Bernal Neira, David
+AU  - Quantum Economic Development Consortium(QED-C) Collaboration, 
+PY  - 2024
+TI  - Optimization Applications as Quantum Performance Benchmarks
+JO  - ACM Transactions on Quantum Computing
+VL  - 5
+IS  - 3
+SP  - 1-44
+DO  - 10.1145/3678184
+UR  - https://doi.org/10.1145/3678184
+ER  -
+
+TY  - JOUR
+AU  - Tate, Reuben
+AU  - Farhadi, Majid
+AU  - Herold, Creston
+AU  - Mohler, Greg
+AU  - Gupta, Swati
+PY  - 2023
+TI  - Bridging Classical and Quantum with SDP initialized warm-starts for QAOA
+JO  - ACM Transactions on Quantum Computing
+VL  - 4
+IS  - 2
+SP  - 1-39
+DO  - 10.1145/3549554
+UR  - https://doi.org/10.1145/3549554
+ER  -
+
+TY  - JOUR
+AU  - Hao, Tianyi
+AU  - He, Zichang
+AU  - Shaydulin, Ruslan
+AU  - Larson, Jeffrey
+AU  - Pistoia, Marco
+PY  - 2025
+TI  - End-to-end protocol for high-quality quantum approximate optimization algorithm parameters with few shots
+JO  - Physical Review Research
+VL  - 7
+IS  - 3
+SP  - 033179
+DO  - 10.1103/24gg-7p8z
+UR  - https://doi.org/10.1103/24gg-7p8z
+ER  -
+
+TY  - JOUR
+AU  - Sureshbabu, Shree Hari
+AU  - Herman, Dylan
+AU  - Shaydulin, Ruslan
+AU  - Basso, Joao
+AU  - Chakrabarti, Shouvanik
+AU  - Sun, Yue
+AU  - Pistoia, Marco
+PY  - 2024
+TI  - Parameter Setting in Quantum Approximate Optimization of Weighted Problems
+JO  - Quantum
+VL  - 8
+SP  - 1231
+DO  - 10.22331/q-2024-01-18-1231
+UR  - https://doi.org/10.22331/q-2024-01-18-1231
+ER  -
+
+TY  - JOUR
+AU  - Galda, Alexey
+AU  - Gupta, Eesh
+AU  - Falla, Jose
+AU  - Liu, Xiaoyuan
+AU  - Lykov, Danylo
+AU  - Alexeev, Yuri
+AU  - Safro, Ilya
+PY  - 2023
+TI  - Similarity-based parameter transferability in the quantum approximate optimization algorithm
+JO  - Frontiers in Quantum Science and Technology
+VL  - 2
+SP  - 1200975
+DO  - 10.3389/frqst.2023.1200975
+UR  - https://doi.org/10.3389/frqst.2023.1200975
+ER  -
+
+TY  - JOUR
+AU  - Blekos, Kostas
+AU  - Brand, Dean
+AU  - Ceschini, Andrea
+AU  - Chou, Chiao-Hui
+AU  - Li, Rui-Hao
+AU  - Pandya, Komal
+AU  - Summer, Alessandro
+PY  - 2024
+TI  - A review on Quantum Approximate Optimization Algorithm and its variants
+JO  - Physics Reports
+VL  - 1068
+SP  - 1-66
+DO  - 10.1016/j.physrep.2024.03.002
+UR  - https://doi.org/10.1016/j.physrep.2024.03.002
+ER  -
+
+TY  - JOUR
+AU  - Abbas, Amira
+AU  - Ambainis, Andris
+AU  - Augustino, Brandon
+AU  - Bärtschi, Andreas
+AU  - Buhrman, Harry
+AU  - Coffrin, Carleton
+AU  - Cortiana, Giorgio
+AU  - Dunjko, Vedran
+AU  - Egger, Daniel J.
+AU  - Elmegreen, Bruce G.
+AU  - Franco, Nicola
+AU  - Fratini, Filippo
+AU  - Fuller, Bryce
+AU  - Gacon, Julien
+AU  - Gonciulea, Constantin
+AU  - Gribling, Sander
+AU  - Gupta, Swati
+AU  - Hadfield, Stuart
+AU  - Heese, Raoul
+AU  - Kircher, Gerhard
+AU  - Kleinert, Thomas
+AU  - Koch, Thorsten
+AU  - Korpas, Georgios
+AU  - Lenk, Steve
+AU  - Marecek, Jakub
+AU  - Markov, Vanio
+AU  - Mazzola, Guglielmo
+AU  - Mensa, Stefano
+AU  - Mohseni, Naeimeh
+AU  - Nannicini, Giacomo
+AU  - O’Meara, Corey
+AU  - Tapia, Elena Peña
+AU  - Pokutta, Sebastian
+AU  - Proissl, Manuel
+AU  - Rebentrost, Patrick
+AU  - Sahin, Emre
+AU  - Symons, Benjamin C. B.
+AU  - Tornow, Sabine
+AU  - Valls, Víctor
+AU  - Woerner, Stefan
+AU  - Wolf-Bauwens, Mira L.
+AU  - Yard, Jon
+AU  - Yarkoni, Sheir
+AU  - Zechiel, Dirk
+AU  - Zhuk, Sergiy
+AU  - Zoufal, Christa
+PY  - 2024
+TI  - Challenges and opportunities in quantum optimization
+JO  - Nature Reviews Physics
+VL  - 6
+IS  - 12
+SP  - 718-735
+DO  - 10.1038/s42254-024-00770-9
+UR  - https://doi.org/10.1038/s42254-024-00770-9
+ER  -
+
+TY  - JOUR
+AU  - Cerezo, M.
+AU  - Arrasmith, Andrew
+AU  - Babbush, Ryan
+AU  - Benjamin, Simon C.
+AU  - Endo, Suguru
+AU  - Fujii, Keisuke
+AU  - McClean, Jarrod R.
+AU  - Mitarai, Kosuke
+AU  - Yuan, Xiao
+AU  - Cincio, Lukasz
+AU  - Coles, Patrick J.
+PY  - 2021
+TI  - Variational quantum algorithms
+JO  - Nature Reviews Physics
+VL  - 3
+IS  - 9
+SP  - 625-644
+DO  - 10.1038/s42254-021-00348-9
+UR  - https://doi.org/10.1038/s42254-021-00348-9
+ER  -
+
+TY  - JOUR
+AU  - Shaydulin, Ruslan
+AU  - Li, Changhao
+AU  - Chakrabarti, Shouvanik
+AU  - DeCross, Matthew
+AU  - Herman, Dylan
+AU  - Kumar, Niraj
+AU  - Larson, Jeffrey
+AU  - Lykov, Danylo
+AU  - Minssen, Pierre
+AU  - Sun, Yue
+AU  - Alexeev, Yuri
+AU  - Dreiling, Joan M.
+AU  - Gaebler, John P.
+AU  - Gatterman, Thomas M.
+AU  - Gerber, Justin A.
+AU  - Gilmore, Kevin
+AU  - Gresh, Dan
+AU  - Hewitt, Nathan
+AU  - Horst, Chandler V.
+AU  - Hu, Shaohan
+AU  - Johansen, Jacob
+AU  - Matheny, Mitchell
+AU  - Mengle, Tanner
+AU  - Mills, Michael
+AU  - Moses, Steven A.
+AU  - Neyenhuis, Brian
+AU  - Siegfried, Peter
+AU  - Yalovetzky, Romina
+AU  - Pistoia, Marco
+PY  - 2024
+TI  - Evidence of scaling advantage for the quantum approximate optimization algorithm on a classically intractable problem
+JO  - Science Advances
+VL  - 10
+IS  - 22
+SP  - eadm6761
+DO  - 10.1126/sciadv.adm6761
+UR  - https://doi.org/10.1126/sciadv.adm6761
+ER  -
+
+TY  - JOUR
+AU  - Egger, Daniel J.
+AU  - Mareček, Jakub
+AU  - Woerner, Stefan
+PY  - 2021
+TI  - Warm-starting quantum optimization
+JO  - Quantum
+VL  - 5
+SP  - 479
+DO  - 10.22331/q-2021-06-17-479
+UR  - https://doi.org/10.22331/q-2021-06-17-479
+ER  -
+
+TY  - JOUR
+AU  - Tate, Reuben
+AU  - Moondra, Jai
+AU  - Gard, Bryan
+AU  - Mohler, Greg
+AU  - Gupta, Swati
+PY  - 2023
+TI  - Warm-Started QAOA with Custom Mixers Provably Converges and Computationally Beats Goemans-Williamson&amp;apos;s Max-Cut at Low Circuit Depths
+JO  - Quantum
+VL  - 7
+SP  - 1121
+DO  - 10.22331/q-2023-09-26-1121
+UR  - https://doi.org/10.22331/q-2023-09-26-1121
+ER  -
+
+TY  - JOUR
+AU  - Wurtz, Jonathan
+AU  - Lykov, Danylo
+PY  - 2021
+TI  - Fixed-angle conjectures for the quantum approximate optimization algorithm on regular MaxCut graphs
+JO  - Physical Review A
+VL  - 104
+IS  - 5
+SP  - 052419
+DO  - 10.1103/PhysRevA.104.052419
+UR  - https://doi.org/10.1103/PhysRevA.104.052419
+ER  -
+
+TY  - JOUR
+AU  - Akshay, V.
+AU  - Rabinovich, D.
+AU  - Campos, E.
+AU  - Biamonte, J.
+PY  - 2021
+TI  - Parameter concentrations in quantum approximate optimization
+JO  - Physical Review A
+VL  - 104
+IS  - 1
+SP  - L010401
+DO  - 10.1103/PhysRevA.104.L010401
+UR  - https://doi.org/10.1103/PhysRevA.104.L010401
+ER  -
+
+TY  - JOUR
+AU  - Harrigan, Matthew P.
+AU  - Sung, Kevin J.
+AU  - Neeley, Matthew
+AU  - Satzinger, Kevin J.
+AU  - Arute, Frank
+AU  - Arya, Kunal
+AU  - Atalaya, Juan
+AU  - Bardin, Joseph C.
+AU  - Barends, Rami
+AU  - Boixo, Sergio
+AU  - Broughton, Michael
+AU  - Buckley, Bob B.
+AU  - Buell, David A.
+AU  - Burkett, Brian
+AU  - Bushnell, Nicholas
+AU  - Chen, Yu
+AU  - Chen, Zijun
+AU  - Ben Chiaro, 
+AU  - Collins, Roberto
+AU  - Courtney, William
+AU  - Demura, Sean
+AU  - Dunsworth, Andrew
+AU  - Eppens, Daniel
+AU  - Fowler, Austin
+AU  - Foxen, Brooks
+AU  - Gidney, Craig
+AU  - Giustina, Marissa
+AU  - Graff, Rob
+AU  - Habegger, Steve
+AU  - Ho, Alan
+AU  - Hong, Sabrina
+AU  - Huang, Trent
+AU  - Ioffe, L. B.
+AU  - Isakov, Sergei V.
+AU  - Jeffrey, Evan
+AU  - Jiang, Zhang
+AU  - Jones, Cody
+AU  - Kafri, Dvir
+AU  - Kechedzhi, Kostyantyn
+AU  - Kelly, Julian
+AU  - Kim, Seon
+AU  - Klimov, Paul V.
+AU  - Korotkov, Alexander N.
+AU  - Kostritsa, Fedor
+AU  - Landhuis, David
+AU  - Laptev, Pavel
+AU  - Lindmark, Mike
+AU  - Leib, Martin
+AU  - Martin, Orion
+AU  - Martinis, John M.
+AU  - McClean, Jarrod R.
+AU  - McEwen, Matt
+AU  - Megrant, Anthony
+AU  - Mi, Xiao
+AU  - Mohseni, Masoud
+AU  - Mruczkiewicz, Wojciech
+AU  - Mutus, Josh
+AU  - Naaman, Ofer
+AU  - Neill, Charles
+AU  - Neukart, Florian
+AU  - Niu, Murphy Yuezhen
+AU  - O’Brien, Thomas E.
+AU  - O’Gorman, Bryan
+AU  - Ostby, Eric
+AU  - Petukhov, Andre
+AU  - Putterman, Harald
+AU  - Quintana, Chris
+AU  - Roushan, Pedram
+AU  - Rubin, Nicholas C.
+AU  - Sank, Daniel
+AU  - Skolik, Andrea
+AU  - Smelyanskiy, Vadim
+AU  - Strain, Doug
+AU  - Streif, Michael
+AU  - Szalay, Marco
+AU  - Vainsencher, Amit
+AU  - White, Theodore
+AU  - Yao, Z. Jamie
+AU  - Yeh, Ping
+AU  - Zalcman, Adam
+AU  - Zhou, Leo
+AU  - Neven, Hartmut
+AU  - Bacon, Dave
+AU  - Lucero, Erik
+AU  - Farhi, Edward
+AU  - Babbush, Ryan
+PY  - 2021
+TI  - Quantum approximate optimization of non-planar graph problems on a planar superconducting processor
+JO  - Nature Physics
+VL  - 17
+IS  - 3
+SP  - 332-336
+DO  - 10.1038/s41567-020-01105-y
+UR  - https://doi.org/10.1038/s41567-020-01105-y
+ER  -
+
+TY  - JOUR
+AU  - Lotshaw, Phillip C.
+AU  - Humble, Travis S.
+AU  - Herrman, Rebekah
+AU  - Ostrowski, James
+AU  - Siopsis, George
+PY  - 2021
+TI  - Empirical performance bounds for quantum approximate optimization
+JO  - Quantum Information Processing
+VL  - 20
+IS  - 12
+SP  - 403
+DO  - 10.1007/s11128-021-03342-3
+UR  - https://doi.org/10.1007/s11128-021-03342-3
+ER  -
+
+TY  - JOUR
+AU  - Sack, Stefan H.
+AU  - Serbyn, Maksym
+PY  - 2021
+TI  - Quantum annealing initialization of the quantum approximate optimization algorithm
+JO  - Quantum
+VL  - 5
+SP  - 491
+DO  - 10.22331/q-2021-07-01-491
+UR  - https://doi.org/10.22331/q-2021-07-01-491
+ER  -
+
+TY  - JOUR
+AU  - Herrman, Rebekah
+AU  - Lotshaw, Phillip C.
+AU  - Ostrowski, James
+AU  - Humble, Travis S.
+AU  - Siopsis, George
+PY  - 2022
+TI  - Multi-angle quantum approximate optimization algorithm
+JO  - Scientific Reports
+VL  - 12
+IS  - 1
+SP  - 6781
+DO  - 10.1038/s41598-022-10555-8
+UR  - https://doi.org/10.1038/s41598-022-10555-8
+ER  -
+
+TY  - JOUR
+AU  - Gaidai, Igor
+AU  - Herrman, Rebekah
+PY  - 2024
+TI  - Performance analysis of multi-angle QAOA for $$p &gt; 1$$
+JO  - Scientific Reports
+VL  - 14
+IS  - 1
+SP  - 18911
+DO  - 10.1038/s41598-024-69643-6
+UR  - https://doi.org/10.1038/s41598-024-69643-6
+ER  -
+
+TY  - JOUR
+AU  - Mohammad, Ijaz Ahamed
+AU  - Pivoluska, Matej
+AU  - Plesch, Martin
+PY  - 2024
+TI  - Meta-optimization of resources on quantum computers
+JO  - Scientific Reports
+VL  - 14
+IS  - 1
+SP  - 10312
+DO  - 10.1038/s41598-024-59618-y
+UR  - https://doi.org/10.1038/s41598-024-59618-y
+ER  -
+
+TY  - JOUR
+AU  - Pellow-Jarman, Aidan
+AU  - McFarthing, Shane
+AU  - Sinayskiy, Ilya
+AU  - Park, Daniel K.
+AU  - Pillay, Anban
+AU  - Petruccione, Francesco
+PY  - 2024
+TI  - The effect of classical optimizers and Ansatz depth on QAOA performance in noisy devices
+JO  - Scientific Reports
+VL  - 14
+IS  - 1
+SP  - 16011
+DO  - 10.1038/s41598-024-66625-6
+UR  - https://doi.org/10.1038/s41598-024-66625-6
+ER  -
+
+TY  - JOUR
+AU  - Okada, Ken N.
+AU  - Nishi, Hirofumi
+AU  - Kosugi, Taichi
+AU  - Matsushita, Yu-ichiro
+PY  - 2024
+TI  - Systematic study on the dependence of the warm-start quantum approximate optimization algorithm on approximate solutions
+JO  - Scientific Reports
+VL  - 14
+IS  - 1
+SP  - 1167
+DO  - 10.1038/s41598-023-50406-8
+UR  - https://doi.org/10.1038/s41598-023-50406-8
+ER  -
+
+TY  - JOUR
+AU  - He, Zichang
+AU  - Raymond, Rudy
+AU  - Shaydulin, Ruslan
+AU  - Pistoia, Marco
+PY  - 2025
+TI  - Non-variational quantum random access optimization with alternating operator ansatz
+JO  - Scientific Reports
+VL  - 15
+IS  - 1
+SP  - 29191
+DO  - 10.1038/s41598-025-13543-w
+UR  - https://doi.org/10.1038/s41598-025-13543-w
+ER  -
+
+TY  - JOUR
+AU  - Otaru, Abdulrazak Jinadu
+AU  - Barah, Obinna Onyebuchi
+AU  - Bori, Ige
+AU  - Zaid, Zaid Abdulhamid Alhulaybi Albin
+AU  - AlMuhaysh, Khalad A.
+PY  - 2026
+TI  - Resource-aware QAOA for autoclave batch scheduling in composite manufacturing using QUBO decomposition and parameter transfer
+JO  - Scientific Reports
+VL  - 16
+IS  - 1
+SP  - 37838
+DO  - 10.1038/s41598-026-75912-3
+UR  - https://doi.org/10.1038/s41598-026-75912-3
+ER  -
+
+TY  - JOUR
+AU  - Azfar, Talha
+AU  - Ke, Ruimin
+PY  - 2026
+TI  - Improving QAOA feasibility and hardware performance for vehicle routing via linear chain and ramp schedules
+JO  - Scientific Reports
+VL  - 16
+IS  - 1
+SP  - 39508
+DO  - 10.1038/s41598-026-70696-y
+UR  - https://doi.org/10.1038/s41598-026-70696-y
+ER  -
+
+TY  - JOUR
+AU  - Takabayashi, Taisei
+AU  - Ohzeki, Masayuki
+PY  - 2026
+TI  - QUBO sampling for mixed binary quadratic programming without continuous variable binarization
+JO  - Scientific Reports
+DO  - 10.1038/s41598-026-73188-1
+UR  - https://doi.org/10.1038/s41598-026-73188-1
+ER  -
+
+TY  - JOUR
+AU  - Almaguer-Angeles, Fernando
+AU  - Ruas-Dieguez, Pedro
+AU  - Shenoy Hejmadi, Akshata
+AU  - Pawłowski, Marcin
+PY  - 2026
+TI  - Configuration dependent crosstalk amplification in superconducting quantum processors
+JO  - Scientific Reports
+DO  - 10.1038/s41598-026-70466-w
+UR  - https://doi.org/10.1038/s41598-026-70466-w
+ER  -
+
+TY  - JOUR
+AU  - O’Leary, Tom
+AU  - Czarnik, Piotr
+AU  - Pelofske, Elijah
+AU  - Sornborger, Andrew T.
+AU  - McKerns, Michael
+AU  - Cincio, Lukasz
+PY  - 2025
+TI  - Efficient online quantum circuit learning with no upfront training
+JO  - Communications Physics
+VL  - 8
+IS  - 1
+SP  - 514
+DO  - 10.1038/s42005-025-02423-4
+UR  - https://doi.org/10.1038/s42005-025-02423-4
+ER  -
+
+TY  - JOUR
+AU  - Montañez-Barrera, J. A.
+AU  - Michielsen, Kristel
+PY  - 2025
+TI  - Toward a linear-ramp QAOA protocol: evidence of a scaling advantage in solving some combinatorial optimization problems
+JO  - npj Quantum Information
+VL  - 11
+IS  - 1
+SP  - 131
+DO  - 10.1038/s41534-025-01082-1
+UR  - https://doi.org/10.1038/s41534-025-01082-1
+ER  -
+
+TY  - JOUR
+AU  - Barron, Samantha V.
+AU  - Egger, Daniel J.
+AU  - Pelofske, Elijah
+AU  - Bärtschi, Andreas
+AU  - Eidenbenz, Stephan
+AU  - Lehmkuehler, Matthis
+AU  - Woerner, Stefan
+PY  - 2024
+TI  - Provable bounds for noise-free expectation values computed from noisy samples
+JO  - Nature Computational Science
+VL  - 4
+IS  - 11
+SP  - 865-875
+DO  - 10.1038/s43588-024-00709-1
+UR  - https://doi.org/10.1038/s43588-024-00709-1
+ER  -
+
+TY  - JOUR
+AU  - Larocca, Martín
+AU  - Thanasilp, Supanut
+AU  - Wang, Samson
+AU  - Sharma, Kunal
+AU  - Biamonte, Jacob
+AU  - Coles, Patrick J.
+AU  - Cincio, Lukasz
+AU  - McClean, Jarrod R.
+AU  - Holmes, Zoë
+AU  - Cerezo, M.
+PY  - 2025
+TI  - Barren plateaus in variational quantum computing
+JO  - Nature Reviews Physics
+VL  - 7
+IS  - 4
+SP  - 174-189
+DO  - 10.1038/s42254-025-00813-9
+UR  - https://doi.org/10.1038/s42254-025-00813-9
+ER  -
+
+TY  - JOUR
+AU  - Stilck França, Daniel
+AU  - García-Patrón, Raul
+PY  - 2021
+TI  - Limitations of optimization algorithms on noisy quantum devices
+JO  - Nature Physics
+VL  - 17
+IS  - 11
+SP  - 1221-1227
+DO  - 10.1038/s41567-021-01356-3
+UR  - https://doi.org/10.1038/s41567-021-01356-3
+ER  -
+
+TY  - JOUR
+AU  - Arrasmith, Andrew
+AU  - Cerezo, M.
+AU  - Czarnik, Piotr
+AU  - Cincio, Lukasz
+AU  - Coles, Patrick J.
+PY  - 2021
+TI  - Effect of barren plateaus on gradient-free optimization
+JO  - Quantum
+VL  - 5
+SP  - 558
+DO  - 10.22331/q-2021-10-05-558
+UR  - https://doi.org/10.22331/q-2021-10-05-558
+ER  -
+
+TY  - JOUR
+AU  - Boulebnane, Sami
+AU  - Montanaro, Ashley
+PY  - 2024
+TI  - Solving Boolean Satisfiability Problems With The Quantum Approximate Optimization Algorithm
+JO  - PRX Quantum
+VL  - 5
+IS  - 3
+SP  - 030348
+DO  - 10.1103/PRXQuantum.5.030348
+UR  - https://doi.org/10.1103/PRXQuantum.5.030348
+ER  -
+
+TY  - JOUR
+AU  - Bravyi, Sergey
+AU  - Kliesch, Alexander
+AU  - Koenig, Robert
+AU  - Tang, Eugene
+PY  - 2022
+TI  - Hybrid quantum-classical algorithms for approximate graph coloring
+JO  - Quantum
+VL  - 6
+SP  - 678
+DO  - 10.22331/q-2022-03-30-678
+UR  - https://doi.org/10.22331/q-2022-03-30-678
+ER  -
+
+TY  - JOUR
+AU  - Vijendran, V
+AU  - Das, Aritra
+AU  - Koh, Dax Enshan
+AU  - Assad, Syed M
+AU  - Lam, Ping Koy
+PY  - 2024
+TI  - An expressive ansatz for low-depth quantum approximate optimisation
+JO  - Quantum Science and Technology
+VL  - 9
+IS  - 2
+SP  - 025010
+DO  - 10.1088/2058-9565/ad200a
+UR  - https://doi.org/10.1088/2058-9565/ad200a
+ER  -

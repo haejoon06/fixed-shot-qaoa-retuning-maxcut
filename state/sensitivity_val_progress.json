@@ -1,0 +1,15 @@
+{
+  "completed_tasks": 3456,
+  "completed_this_session": 3456,
+  "device_completed_counts": {
+    "cpu": 2406,
+    "cuda:0": 510,
+    "cuda:1": 540
+  },
+  "elapsed_seconds": 117.38,
+  "pending_tasks": 0,
+  "stage": "sensitivity:validation",
+  "status": "COMPLETE",
+  "total_tasks": 3456,
+  "updated_at": "2026-12-07T18:36:04+0700"
+}

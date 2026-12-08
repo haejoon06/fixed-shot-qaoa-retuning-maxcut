@@ -1,0 +1,12 @@
+runs/
+logs/
+references/
+RESEARCH_PLAN.md
+article/Article13_QST_*
+article/templates/
+state/*.pid
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.tmp.*

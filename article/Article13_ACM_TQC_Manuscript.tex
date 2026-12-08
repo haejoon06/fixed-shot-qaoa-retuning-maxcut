@@ -1,0 +1,212 @@
+\documentclass[acmsmall,screen,review]{acmart}
+
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{amsmath}
+
+\begin{document}
+
+\title[When Is It Worth Retuning QAOA?]{When Is It Worth Retuning QAOA? A Fixed-Shot Benchmark for Weighted MaxCut Under Weight Distribution Shift}
+
+\author{Fajri Yanuar Shiddiq Juanda}
+\authornote{Corresponding author.}
+\orcid{0009-0007-8894-0265}
+\email{fajriyanuar1@gmail.com}
+\affiliation{%
+  \institution{Informatics Engineering Study Program, Faculty of Computer Science, Universitas Buana Perjuangan Karawang}
+  \city{Karawang}
+  \country{Indonesia}
+}
+
+\author{Kiki Ahmad Baihaqi}
+\orcid{0000-0002-2430-9235}
+\affiliation{%
+  \institution{Informatics Engineering Study Program, Faculty of Computer Science, Universitas Buana Perjuangan Karawang}
+  \city{Karawang}
+  \country{Indonesia}
+}
+
+\renewcommand{\shortauthors}{Juanda and Baihaqi}
+
+\begin{abstract}
+Parameter transfer reduces the classical optimization cost of the Quantum Approximate Optimization Algorithm (QAOA), yet practitioners facing a new weighted MaxCut instance under a strict measurement budget $B = 1{,}024$ must decide whether to spend all shots sampling at transferred angles or reserve part of the budget for per-instance angle retuning. Here we present a preregistered, zero-leakage benchmark across connected 3-regular graphs under four edge-weight shift regimes (source uniform $\{1\dots 5\}$, bimodal $\{1, 9\}$, heavy-tail $\{0.5, 25.5\}$, and combined scale-plus-heavy lognormal) and three cost-operator scaling conventions (unscaled, mean-normalized, and Shaydulin root-mean-square [RMS] normalized), totaling more than 38,500 audited simulation runs and 240 post-hoc exact 20-qubit per-graph QAOA oracles. Every purchased bitstring---including tuning and probe evaluations---is eligible for the user's running best cut. Following a seven-day pilot that revealed optimum saturation ($\ge 97.2\%$) at 16 qubits under $B = 1{,}024$, the primary confirmation was promoted to 20 qubits (60 unseen topologies, 5 replicates). Under mean scaling on bimodal $\{1, 9\}$ shift, an adaptive per-graph probe policy yielded a paired relative-gap difference of -0.007 percentage points (pp) (95\% bootstrap CI [-0.119, +0.107] pp) against validation-selected retuning, ruling out any practical $\ge 1.0$ pp advantage for generic online probing. Extending the analysis via exact per-graph oracles and a $3\times 4$ scaling-by-shift matrix reveals precisely when retuning pays off: on unscaled heavy-tail shifts, retuning cuts relative gap by $+3.13$ pp ($+4.42$ pp with a physics-informed scale probe); under mean scaling on heavy-tail $\{0.5, 25.5\}$ shifts, fixed retuning recovers $+0.773$ pp (95\% CI [$+0.510$, $+1.057$] pp). Crucially, adopting Shaydulin RMS weight normalization shrinks per-graph landscape headroom to $\le 0.032$ pp across all weight shifts, so the finite-shot tuning tax consistently exceeds recoverable gains and direct transfer remains optimal.
+\end{abstract}
+
+\begin{CCSXML}
+<ccs2012><concept><concept_id>10003752.10003753.10003758</concept_id><concept_desc>Theory of computation~Quantum computation theory</concept_desc><concept_significance>500</concept_significance></concept><concept><concept_id>10010583.10010786.10010813.10011726</concept_id><concept_desc>Hardware~Quantum computation</concept_desc><concept_significance>500</concept_significance></concept><concept><concept_id>10002950.10003624.10003625.10003630</concept_id><concept_desc>Mathematics of computing~Combinatorial optimization</concept_desc><concept_significance>300</concept_significance></concept></ccs2012>
+\end{CCSXML}
+
+\ccsdesc[500]{Theory of computation~Quantum computation theory}
+\ccsdesc[500]{Hardware~Quantum computation}
+\ccsdesc[300]{Mathematics of computing~Combinatorial optimization}
+
+\keywords{QAOA, weighted MaxCut, parameter transfer, finite-shot budgeting, weight distribution shift, RMS scaling, preregistered benchmark}
+
+\maketitle
+
+\section{Introduction}
+Variational quantum algorithms such as the Quantum Approximate Optimization Algorithm (QAOA) offer a shallow-depth candidate heuristic for combinatorial optimization on near-term quantum processors \cite{cerezo2021variational,abbas2024challenges,blekos2024review,lubinski2024benchmarks}. Early experimental demonstrations on planar hardware highlighted circuit-depth limits and compilation overhead \cite{harrigan2021nonplanar}, while subsequent theoretical and empirical studies established parameter concentration and fixed-angle conjectures on regular graphs \cite{wurtz2021fixedangle,akshay2021concentration,lotshaw2021empirical} alongside evidence of favorable scaling on structured problems \cite{shaydulin2024evidence}. For unweighted 3-regular MaxCut, angles learned on small training ensembles transfer reliably across unseen topologies \cite{galda2023similarity,qst2024maxcut}. However, practical combinatorial optimization instances carry heterogeneous, non-uniform edge weights that alter the phase-operator spectrum and deform the variational energy landscape \cite{shaydulin2023transfer,sureshbabu2024weighted,bremner2025weighted}.
+
+A persistent gap in finite-shot QAOA benchmarking is incomplete measurement accounting. Studies frequently report expectation values or approximation ratios after offline or per-instance classical optimization while separating optimization overhead from final solution sampling \cite{arrasmith2021frugal,mohammad2024meta,optimizer2024scirep}. Yet in Weighted MaxCut, every bitstring measured from the quantum circuit---whether drawn during initial probing, COBYLA or coordinate-search tuning, or final sampling---is immediately a feasible binary partition whose exact cut value is classically computable \cite{hao2025endtoend,takabayashi2026qubo}. When a user receives a new weighted graph and has a fixed total budget of $B = 1{,}024$ circuit shots, the operationally relevant question is stark: should all $B$ shots be spent sampling directly at transferred angles, should a fixed fraction be invested in per-instance retuning, or can a cheap two-batch probe decide on a per-graph basis?
+
+Recent literature approaches adjacent pieces of this question from complementary directions. Shaydulin et al. \cite{shaydulin2023transfer} and Sureshbabu et al. \cite{sureshbabu2024weighted} proved that root-mean-square (RMS) edge-weight rescaling aligns weighted MaxCut landscapes with unweighted centers. Hao et al. \cite{hao2025endtoend} combined rescaled parameter initialization with shot-limited COBYLA fine-tuning. In the scheduling domain, Otaru et al. \cite{otaru2026autoclave} evaluated frozen depth-2 transfer parameters under fixed sample counts relative to uniform sampling, while Azfar and Ke \cite{azfar2026linearchain} introduced linear-ramp schedules alongside iterative interpolation and CVaR objectives \cite{montanez2025linearramp,apte2026iterative,barron2024cvar}. Multi-angle ansatzes \cite{herrman2022ma_qaoa,gaidai2024maqaoa}, non-variational QRAO encodings \cite{he2025qrao}, warm-start state initializations \cite{egger2021warmstart,tate2023sdp,tate2023warmstart,warmstart2024scirep}, adiabatic and annealing-inspired schedules \cite{sack2021annealing,an2022adiabatic}, recursive variable elimination \cite{bravyi2022coloring}, surrogate online learning \cite{oleary2025surrogate}, and barren-plateau or noise limits \cite{stilck2021limitations,larocca2025barren,almaguer2026crosstalk,boulebnane2024sat} further map the design space. Nevertheless, no prior benchmark has simultaneously evaluated per-graph retune-or-reuse decisions, full inclusion of intermediate tuning shots in the best-cut objective, systematic weight-distribution shifts, zero-shot classical feature selectors, and exact per-graph oracle bounds under an identical shot budget.
+
+This paper addresses that gap through three concrete contributions. First, we establish a preregistered, leakage-free fixed-shot benchmark protocol with strict atomic shot ledgers and topology-clustered bootstrap inference across 12, 16, and 20 qubits. Second, via a locked 20-qubit confirmation study (60 unseen topologies, 5 replicates, 10,000 bootstrap resamples), we show that generic $\pm 0.1$~rad online probing fails to beat validation-selected fixed policies (mean paired difference $-0.007$ pp, 95\% CI [$-0.119$, $+0.107$] pp) and is outperformed by a zero-shot edge-weight coefficient-of-variation selector. Third, through a $3\times 4$ scaling-by-shift phase diagram backed by 240 exact per-graph 20-qubit QAOA oracles, we identify the exact physical boundary separating retuning gains from finite-shot tuning losses: retuning succeeds when scaling fails to absorb heavy-tailed or unscaled shifts ($+0.773$ pp under mean scaling; $+3.13$ to $+4.42$ pp unscaled), whereas Shaydulin RMS scaling collapses per-graph landscape headroom below $0.032$ pp so direct transfer wins across every weight shift tested.
+
+\section{Problem Formulation and Preregistered Protocol}
+\subsection{Weighted MaxCut Objective and Circuit Convention}
+For an undirected weighted graph $G = (V, E, w)$ with $|V| = n$ vertices and positive edge weights $w_{ij} > 0$, each binary assignment $z \in \{0, 1\}^n$ defines a partition with cut value:
+\begin{equation}
+C_G(z) = \sum_{(i,j) \in E} w_{ij} \, \mathbf{1}[z_i \ne z_j].
+\end{equation}
+Starting from the uniform superposition $|+\rangle^{\otimes n}$, a depth-$p$ QAOA circuit applies $p$ alternating layers of cost and mixer unitaries using the negative-exponent convention on both operators:
+\begin{equation}
+U_C(\gamma_\ell) = \exp\!\left(-i \gamma_\ell \tilde{H}_C\right), \quad U_M(\beta_\ell) = \exp\!\left(-i \beta_\ell \sum_{q=1}^n X_q\right),
+\end{equation}
+where $\tilde{H}_C$ is the diagonal cost Hamiltonian constructed from scaled weights $\tilde{w}_{ij}$. We evaluate three explicit scaling conventions: unscaled (\texttt{none}: $\tilde{w}_{ij} = w_{ij}$), mean-normalized, and Shaydulin RMS-normalized \cite{shaydulin2023transfer,sureshbabu2024weighted}:
+\begin{equation}
+\tilde{w}_{ij}^{\mathrm{mean}} = \frac{w_{ij}}{\mathrm{mean}(w)}, \quad \tilde{w}_{ij}^{\mathrm{rms}} = \frac{w_{ij}}{\sqrt{\mathrm{mean}(w^2)}}.
+\end{equation}
+Regardless of the circuit scaling convention, every measured bitstring $z_t$ is scored strictly with the original unscaled weights $w_{ij}$.
+
+All shots $t = 1, \dots, B$ purchased by a policy---including initial probes and rejected optimization steps---update the running best cut. The primary per-graph, per-replicate outcome is the relative optimality gap:
+\begin{equation}
+g = \frac{C_G^* - \max_{t \le B} C_G(z_t)}{C_G^*},
+\end{equation}
+where $C_G^*$ is computed independently via complement-reduced $2^{n-1}$ exact enumeration (fixing bit 0 to zero) and stored in an isolated evaluation table inaccessible to all policies and optimizers. During enumeration we also record $k$, the number of distinct optimal partitions in reduced space, yielding the exact uniform random-sampling optimum attainment probability \cite{otaru2026autoclave} as a saturation diagnostic alongside the first shot reaching 99\% of $C_G^*$ (censored at $B$) \cite{takabayashi2026qubo}:
+\begin{equation}
+P_{\mathrm{unif}} = 1 - \left(1 - \frac{k}{2^{n-1}}\right)^B.
+\end{equation}
+
+\subsection{Graph Ensembles, Split Isolation, and Weight-Shift Regimes}
+All topologies are connected, simple, 3-regular graphs deduplicated across train, validation, and test splits via Weisfeiler-Lehman hashing verified by exact graph isomorphism checks. Source weights are drawn uniformly from $\{1, 2, 3, 4, 5\}$ (theoretical mean $3.0$, RMS $3.317$, CV $\approx 0.43$). To isolate heterogeneity shift from mean shift, our primary shift (\texttt{target\_shift}) samples weights from $\{1, 9\}$ with probabilities $(0.75, 0.25)$, preserving exact mean $3.0$ while raising RMS to $4.583$ and CV to $\approx 1.15$. In the extended scaling-and-shift study, we add \texttt{heavy\_tail\_shift} ($\{0.5, 25.5\}$ with probabilities $(0.90, 0.10)$; mean $3.0$, RMS $8.078$, CV $\approx 2.50$) and \texttt{scale\_and\_heavy\_shift} (lognormal $\exp(\mathcal{N}(1.5, 1.1))$). Figure~\ref{fig:arch} illustrates the complete architecture.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig1_experimental_architecture.png}
+  \caption{Preregistered experimental architecture rendered in draw.io (vector SVG and 300 DPI PNG). Split-isolated 3-regular topologies and four weight-shift distributions feed three cost-scaling conventions calibrated strictly on source training graphs before atomic execution and exact per-graph oracle decomposition.}
+  \Description{Four-stage experimental pipeline diagram showing split-isolated 3-regular graphs, four weight-shift regimes, three scaling conventions, atomic GPU/CPU shot execution, and exact 20-qubit oracle evaluation.}
+  \label{fig:arch}
+\end{figure}
+
+\subsection{Policies Compared Under Fixed Budget $B$}
+Every quantum policy consumes exactly $B$ measurements logged by a deterministic \texttt{ShotBuyer} enforcing $\sum \text{shots} = B$ (Figure~\ref{fig:policies}). Policy A (\texttt{A\_transfer}) spends all $B$ shots at frozen source angles $\theta_0$ (comparing source-calibrated transfer angles against a two-parameter linear-ramp schedule \cite{azfar2026linearchain,montanez2025linearramp} during validation). Policy B (\texttt{B\_retune}) allocates a validation-selected tuning share (25\% or 50\% of $B$) to shot-limited COBYLA \cite{hao2025endtoend} or deterministic coordinate search in batches of 16 shots. Policy C (\texttt{C\_adaptive}) invests $m = B/16 = 64$ shots at $\theta_0$ and 64 at a train-selected $\pm 0.1$~rad perturbation $\theta_{\text{cand}}$, continuing local refinement (128 tuning shots + 768 final shots) iff $T > \tau$ ($\tau \in \{0, 1, 2\}$):
+\begin{equation}
+T = \frac{\bar{y}_1 - \bar{y}_0}{\mathrm{SE}}.
+\end{equation}
+We also evaluate \texttt{C\_adaptive\_scale\_probe}, control policies D (\texttt{D\_probe\_reuse}, \texttt{D\_probe\_retune}), zero-shot selector \texttt{C\_feature\_selector} based on classical $\mathrm{CV}(w)$ under Common Random Numbers (CRN), post-hoc \texttt{O\_oracle\_retune}, and classical uniform and 1-flip local search baselines.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig2_shot_budget_policies.png}
+  \caption{Fixed-shot policy accounting architecture ($B = 1{,}024$, drawn in draw.io). Every intermediate probe and local-search measurement is eligible to contribute the user's running best cut $\max_{t \le B} C_G(z_t)$.}
+  \Description{Shot allocation diagram comparing direct transfer, fixed retune, adaptive probe, probe controls, zero-shot CV selector, exact oracle, and classical baselines under B = 1,024.}
+  \label{fig:policies}
+\end{figure}
+
+\subsection{Hardware Verification and Day-7 Saturation Gate}
+Simulations executed on an AMD Ryzen Threadripper PRO 5955WX and dual NVIDIA GeForce RTX 3080 Ti GPUs, with our PyTorch \texttt{complex128} statevector engine verified against Qiskit to $4.34 \times 10^{-18}$ (8/8 unit tests passed). After our seven-day pilot revealed $>97.2\%$ optimum saturation at $n = 16, p = 2, B = 1{,}024$, a 20-qubit follow-up pilot confirmed non-saturated headroom (75.0\% vs.\ 83.3\% on \texttt{target\_shift}) before locking confirmation at $n = 20, p = 2, B = 1{,}024$.
+
+\section{Results}
+\subsection{External Literature Baselines and Objective Mismatch}
+Reproducing Shaydulin et al. \cite{shaydulin2023transfer} at 16 qubits ($p=2$) under heavy-tail shift raised the exact expected approximation ratio from 0.2384 (unscaled) and 0.5189 (mean-scaled) to 0.7882 (RMS-scaled). Reproducing shot-limited COBYLA tuning following Hao et al. \cite{hao2025endtoend} under fixed $B = 1{,}024$ improved expected approximation ratios on all five tested scale-and-heavy instances ($+0.0013$ to $+0.0201$), yet best-of-1,024 cut gaps were unchanged on four instances and $0.067$ pp worse on the fifth.
+
+\subsection{Locked 20-Qubit Confirmation Under Mean Scaling}
+Table~\ref{tab:conf} summarizes the locked 20-qubit confirmation study (60 unseen topologies $\times$ 2 distributions $\times$ 5 replicates). Under \texttt{target\_shift} $\{1, 9\}$, \texttt{C\_adaptive} ($\tau = 2.0$) triggered retuning on only 2.7\% of runs and yielded a paired gap difference of -0.007 pp (95\% CI [-0.119, +0.107] pp) vs.\ \texttt{B\_retune} (and $-0.002$ pp vs.\ \texttt{A\_transfer}). By contrast, zero-shot \texttt{C\_feature\_selector} achieved 0.307\% gap (78.0\% hit), outperforming \texttt{C\_adaptive} by 0.116 pp (95\% CI [-0.234, -0.011] pp) without probe shots.
+
+\begin{table}[t]
+  \caption{Locked 20-qubit confirmation results ($n = 20, p = 2, B = 1{,}024$, mean scaling; 300 runs per policy per distribution). Exact uniform optimum hit bounds are 0.37\% (source) and 0.53\% (target\_shift).}
+  \label{tab:conf}
+  \centering
+  \scriptsize
+  \begin{tabular}{lcccccc}
+    \toprule
+    Policy & Source Gap (\%) & Source Hit & Target Gap (\%) & Target Hit & Retune Rate & Shots to 99\% \\
+    \midrule
+    A. Direct transfer (theta\_0) & 0.004 & 99.7\% & 0.422 & 74.0\% & 0.0\% & 462 \\
+    B. Always retune (25\% coord\_search) & 0.026 & 98.7\% & 0.416 & 70.7\% & 100.0\% & 514 \\
+    C. Adaptive probe (tau = 2.0) & 0.000 & 100.0\% & 0.423 & 72.3\% & 2.7\% & 504 \\
+    D. Probe control (always reuse) & 0.000 & 100.0\% & 0.413 & 73.0\% & 0.0\% & 478 \\
+    D. Probe control (always retune) & 0.008 & 99.3\% & 0.399 & 72.3\% & 100.0\% & 504 \\
+    F. Zero-shot CV selector (0 probe) & 0.000 & 100.0\% & 0.307 & 78.0\% & 100.0\% & 474 \\
+    E. Classical uniform (1,024 draws) & 10.957 & 0.3\% & 6.271 & 1.7\% & 0.0\% & 1018 \\
+    E. Classical 1-flip LS (1,024 evals) & 0.446 & 77.0\% & 0.173 & 89.7\% & 0.0\% & 1024 \\
+    E. Classical 1-flip LS (4,096 evals) & 0.004 & 99.7\% & 0.037 & 97.0\% & 0.0\% & 1024 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{Phase Diagram Across Scaling Conventions and Heavy-Tail Shifts}
+Across the extended $3\times 4$ scaling-by-shift matrix (60 paired 20-qubit topologies, 15,300 test runs plus 240 exact per-graph 20-qubit oracles; Figure~\ref{fig:phase}, Table~\ref{tab:oracle}, Figure~\ref{fig:oracle}), three regimes emerge: (i) on unscaled \texttt{scale\_and\_heavy\_shift}, \texttt{B\_retune} recovers $+3.129$ pp and \texttt{C\_adaptive\_scale\_probe} recovers $+4.418$ pp (95\% CI [$+3.580$, $+5.258$] pp); (ii) under \texttt{mean} scaling on \texttt{heavy\_tail\_shift}, fixed retuning and CRN-matched \texttt{C\_feature\_selector} recover $+0.773$ pp (95\% CI [$+0.510$, $+1.057$] pp); (iii) under Shaydulin \texttt{rms} scaling, landscape headroom shrinks to $\le 0.032$ pp across all shifts so finite-shot tuning tax renders net retuning negative ($-0.065$ to $-0.088$ pp).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig3_phase_diagram_scaling_vs_shift.png}
+  \caption{Phase diagram of mean relative MaxCut gap $g$ (\%) across three cost-operator scaling conventions (\texttt{mean}, \texttt{rms}, \texttt{none}) and four edge-weight distributions at 20 qubits ($B = 1{,}024$, 180 runs per bar).}
+  \Description{Three-panel grouped bar chart showing relative MaxCut gap across scaling conventions and weight shifts.}
+  \label{fig:phase}
+\end{figure}
+
+\begin{table}[t]
+  \caption{Exact per-graph oracle decomposition across scaling conventions and weight shifts (20 qubits, $B = 1{,}024$, 60 paired topologies). Headroom $= g(A) - g(\text{Oracle})$; Shot Tax $= g(B) - g(\text{Oracle})$; Net Gain $= A - B$.}
+  \label{tab:oracle}
+  \centering
+  \scriptsize
+  \begin{tabular}{llcccccc}
+    \toprule
+    Scale & Weight Shift & A Gap (\%) & B Gap (\%) & Oracle (\%) & Headroom (pp) & Shot Tax (pp) & $A - B$ (pp, 95\% CI) \\
+    \midrule
+    \texttt{none} & \texttt{source} & 0.360 & 0.333 & 0.000 & +0.360 & +0.333 & +0.027 [-0.102, +0.159] \\
+    \texttt{none} & \texttt{target\_shift} & 1.182 & 1.178 & 0.331 & +0.850 & +0.846 & +0.004 [-0.146, +0.147] \\
+    \texttt{none} & \texttt{scale\_and\_heavy\_shift} & 6.100 & 2.971 & 0.371 & +5.729 & +2.599 & +3.129 [+2.353, +3.898] \\
+    \texttt{mean} & \texttt{source} & 0.000 & 0.007 & 0.000 & +0.000 & +0.007 & -0.007 [-0.020, +0.000] \\
+    \texttt{mean} & \texttt{target\_shift} & 0.324 & 0.464 & 0.331 & -0.008 & +0.132 & -0.140 [-0.266, -0.022] \\
+    \texttt{mean} & \texttt{heavy\_tail\_shift} & 1.663 & 0.890 & 1.158 & +0.505 & -0.268 & +0.773 [+0.510, +1.057] \\
+    \texttt{mean} & \texttt{scale\_and\_heavy\_shift} & 0.491 & 0.242 & 0.371 & +0.120 & -0.130 & +0.250 [+0.068, +0.459] \\
+    \texttt{rms} & \texttt{source} & 0.000 & 0.000 & 0.000 & +0.000 & +0.000 & +0.000 [+0.000, +0.000] \\
+    \texttt{rms} & \texttt{target\_shift} & 0.363 & 0.451 & 0.331 & +0.032 & +0.120 & -0.088 [-0.197, +0.031] \\
+    \texttt{rms} & \texttt{heavy\_tail\_shift} & 1.177 & 1.248 & 1.158 & +0.019 & +0.090 & -0.071 [-0.215, +0.065] \\
+    \texttt{rms} & \texttt{scale\_and\_heavy\_shift} & 0.318 & 0.384 & 0.371 & -0.053 & +0.012 & -0.065 [-0.178, +0.042] \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig4_oracle_headroom_vs_tuning_tax.png}
+  \caption{Exact per-graph oracle decomposition comparing observed transfer ($A$) and finite-shot retuning ($B$) against exact per-graph depth-2 optimal angles ($O$, Panel A) and contrasting recoverable landscape headroom against finite-shot tuning tax (Panel B).}
+  \Description{Two-panel oracle decomposition chart comparing recoverable headroom and finite-shot tuning tax.}
+  \label{fig:oracle}
+\end{figure}
+
+\subsection{Probe Threshold Operating Curve, Size/Budget Sensitivity, and Readout Noise}
+Lowering $\tau$ from 2 to 0 raised the generic probe trigger rate under \texttt{mean} + \texttt{heavy\_tail\_shift} only from 7.8\% to 23.3\%, whereas \texttt{C\_adaptive\_scale\_probe} triggered 87.2\% of runs ($+0.504$ pp, 95\% CI [$+0.191$, $+0.817$] pp; Figure~\ref{fig:tau}). Across the broader size/budget sensitivity matrix and an isolated 2\% readout bit-flip noise model at $n=20, B=1{,}024$ (Figure~\ref{fig:boot}), generic probing consistently failed to gain $+1.0$ pp ($n=16, B=256$: $A = 0.435\%$ vs.\ $C = 0.477\%$; readout noise hit rate fell from 74.4\% to 68.9\% for $A$ and 72.2\% to 60.0\% for $C$, $A-C = -0.105$ pp).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig5_tau_and_probe_operating_curve.png}
+  \caption{Operating curve across probe decision thresholds $\tau \in \{0, 1, 2\}$, physics-informed \texttt{C\_adaptive\_scale\_probe}, and CRN-matched \texttt{C\_feature\_selector} under \texttt{mean} scaling.}
+  \Description{Two-panel operating curve of mean relative gap and retune trigger rate across tau thresholds and scale probe.}
+  \label{fig:tau}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig6_paired_bootstrap_and_readout.png}
+  \caption{Paired topology-level bootstrap CIs across scaling conventions and shifts (Panel A) and isolated 2\% independent readout bit-flip sensitivity at $n = 20, B = 1{,}024$ on \texttt{target\_shift} (Panel B).}
+  \Description{Forest plot of paired bootstrap CIs and 2\% readout noise sensitivity chart.}
+  \label{fig:boot}
+\end{figure}
+
+\section{Discussion and Practical Decision Rules}
+Our findings yield two practical rules for fixed-shot weighted MaxCut QAOA. First, always apply Shaydulin RMS weight rescaling \cite{shaydulin2023transfer,sureshbabu2024weighted} before considering online retuning: RMS scaling shrinks per-graph landscape headroom to $\le 0.032$ pp, making direct transfer strictly optimal under $B = 1{,}024$. Second, when unscaled or mean-normalized circuits are mandated, trigger retuning via zero-shot classical $\mathrm{CV}(w)$ diagnostics or a physics-informed scale probe rather than generic coordinate perturbations. Limitations include restriction to 3-regular graphs up to $n = 20$ at $p = 2$, uncorrelated readout noise rather than full two-qubit crosstalk \cite{almaguer2026crosstalk}, and the fact that multi-angle circuits \cite{herrman2022ma_qaoa,gaidai2024maqaoa} could change finite-shot tuning costs.
+
+\begin{acks}
+All graph manifests, locked configurations, atomic measurement ledgers, exact 20-qubit oracle tables, analysis scripts, draw.io figure sources, and reproducible Jupyter notebooks are archived in the public repository \url{https://github.com/haejoon06/fixed-shot-qaoa-retuning-maxcut} (Release v1.0.0). The authors declare no competing interests.
+\end{acks}
+
+% Sequential citation-order numbering (switch to ACM-Reference-Format if TAPS requires alphabetical at production)
+\bibliographystyle{unsrt}
+\bibliography{references_article13}
+
+\end{document}

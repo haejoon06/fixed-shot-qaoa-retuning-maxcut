@@ -1,0 +1,36 @@
+{
+  "config_hash": "f1b764348230b8e2f1aca782ed2bcdc505ac3c74149f24b94732fed01a8a8339",
+  "regimes": {
+    "n20_p2_B1024": {
+      "A_val_mean_gap": 6.25e-05,
+      "B_val_mean_gap": 0.0,
+      "C_val_mean_gap": 0.0,
+      "best_B_optimizer": "coord_search",
+      "best_B_tune_fraction": 0.25,
+      "best_C_tau": 2.0,
+      "best_cv_threshold": 0.4413777493299069,
+      "best_fixed_policy": "B_retune",
+      "best_init": "transfer_scaled",
+      "budget": 1024,
+      "depth": 2,
+      "n_nodes": 20,
+      "validation_summary": {
+        "A_by_init": {
+          "linear_ramp": 6.25e-05,
+          "transfer_scaled": 6.25e-05
+        },
+        "B_by_cfg": {
+          "tf=0.25_opt=cobyla": 0.00031311687509312866,
+          "tf=0.25_opt=coord_search": 0.0,
+          "tf=0.5_opt=cobyla": 5.882352941176471e-05,
+          "tf=0.5_opt=coord_search": 0.00018518518518518518
+        },
+        "C_by_tau": {
+          "0.0": 0.0,
+          "1.0": 0.0,
+          "2.0": 0.0
+        }
+      }
+    }
+  }
+}

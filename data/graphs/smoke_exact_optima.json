@@ -1,0 +1,227 @@
+{
+  "dataset_hash": "ec73a39b6b988769128d2f20b3d7066a4702ef36c3e1d758a403060a45021b92",
+  "num_graphs": 20,
+  "optima": {
+    "smoke_test_n12_0000__source": {
+      "enumeration_seconds": 3.899994771927595e-05,
+      "example_optimal_bitstring": 940,
+      "graph_id": "smoke_test_n12_0000__source",
+      "n_nodes": 12,
+      "num_optimal_reduced": 2,
+      "optimal_cut": 42.0,
+      "reduced_space_size": 2048,
+      "topology_id": "smoke_test_n12_0000",
+      "uniform_single_hit_prob": 0.0009765625
+    },
+    "smoke_test_n12_0000__target_shift": {
+      "enumeration_seconds": 3.570003900676966e-05,
+      "example_optimal_bitstring": 940,
+      "graph_id": "smoke_test_n12_0000__target_shift",
+      "n_nodes": 12,
+      "num_optimal_reduced": 8,
+      "optimal_cut": 38.0,
+      "reduced_space_size": 2048,
+      "topology_id": "smoke_test_n12_0000",
+      "uniform_single_hit_prob": 0.00390625
+    },
+    "smoke_test_n12_0001__source": {
+      "enumeration_seconds": 3.6400044336915016e-05,
+      "example_optimal_bitstring": 854,
+      "graph_id": "smoke_test_n12_0001__source",
+      "n_nodes": 12,
+      "num_optimal_reduced": 2,
+      "optimal_cut": 51.0,
+      "reduced_space_size": 2048,
+      "topology_id": "smoke_test_n12_0001",
+      "uniform_single_hit_prob": 0.0009765625
+    },
+    "smoke_test_n12_0001__target_shift": {
+      "enumeration_seconds": 3.499991726130247e-05,
+      "example_optimal_bitstring": 854,
+      "graph_id": "smoke_test_n12_0001__target_shift",
+      "n_nodes": 12,
+      "num_optimal_reduced": 1,
+      "optimal_cut": 56.0,
+      "reduced_space_size": 2048,
+      "topology_id": "smoke_test_n12_0001",
+      "uniform_single_hit_prob": 0.00048828125
+    },
+    "smoke_test_n12_0002__source": {
+      "enumeration_seconds": 3.660004585981369e-05,
+      "example_optimal_bitstring": 2508,
+      "graph_id": "smoke_test_n12_0002__source",
+      "n_nodes": 12,
+      "num_optimal_reduced": 2,
+      "optimal_cut": 53.0,
+      "reduced_space_size": 2048,
+      "topology_id": "smoke_test_n12_0002",
+      "uniform_single_hit_prob": 0.0009765625
+    },
+    "smoke_test_n12_0002__target_shift": {
+      "enumeration_seconds": 3.4100026823580265e-05,
+      "example_optimal_bitstring": 492,
+      "graph_id": "smoke_test_n12_0002__target_shift",
+      "n_nodes": 12,
+      "num_optimal_reduced": 2,
+      "optimal_cut": 64.0,
+      "reduced_space_size": 2048,
+      "topology_id": "smoke_test_n12_0002",
+      "uniform_single_hit_prob": 0.0009765625
+    },
+    "smoke_test_n12_0003__source": {
+      "enumeration_seconds": 3.6100042052567005e-05,
+      "example_optimal_bitstring": 1010,
+      "graph_id": "smoke_test_n12_0003__source",
+      "n_nodes": 12,
+      "num_optimal_reduced": 1,
+      "optimal_cut": 50.0,
+      "reduced_space_size": 2048,
+      "topology_id": "smoke_test_n12_0003",
+      "uniform_single_hit_prob": 0.00048828125
+    },
+    "smoke_test_n12_0003__target_shift": {
+      "enumeration_seconds": 3.3800024539232254e-05,
+      "example_optimal_bitstring": 318,
+      "graph_id": "smoke_test_n12_0003__target_shift",
+      "n_nodes": 12,
+      "num_optimal_reduced": 8,
+      "optimal_cut": 38.0,
+      "reduced_space_size": 2048,
+      "topology_id": "smoke_test_n12_0003",
+      "uniform_single_hit_prob": 0.00390625
+    },
+    "smoke_test_n12_0004__source": {
+      "enumeration_seconds": 3.5100034438073635e-05,
+      "example_optimal_bitstring": 1366,
+      "graph_id": "smoke_test_n12_0004__source",
+      "n_nodes": 12,
+      "num_optimal_reduced": 1,
+      "optimal_cut": 49.0,
+      "reduced_space_size": 2048,
+      "topology_id": "smoke_test_n12_0004",
+      "uniform_single_hit_prob": 0.00048828125
+    },
+    "smoke_test_n12_0004__target_shift": {
+      "enumeration_seconds": 3.460003063082695e-05,
+      "example_optimal_bitstring": 942,
+      "graph_id": "smoke_test_n12_0004__target_shift",
+      "n_nodes": 12,
+      "num_optimal_reduced": 3,
+      "optimal_cut": 47.0,
+      "reduced_space_size": 2048,
+      "topology_id": "smoke_test_n12_0004",
+      "uniform_single_hit_prob": 0.00146484375
+    },
+    "smoke_test_n12_0005__source": {
+      "enumeration_seconds": 3.6199926398694515e-05,
+      "example_optimal_bitstring": 230,
+      "graph_id": "smoke_test_n12_0005__source",
+      "n_nodes": 12,
+      "num_optimal_reduced": 1,
+      "optimal_cut": 58.0,
+      "reduced_space_size": 2048,
+      "topology_id": "smoke_test_n12_0005",
+      "uniform_single_hit_prob": 0.00048828125
+    },
+    "smoke_test_n12_0005__target_shift": {
+      "enumeration_seconds": 3.4400029107928276e-05,
+      "example_optimal_bitstring": 230,
+      "graph_id": "smoke_test_n12_0005__target_shift",
+      "n_nodes": 12,
+      "num_optimal_reduced": 2,
+      "optimal_cut": 47.0,
+      "reduced_space_size": 2048,
+      "topology_id": "smoke_test_n12_0005",
+      "uniform_single_hit_prob": 0.0009765625
+    },
+    "smoke_train_n12_0000__source": {
+      "enumeration_seconds": 0.2136801000451669,
+      "example_optimal_bitstring": 1400,
+      "graph_id": "smoke_train_n12_0000__source",
+      "n_nodes": 12,
+      "num_optimal_reduced": 1,
+      "optimal_cut": 55.0,
+      "reduced_space_size": 2048,
+      "topology_id": "smoke_train_n12_0000",
+      "uniform_single_hit_prob": 0.00048828125
+    },
+    "smoke_train_n12_0001__source": {
+      "enumeration_seconds": 5.4699950851500034e-05,
+      "example_optimal_bitstring": 3156,
+      "graph_id": "smoke_train_n12_0001__source",
+      "n_nodes": 12,
+      "num_optimal_reduced": 2,
+      "optimal_cut": 35.0,
+      "reduced_space_size": 2048,
+      "topology_id": "smoke_train_n12_0001",
+      "uniform_single_hit_prob": 0.0009765625
+    },
+    "smoke_train_n12_0002__source": {
+      "enumeration_seconds": 4.780001472681761e-05,
+      "example_optimal_bitstring": 1492,
+      "graph_id": "smoke_train_n12_0002__source",
+      "n_nodes": 12,
+      "num_optimal_reduced": 1,
+      "optimal_cut": 44.0,
+      "reduced_space_size": 2048,
+      "topology_id": "smoke_train_n12_0002",
+      "uniform_single_hit_prob": 0.00048828125
+    },
+    "smoke_train_n12_0003__source": {
+      "enumeration_seconds": 4.0199956856667995e-05,
+      "example_optimal_bitstring": 3164,
+      "graph_id": "smoke_train_n12_0003__source",
+      "n_nodes": 12,
+      "num_optimal_reduced": 2,
+      "optimal_cut": 46.0,
+      "reduced_space_size": 2048,
+      "topology_id": "smoke_train_n12_0003",
+      "uniform_single_hit_prob": 0.0009765625
+    },
+    "smoke_validation_n12_0000__source": {
+      "enumeration_seconds": 4.109996370971203e-05,
+      "example_optimal_bitstring": 2888,
+      "graph_id": "smoke_validation_n12_0000__source",
+      "n_nodes": 12,
+      "num_optimal_reduced": 1,
+      "optimal_cut": 44.0,
+      "reduced_space_size": 2048,
+      "topology_id": "smoke_validation_n12_0000",
+      "uniform_single_hit_prob": 0.00048828125
+    },
+    "smoke_validation_n12_0001__source": {
+      "enumeration_seconds": 3.809994086623192e-05,
+      "example_optimal_bitstring": 186,
+      "graph_id": "smoke_validation_n12_0001__source",
+      "n_nodes": 12,
+      "num_optimal_reduced": 4,
+      "optimal_cut": 45.0,
+      "reduced_space_size": 2048,
+      "topology_id": "smoke_validation_n12_0001",
+      "uniform_single_hit_prob": 0.001953125
+    },
+    "smoke_validation_n12_0002__source": {
+      "enumeration_seconds": 3.720005042850971e-05,
+      "example_optimal_bitstring": 3896,
+      "graph_id": "smoke_validation_n12_0002__source",
+      "n_nodes": 12,
+      "num_optimal_reduced": 1,
+      "optimal_cut": 52.0,
+      "reduced_space_size": 2048,
+      "topology_id": "smoke_validation_n12_0002",
+      "uniform_single_hit_prob": 0.00048828125
+    },
+    "smoke_validation_n12_0003__source": {
+      "enumeration_seconds": 4.1599967516958714e-05,
+      "example_optimal_bitstring": 1338,
+      "graph_id": "smoke_validation_n12_0003__source",
+      "n_nodes": 12,
+      "num_optimal_reduced": 1,
+      "optimal_cut": 59.0,
+      "reduced_space_size": 2048,
+      "topology_id": "smoke_validation_n12_0003",
+      "uniform_single_hit_prob": 0.00048828125
+    }
+  },
+  "stage_name": "smoke"
+}

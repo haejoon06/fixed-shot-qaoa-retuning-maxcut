@@ -1,0 +1,3196 @@
+[
+  {
+    "id": "shaydulin2023transfer",
+    "doi": "10.1145/3584706",
+    "year": 2023,
+    "title": "Parameter Transfer for Quantum Approximate Optimization of Weighted MaxCut",
+    "journal": "ACM Transactions on Quantum Computing",
+    "volume": "4",
+    "issue": "3",
+    "page": "1-15",
+    "authors": [
+      {
+        "family": "Shaydulin",
+        "given": "Ruslan"
+      },
+      {
+        "family": "Lotshaw",
+        "given": "Phillip C."
+      },
+      {
+        "family": "Larson",
+        "given": "Jeffrey"
+      },
+      {
+        "family": "Ostrowski",
+        "given": "James"
+      },
+      {
+        "family": "Humble",
+        "given": "Travis S."
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Shaydulin",
+        "given": "Ruslan"
+      },
+      {
+        "family": "Lotshaw",
+        "given": "Phillip C."
+      },
+      {
+        "family": "Larson",
+        "given": "Jeffrey"
+      },
+      {
+        "family": "Ostrowski",
+        "given": "James"
+      },
+      {
+        "family": "Humble",
+        "given": "Travis S."
+      }
+    ]
+  },
+  {
+    "id": "apte2026iterative",
+    "doi": "10.1145/3815778",
+    "year": 2026,
+    "title": "Iterative Interpolation Schedules for Quantum Approximate Optimization Algorithm",
+    "journal": "ACM Transactions on Quantum Computing",
+    "volume": "7",
+    "issue": "4",
+    "page": "1-18",
+    "authors": [
+      {
+        "family": "Apte",
+        "given": "Anuj"
+      },
+      {
+        "family": "Sureshbabu",
+        "given": "Shree Hari"
+      },
+      {
+        "family": "Shaydulin",
+        "given": "Ruslan"
+      },
+      {
+        "family": "Boulebnane",
+        "given": "Sami"
+      },
+      {
+        "family": "He",
+        "given": "Zichang"
+      },
+      {
+        "family": "Herman",
+        "given": "Dylan"
+      },
+      {
+        "family": "Sud",
+        "given": "James"
+      },
+      {
+        "family": "Pistoia",
+        "given": "Marco"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Apte",
+        "given": "Anuj"
+      },
+      {
+        "family": "Sureshbabu",
+        "given": "Shree Hari"
+      },
+      {
+        "family": "Shaydulin",
+        "given": "Ruslan"
+      },
+      {
+        "family": "Boulebnane",
+        "given": "Sami"
+      },
+      {
+        "family": "He",
+        "given": "Zichang"
+      },
+      {
+        "family": "Herman",
+        "given": "Dylan"
+      },
+      {
+        "family": "Sud",
+        "given": "James"
+      },
+      {
+        "family": "Pistoia",
+        "given": "Marco"
+      }
+    ]
+  },
+  {
+    "id": "an2022adiabatic",
+    "doi": "10.1145/3498331",
+    "year": 2022,
+    "title": "Quantum Linear System Solver Based on Time-optimal Adiabatic Quantum Computing and Quantum Approximate Optimization Algorithm",
+    "journal": "ACM Transactions on Quantum Computing",
+    "volume": "3",
+    "issue": "2",
+    "page": "1-28",
+    "authors": [
+      {
+        "family": "An",
+        "given": "Dong"
+      },
+      {
+        "family": "Lin",
+        "given": "Lin"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "An",
+        "given": "Dong"
+      },
+      {
+        "family": "Lin",
+        "given": "Lin"
+      }
+    ]
+  },
+  {
+    "id": "bremner2025weighted",
+    "doi": "10.1145/3759156",
+    "year": 2025,
+    "title": "Parameterized Complexity of Weighted Local Hamiltonian Problems and the Quantum Exponential Time Hypothesis",
+    "journal": "ACM Transactions on Quantum Computing",
+    "volume": "6",
+    "issue": "4",
+    "page": "1-36",
+    "authors": [
+      {
+        "family": "Bremner",
+        "given": "Michael"
+      },
+      {
+        "family": "Ji",
+        "given": "Zhengfeng"
+      },
+      {
+        "family": "Li",
+        "given": "Xingjian"
+      },
+      {
+        "family": "Mathieson",
+        "given": "Luke"
+      },
+      {
+        "family": "Morales",
+        "given": "Mauro"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Bremner",
+        "given": "Michael"
+      },
+      {
+        "family": "Ji",
+        "given": "Zhengfeng"
+      },
+      {
+        "family": "Li",
+        "given": "Xingjian"
+      },
+      {
+        "family": "Mathieson",
+        "given": "Luke"
+      },
+      {
+        "family": "Morales",
+        "given": "Mauro"
+      }
+    ]
+  },
+  {
+    "id": "lubinski2024benchmarks",
+    "doi": "10.1145/3678184",
+    "year": 2024,
+    "title": "Optimization Applications as Quantum Performance Benchmarks",
+    "journal": "ACM Transactions on Quantum Computing",
+    "volume": "5",
+    "issue": "3",
+    "page": "1-44",
+    "authors": [
+      {
+        "family": "Lubinski",
+        "given": "Thomas"
+      },
+      {
+        "family": "Coffrin",
+        "given": "Carleton"
+      },
+      {
+        "family": "McGeoch",
+        "given": "Catherine"
+      },
+      {
+        "family": "Sathe",
+        "given": "Pratik"
+      },
+      {
+        "family": "Apanavicius",
+        "given": "Joshua"
+      },
+      {
+        "family": "Bernal Neira",
+        "given": "David"
+      },
+      {
+        "family": "Quantum Economic Development Consortium(QED-C) Collaboration",
+        "given": ""
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Lubinski",
+        "given": "Thomas"
+      },
+      {
+        "family": "Coffrin",
+        "given": "Carleton"
+      },
+      {
+        "family": "McGeoch",
+        "given": "Catherine"
+      },
+      {
+        "family": "Sathe",
+        "given": "Pratik"
+      },
+      {
+        "family": "Apanavicius",
+        "given": "Joshua"
+      },
+      {
+        "family": "Bernal Neira",
+        "given": "David"
+      },
+      {
+        "family": "Quantum Economic Development Consortium(QED-C) Collaboration",
+        "given": ""
+      }
+    ]
+  },
+  {
+    "id": "tate2023sdp",
+    "doi": "10.1145/3549554",
+    "year": 2023,
+    "title": "Bridging Classical and Quantum with SDP initialized warm-starts for QAOA",
+    "journal": "ACM Transactions on Quantum Computing",
+    "volume": "4",
+    "issue": "2",
+    "page": "1-39",
+    "authors": [
+      {
+        "family": "Tate",
+        "given": "Reuben"
+      },
+      {
+        "family": "Farhadi",
+        "given": "Majid"
+      },
+      {
+        "family": "Herold",
+        "given": "Creston"
+      },
+      {
+        "family": "Mohler",
+        "given": "Greg"
+      },
+      {
+        "family": "Gupta",
+        "given": "Swati"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Tate",
+        "given": "Reuben"
+      },
+      {
+        "family": "Farhadi",
+        "given": "Majid"
+      },
+      {
+        "family": "Herold",
+        "given": "Creston"
+      },
+      {
+        "family": "Mohler",
+        "given": "Greg"
+      },
+      {
+        "family": "Gupta",
+        "given": "Swati"
+      }
+    ]
+  },
+  {
+    "id": "hao2025endtoend",
+    "doi": "10.1103/24gg-7p8z",
+    "year": 2025,
+    "title": "End-to-end protocol for high-quality quantum approximate optimization algorithm parameters with few shots",
+    "journal": "Physical Review Research",
+    "volume": "7",
+    "issue": "3",
+    "page": "033179",
+    "authors": [
+      {
+        "family": "Hao",
+        "given": "Tianyi"
+      },
+      {
+        "family": "He",
+        "given": "Zichang"
+      },
+      {
+        "family": "Shaydulin",
+        "given": "Ruslan"
+      },
+      {
+        "family": "Larson",
+        "given": "Jeffrey"
+      },
+      {
+        "family": "Pistoia",
+        "given": "Marco"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Hao",
+        "given": "Tianyi"
+      },
+      {
+        "family": "He",
+        "given": "Zichang"
+      },
+      {
+        "family": "Shaydulin",
+        "given": "Ruslan"
+      },
+      {
+        "family": "Larson",
+        "given": "Jeffrey"
+      },
+      {
+        "family": "Pistoia",
+        "given": "Marco"
+      }
+    ]
+  },
+  {
+    "id": "sureshbabu2024weighted",
+    "doi": "10.22331/q-2024-01-18-1231",
+    "year": 2024,
+    "title": "Parameter Setting in Quantum Approximate Optimization of Weighted Problems",
+    "journal": "Quantum",
+    "volume": "8",
+    "issue": "",
+    "page": "1231",
+    "authors": [
+      {
+        "family": "Sureshbabu",
+        "given": "Shree Hari"
+      },
+      {
+        "family": "Herman",
+        "given": "Dylan"
+      },
+      {
+        "family": "Shaydulin",
+        "given": "Ruslan"
+      },
+      {
+        "family": "Basso",
+        "given": "Joao"
+      },
+      {
+        "family": "Chakrabarti",
+        "given": "Shouvanik"
+      },
+      {
+        "family": "Sun",
+        "given": "Yue"
+      },
+      {
+        "family": "Pistoia",
+        "given": "Marco"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Sureshbabu",
+        "given": "Shree Hari"
+      },
+      {
+        "family": "Herman",
+        "given": "Dylan"
+      },
+      {
+        "family": "Shaydulin",
+        "given": "Ruslan"
+      },
+      {
+        "family": "Basso",
+        "given": "Joao"
+      },
+      {
+        "family": "Chakrabarti",
+        "given": "Shouvanik"
+      },
+      {
+        "family": "Sun",
+        "given": "Yue"
+      },
+      {
+        "family": "Pistoia",
+        "given": "Marco"
+      }
+    ]
+  },
+  {
+    "id": "galda2023similarity",
+    "doi": "10.3389/frqst.2023.1200975",
+    "year": 2023,
+    "title": "Similarity-based parameter transferability in the quantum approximate optimization algorithm",
+    "journal": "Frontiers in Quantum Science and Technology",
+    "volume": "2",
+    "issue": "",
+    "page": "1200975",
+    "authors": [
+      {
+        "family": "Galda",
+        "given": "Alexey"
+      },
+      {
+        "family": "Gupta",
+        "given": "Eesh"
+      },
+      {
+        "family": "Falla",
+        "given": "Jose"
+      },
+      {
+        "family": "Liu",
+        "given": "Xiaoyuan"
+      },
+      {
+        "family": "Lykov",
+        "given": "Danylo"
+      },
+      {
+        "family": "Alexeev",
+        "given": "Yuri"
+      },
+      {
+        "family": "Safro",
+        "given": "Ilya"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Galda",
+        "given": "Alexey"
+      },
+      {
+        "family": "Gupta",
+        "given": "Eesh"
+      },
+      {
+        "family": "Falla",
+        "given": "Jose"
+      },
+      {
+        "family": "Liu",
+        "given": "Xiaoyuan"
+      },
+      {
+        "family": "Lykov",
+        "given": "Danylo"
+      },
+      {
+        "family": "Alexeev",
+        "given": "Yuri"
+      },
+      {
+        "family": "Safro",
+        "given": "Ilya"
+      }
+    ]
+  },
+  {
+    "id": "blekos2024review",
+    "doi": "10.1016/j.physrep.2024.03.002",
+    "year": 2024,
+    "title": "A review on Quantum Approximate Optimization Algorithm and its variants",
+    "journal": "Physics Reports",
+    "volume": "1068",
+    "issue": "",
+    "page": "1-66",
+    "authors": [
+      {
+        "family": "Blekos",
+        "given": "Kostas"
+      },
+      {
+        "family": "Brand",
+        "given": "Dean"
+      },
+      {
+        "family": "Ceschini",
+        "given": "Andrea"
+      },
+      {
+        "family": "Chou",
+        "given": "Chiao-Hui"
+      },
+      {
+        "family": "Li",
+        "given": "Rui-Hao"
+      },
+      {
+        "family": "Pandya",
+        "given": "Komal"
+      },
+      {
+        "family": "Summer",
+        "given": "Alessandro"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Blekos",
+        "given": "Kostas"
+      },
+      {
+        "family": "Brand",
+        "given": "Dean"
+      },
+      {
+        "family": "Ceschini",
+        "given": "Andrea"
+      },
+      {
+        "family": "Chou",
+        "given": "Chiao-Hui"
+      },
+      {
+        "family": "Li",
+        "given": "Rui-Hao"
+      },
+      {
+        "family": "Pandya",
+        "given": "Komal"
+      },
+      {
+        "family": "Summer",
+        "given": "Alessandro"
+      }
+    ]
+  },
+  {
+    "id": "abbas2024challenges",
+    "doi": "10.1038/s42254-024-00770-9",
+    "year": 2024,
+    "title": "Challenges and opportunities in quantum optimization",
+    "journal": "Nature Reviews Physics",
+    "volume": "6",
+    "issue": "12",
+    "page": "718-735",
+    "authors": [
+      {
+        "family": "Abbas",
+        "given": "Amira"
+      },
+      {
+        "family": "Ambainis",
+        "given": "Andris"
+      },
+      {
+        "family": "Augustino",
+        "given": "Brandon"
+      },
+      {
+        "family": "Bärtschi",
+        "given": "Andreas"
+      },
+      {
+        "family": "Buhrman",
+        "given": "Harry"
+      },
+      {
+        "family": "Coffrin",
+        "given": "Carleton"
+      },
+      {
+        "family": "Cortiana",
+        "given": "Giorgio"
+      },
+      {
+        "family": "Dunjko",
+        "given": "Vedran"
+      },
+      {
+        "family": "Egger",
+        "given": "Daniel J."
+      },
+      {
+        "family": "Elmegreen",
+        "given": "Bruce G."
+      },
+      {
+        "family": "Franco",
+        "given": "Nicola"
+      },
+      {
+        "family": "Fratini",
+        "given": "Filippo"
+      },
+      {
+        "family": "Fuller",
+        "given": "Bryce"
+      },
+      {
+        "family": "Gacon",
+        "given": "Julien"
+      },
+      {
+        "family": "Gonciulea",
+        "given": "Constantin"
+      },
+      {
+        "family": "Gribling",
+        "given": "Sander"
+      },
+      {
+        "family": "Gupta",
+        "given": "Swati"
+      },
+      {
+        "family": "Hadfield",
+        "given": "Stuart"
+      },
+      {
+        "family": "Heese",
+        "given": "Raoul"
+      },
+      {
+        "family": "Kircher",
+        "given": "Gerhard"
+      },
+      {
+        "family": "Kleinert",
+        "given": "Thomas"
+      },
+      {
+        "family": "Koch",
+        "given": "Thorsten"
+      },
+      {
+        "family": "Korpas",
+        "given": "Georgios"
+      },
+      {
+        "family": "Lenk",
+        "given": "Steve"
+      },
+      {
+        "family": "Marecek",
+        "given": "Jakub"
+      },
+      {
+        "family": "Markov",
+        "given": "Vanio"
+      },
+      {
+        "family": "Mazzola",
+        "given": "Guglielmo"
+      },
+      {
+        "family": "Mensa",
+        "given": "Stefano"
+      },
+      {
+        "family": "Mohseni",
+        "given": "Naeimeh"
+      },
+      {
+        "family": "Nannicini",
+        "given": "Giacomo"
+      },
+      {
+        "family": "O’Meara",
+        "given": "Corey"
+      },
+      {
+        "family": "Tapia",
+        "given": "Elena Peña"
+      },
+      {
+        "family": "Pokutta",
+        "given": "Sebastian"
+      },
+      {
+        "family": "Proissl",
+        "given": "Manuel"
+      },
+      {
+        "family": "Rebentrost",
+        "given": "Patrick"
+      },
+      {
+        "family": "Sahin",
+        "given": "Emre"
+      },
+      {
+        "family": "Symons",
+        "given": "Benjamin C. B."
+      },
+      {
+        "family": "Tornow",
+        "given": "Sabine"
+      },
+      {
+        "family": "Valls",
+        "given": "Víctor"
+      },
+      {
+        "family": "Woerner",
+        "given": "Stefan"
+      },
+      {
+        "family": "Wolf-Bauwens",
+        "given": "Mira L."
+      },
+      {
+        "family": "Yard",
+        "given": "Jon"
+      },
+      {
+        "family": "Yarkoni",
+        "given": "Sheir"
+      },
+      {
+        "family": "Zechiel",
+        "given": "Dirk"
+      },
+      {
+        "family": "Zhuk",
+        "given": "Sergiy"
+      },
+      {
+        "family": "Zoufal",
+        "given": "Christa"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Abbas",
+        "given": "Amira"
+      },
+      {
+        "family": "Ambainis",
+        "given": "Andris"
+      },
+      {
+        "family": "Augustino",
+        "given": "Brandon"
+      },
+      {
+        "family": "Bärtschi",
+        "given": "Andreas"
+      },
+      {
+        "family": "Buhrman",
+        "given": "Harry"
+      },
+      {
+        "family": "Coffrin",
+        "given": "Carleton"
+      },
+      {
+        "family": "Cortiana",
+        "given": "Giorgio"
+      },
+      {
+        "family": "Dunjko",
+        "given": "Vedran"
+      },
+      {
+        "family": "Egger",
+        "given": "Daniel J."
+      },
+      {
+        "family": "Elmegreen",
+        "given": "Bruce G."
+      },
+      {
+        "family": "Franco",
+        "given": "Nicola"
+      },
+      {
+        "family": "Fratini",
+        "given": "Filippo"
+      },
+      {
+        "family": "Fuller",
+        "given": "Bryce"
+      },
+      {
+        "family": "Gacon",
+        "given": "Julien"
+      },
+      {
+        "family": "Gonciulea",
+        "given": "Constantin"
+      },
+      {
+        "family": "Gribling",
+        "given": "Sander"
+      },
+      {
+        "family": "Gupta",
+        "given": "Swati"
+      },
+      {
+        "family": "Hadfield",
+        "given": "Stuart"
+      },
+      {
+        "family": "Heese",
+        "given": "Raoul"
+      },
+      {
+        "family": "Kircher",
+        "given": "Gerhard"
+      },
+      {
+        "family": "Kleinert",
+        "given": "Thomas"
+      },
+      {
+        "family": "Koch",
+        "given": "Thorsten"
+      },
+      {
+        "family": "Korpas",
+        "given": "Georgios"
+      },
+      {
+        "family": "Lenk",
+        "given": "Steve"
+      },
+      {
+        "family": "Marecek",
+        "given": "Jakub"
+      },
+      {
+        "family": "Markov",
+        "given": "Vanio"
+      },
+      {
+        "family": "Mazzola",
+        "given": "Guglielmo"
+      },
+      {
+        "family": "Mensa",
+        "given": "Stefano"
+      },
+      {
+        "family": "Mohseni",
+        "given": "Naeimeh"
+      },
+      {
+        "family": "Nannicini",
+        "given": "Giacomo"
+      },
+      {
+        "family": "O’Meara",
+        "given": "Corey"
+      },
+      {
+        "family": "Tapia",
+        "given": "Elena Peña"
+      },
+      {
+        "family": "Pokutta",
+        "given": "Sebastian"
+      },
+      {
+        "family": "Proissl",
+        "given": "Manuel"
+      },
+      {
+        "family": "Rebentrost",
+        "given": "Patrick"
+      },
+      {
+        "family": "Sahin",
+        "given": "Emre"
+      },
+      {
+        "family": "Symons",
+        "given": "Benjamin C. B."
+      },
+      {
+        "family": "Tornow",
+        "given": "Sabine"
+      },
+      {
+        "family": "Valls",
+        "given": "Víctor"
+      },
+      {
+        "family": "Woerner",
+        "given": "Stefan"
+      },
+      {
+        "family": "Wolf-Bauwens",
+        "given": "Mira L."
+      },
+      {
+        "family": "Yard",
+        "given": "Jon"
+      },
+      {
+        "family": "Yarkoni",
+        "given": "Sheir"
+      },
+      {
+        "family": "Zechiel",
+        "given": "Dirk"
+      },
+      {
+        "family": "Zhuk",
+        "given": "Sergiy"
+      },
+      {
+        "family": "Zoufal",
+        "given": "Christa"
+      }
+    ]
+  },
+  {
+    "id": "cerezo2021variational",
+    "doi": "10.1038/s42254-021-00348-9",
+    "year": 2021,
+    "title": "Variational quantum algorithms",
+    "journal": "Nature Reviews Physics",
+    "volume": "3",
+    "issue": "9",
+    "page": "625-644",
+    "authors": [
+      {
+        "family": "Cerezo",
+        "given": "M."
+      },
+      {
+        "family": "Arrasmith",
+        "given": "Andrew"
+      },
+      {
+        "family": "Babbush",
+        "given": "Ryan"
+      },
+      {
+        "family": "Benjamin",
+        "given": "Simon C."
+      },
+      {
+        "family": "Endo",
+        "given": "Suguru"
+      },
+      {
+        "family": "Fujii",
+        "given": "Keisuke"
+      },
+      {
+        "family": "McClean",
+        "given": "Jarrod R."
+      },
+      {
+        "family": "Mitarai",
+        "given": "Kosuke"
+      },
+      {
+        "family": "Yuan",
+        "given": "Xiao"
+      },
+      {
+        "family": "Cincio",
+        "given": "Lukasz"
+      },
+      {
+        "family": "Coles",
+        "given": "Patrick J."
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Cerezo",
+        "given": "M."
+      },
+      {
+        "family": "Arrasmith",
+        "given": "Andrew"
+      },
+      {
+        "family": "Babbush",
+        "given": "Ryan"
+      },
+      {
+        "family": "Benjamin",
+        "given": "Simon C."
+      },
+      {
+        "family": "Endo",
+        "given": "Suguru"
+      },
+      {
+        "family": "Fujii",
+        "given": "Keisuke"
+      },
+      {
+        "family": "McClean",
+        "given": "Jarrod R."
+      },
+      {
+        "family": "Mitarai",
+        "given": "Kosuke"
+      },
+      {
+        "family": "Yuan",
+        "given": "Xiao"
+      },
+      {
+        "family": "Cincio",
+        "given": "Lukasz"
+      },
+      {
+        "family": "Coles",
+        "given": "Patrick J."
+      }
+    ]
+  },
+  {
+    "id": "shaydulin2024evidence",
+    "doi": "10.1126/sciadv.adm6761",
+    "year": 2024,
+    "title": "Evidence of scaling advantage for the quantum approximate optimization algorithm on a classically intractable problem",
+    "journal": "Science Advances",
+    "volume": "10",
+    "issue": "22",
+    "page": "eadm6761",
+    "authors": [
+      {
+        "family": "Shaydulin",
+        "given": "Ruslan"
+      },
+      {
+        "family": "Li",
+        "given": "Changhao"
+      },
+      {
+        "family": "Chakrabarti",
+        "given": "Shouvanik"
+      },
+      {
+        "family": "DeCross",
+        "given": "Matthew"
+      },
+      {
+        "family": "Herman",
+        "given": "Dylan"
+      },
+      {
+        "family": "Kumar",
+        "given": "Niraj"
+      },
+      {
+        "family": "Larson",
+        "given": "Jeffrey"
+      },
+      {
+        "family": "Lykov",
+        "given": "Danylo"
+      },
+      {
+        "family": "Minssen",
+        "given": "Pierre"
+      },
+      {
+        "family": "Sun",
+        "given": "Yue"
+      },
+      {
+        "family": "Alexeev",
+        "given": "Yuri"
+      },
+      {
+        "family": "Dreiling",
+        "given": "Joan M."
+      },
+      {
+        "family": "Gaebler",
+        "given": "John P."
+      },
+      {
+        "family": "Gatterman",
+        "given": "Thomas M."
+      },
+      {
+        "family": "Gerber",
+        "given": "Justin A."
+      },
+      {
+        "family": "Gilmore",
+        "given": "Kevin"
+      },
+      {
+        "family": "Gresh",
+        "given": "Dan"
+      },
+      {
+        "family": "Hewitt",
+        "given": "Nathan"
+      },
+      {
+        "family": "Horst",
+        "given": "Chandler V."
+      },
+      {
+        "family": "Hu",
+        "given": "Shaohan"
+      },
+      {
+        "family": "Johansen",
+        "given": "Jacob"
+      },
+      {
+        "family": "Matheny",
+        "given": "Mitchell"
+      },
+      {
+        "family": "Mengle",
+        "given": "Tanner"
+      },
+      {
+        "family": "Mills",
+        "given": "Michael"
+      },
+      {
+        "family": "Moses",
+        "given": "Steven A."
+      },
+      {
+        "family": "Neyenhuis",
+        "given": "Brian"
+      },
+      {
+        "family": "Siegfried",
+        "given": "Peter"
+      },
+      {
+        "family": "Yalovetzky",
+        "given": "Romina"
+      },
+      {
+        "family": "Pistoia",
+        "given": "Marco"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Shaydulin",
+        "given": "Ruslan"
+      },
+      {
+        "family": "Li",
+        "given": "Changhao"
+      },
+      {
+        "family": "Chakrabarti",
+        "given": "Shouvanik"
+      },
+      {
+        "family": "DeCross",
+        "given": "Matthew"
+      },
+      {
+        "family": "Herman",
+        "given": "Dylan"
+      },
+      {
+        "family": "Kumar",
+        "given": "Niraj"
+      },
+      {
+        "family": "Larson",
+        "given": "Jeffrey"
+      },
+      {
+        "family": "Lykov",
+        "given": "Danylo"
+      },
+      {
+        "family": "Minssen",
+        "given": "Pierre"
+      },
+      {
+        "family": "Sun",
+        "given": "Yue"
+      },
+      {
+        "family": "Alexeev",
+        "given": "Yuri"
+      },
+      {
+        "family": "Dreiling",
+        "given": "Joan M."
+      },
+      {
+        "family": "Gaebler",
+        "given": "John P."
+      },
+      {
+        "family": "Gatterman",
+        "given": "Thomas M."
+      },
+      {
+        "family": "Gerber",
+        "given": "Justin A."
+      },
+      {
+        "family": "Gilmore",
+        "given": "Kevin"
+      },
+      {
+        "family": "Gresh",
+        "given": "Dan"
+      },
+      {
+        "family": "Hewitt",
+        "given": "Nathan"
+      },
+      {
+        "family": "Horst",
+        "given": "Chandler V."
+      },
+      {
+        "family": "Hu",
+        "given": "Shaohan"
+      },
+      {
+        "family": "Johansen",
+        "given": "Jacob"
+      },
+      {
+        "family": "Matheny",
+        "given": "Mitchell"
+      },
+      {
+        "family": "Mengle",
+        "given": "Tanner"
+      },
+      {
+        "family": "Mills",
+        "given": "Michael"
+      },
+      {
+        "family": "Moses",
+        "given": "Steven A."
+      },
+      {
+        "family": "Neyenhuis",
+        "given": "Brian"
+      },
+      {
+        "family": "Siegfried",
+        "given": "Peter"
+      },
+      {
+        "family": "Yalovetzky",
+        "given": "Romina"
+      },
+      {
+        "family": "Pistoia",
+        "given": "Marco"
+      }
+    ]
+  },
+  {
+    "id": "egger2021warmstart",
+    "doi": "10.22331/q-2021-06-17-479",
+    "year": 2021,
+    "title": "Warm-starting quantum optimization",
+    "journal": "Quantum",
+    "volume": "5",
+    "issue": "",
+    "page": "479",
+    "authors": [
+      {
+        "family": "Egger",
+        "given": "Daniel J."
+      },
+      {
+        "family": "Mareček",
+        "given": "Jakub"
+      },
+      {
+        "family": "Woerner",
+        "given": "Stefan"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Egger",
+        "given": "Daniel J."
+      },
+      {
+        "family": "Mareček",
+        "given": "Jakub"
+      },
+      {
+        "family": "Woerner",
+        "given": "Stefan"
+      }
+    ]
+  },
+  {
+    "id": "tate2023warmstart",
+    "doi": "10.22331/q-2023-09-26-1121",
+    "year": 2023,
+    "title": "Warm-Started QAOA with Custom Mixers Provably Converges and Computationally Beats Goemans-Williamson&amp;apos;s Max-Cut at Low Circuit Depths",
+    "journal": "Quantum",
+    "volume": "7",
+    "issue": "",
+    "page": "1121",
+    "authors": [
+      {
+        "family": "Tate",
+        "given": "Reuben"
+      },
+      {
+        "family": "Moondra",
+        "given": "Jai"
+      },
+      {
+        "family": "Gard",
+        "given": "Bryan"
+      },
+      {
+        "family": "Mohler",
+        "given": "Greg"
+      },
+      {
+        "family": "Gupta",
+        "given": "Swati"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Tate",
+        "given": "Reuben"
+      },
+      {
+        "family": "Moondra",
+        "given": "Jai"
+      },
+      {
+        "family": "Gard",
+        "given": "Bryan"
+      },
+      {
+        "family": "Mohler",
+        "given": "Greg"
+      },
+      {
+        "family": "Gupta",
+        "given": "Swati"
+      }
+    ]
+  },
+  {
+    "id": "wurtz2021fixedangle",
+    "doi": "10.1103/PhysRevA.104.052419",
+    "year": 2021,
+    "title": "Fixed-angle conjectures for the quantum approximate optimization algorithm on regular MaxCut graphs",
+    "journal": "Physical Review A",
+    "volume": "104",
+    "issue": "5",
+    "page": "052419",
+    "authors": [
+      {
+        "family": "Wurtz",
+        "given": "Jonathan"
+      },
+      {
+        "family": "Lykov",
+        "given": "Danylo"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Wurtz",
+        "given": "Jonathan"
+      },
+      {
+        "family": "Lykov",
+        "given": "Danylo"
+      }
+    ]
+  },
+  {
+    "id": "akshay2021concentration",
+    "doi": "10.1103/PhysRevA.104.L010401",
+    "year": 2021,
+    "title": "Parameter concentrations in quantum approximate optimization",
+    "journal": "Physical Review A",
+    "volume": "104",
+    "issue": "1",
+    "page": "L010401",
+    "authors": [
+      {
+        "family": "Akshay",
+        "given": "V."
+      },
+      {
+        "family": "Rabinovich",
+        "given": "D."
+      },
+      {
+        "family": "Campos",
+        "given": "E."
+      },
+      {
+        "family": "Biamonte",
+        "given": "J."
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Akshay",
+        "given": "V."
+      },
+      {
+        "family": "Rabinovich",
+        "given": "D."
+      },
+      {
+        "family": "Campos",
+        "given": "E."
+      },
+      {
+        "family": "Biamonte",
+        "given": "J."
+      }
+    ]
+  },
+  {
+    "id": "harrigan2021nonplanar",
+    "doi": "10.1038/s41567-020-01105-y",
+    "year": 2021,
+    "title": "Quantum approximate optimization of non-planar graph problems on a planar superconducting processor",
+    "journal": "Nature Physics",
+    "volume": "17",
+    "issue": "3",
+    "page": "332-336",
+    "authors": [
+      {
+        "family": "Harrigan",
+        "given": "Matthew P."
+      },
+      {
+        "family": "Sung",
+        "given": "Kevin J."
+      },
+      {
+        "family": "Neeley",
+        "given": "Matthew"
+      },
+      {
+        "family": "Satzinger",
+        "given": "Kevin J."
+      },
+      {
+        "family": "Arute",
+        "given": "Frank"
+      },
+      {
+        "family": "Arya",
+        "given": "Kunal"
+      },
+      {
+        "family": "Atalaya",
+        "given": "Juan"
+      },
+      {
+        "family": "Bardin",
+        "given": "Joseph C."
+      },
+      {
+        "family": "Barends",
+        "given": "Rami"
+      },
+      {
+        "family": "Boixo",
+        "given": "Sergio"
+      },
+      {
+        "family": "Broughton",
+        "given": "Michael"
+      },
+      {
+        "family": "Buckley",
+        "given": "Bob B."
+      },
+      {
+        "family": "Buell",
+        "given": "David A."
+      },
+      {
+        "family": "Burkett",
+        "given": "Brian"
+      },
+      {
+        "family": "Bushnell",
+        "given": "Nicholas"
+      },
+      {
+        "family": "Chen",
+        "given": "Yu"
+      },
+      {
+        "family": "Chen",
+        "given": "Zijun"
+      },
+      {
+        "family": "Ben Chiaro",
+        "given": ""
+      },
+      {
+        "family": "Collins",
+        "given": "Roberto"
+      },
+      {
+        "family": "Courtney",
+        "given": "William"
+      },
+      {
+        "family": "Demura",
+        "given": "Sean"
+      },
+      {
+        "family": "Dunsworth",
+        "given": "Andrew"
+      },
+      {
+        "family": "Eppens",
+        "given": "Daniel"
+      },
+      {
+        "family": "Fowler",
+        "given": "Austin"
+      },
+      {
+        "family": "Foxen",
+        "given": "Brooks"
+      },
+      {
+        "family": "Gidney",
+        "given": "Craig"
+      },
+      {
+        "family": "Giustina",
+        "given": "Marissa"
+      },
+      {
+        "family": "Graff",
+        "given": "Rob"
+      },
+      {
+        "family": "Habegger",
+        "given": "Steve"
+      },
+      {
+        "family": "Ho",
+        "given": "Alan"
+      },
+      {
+        "family": "Hong",
+        "given": "Sabrina"
+      },
+      {
+        "family": "Huang",
+        "given": "Trent"
+      },
+      {
+        "family": "Ioffe",
+        "given": "L. B."
+      },
+      {
+        "family": "Isakov",
+        "given": "Sergei V."
+      },
+      {
+        "family": "Jeffrey",
+        "given": "Evan"
+      },
+      {
+        "family": "Jiang",
+        "given": "Zhang"
+      },
+      {
+        "family": "Jones",
+        "given": "Cody"
+      },
+      {
+        "family": "Kafri",
+        "given": "Dvir"
+      },
+      {
+        "family": "Kechedzhi",
+        "given": "Kostyantyn"
+      },
+      {
+        "family": "Kelly",
+        "given": "Julian"
+      },
+      {
+        "family": "Kim",
+        "given": "Seon"
+      },
+      {
+        "family": "Klimov",
+        "given": "Paul V."
+      },
+      {
+        "family": "Korotkov",
+        "given": "Alexander N."
+      },
+      {
+        "family": "Kostritsa",
+        "given": "Fedor"
+      },
+      {
+        "family": "Landhuis",
+        "given": "David"
+      },
+      {
+        "family": "Laptev",
+        "given": "Pavel"
+      },
+      {
+        "family": "Lindmark",
+        "given": "Mike"
+      },
+      {
+        "family": "Leib",
+        "given": "Martin"
+      },
+      {
+        "family": "Martin",
+        "given": "Orion"
+      },
+      {
+        "family": "Martinis",
+        "given": "John M."
+      },
+      {
+        "family": "McClean",
+        "given": "Jarrod R."
+      },
+      {
+        "family": "McEwen",
+        "given": "Matt"
+      },
+      {
+        "family": "Megrant",
+        "given": "Anthony"
+      },
+      {
+        "family": "Mi",
+        "given": "Xiao"
+      },
+      {
+        "family": "Mohseni",
+        "given": "Masoud"
+      },
+      {
+        "family": "Mruczkiewicz",
+        "given": "Wojciech"
+      },
+      {
+        "family": "Mutus",
+        "given": "Josh"
+      },
+      {
+        "family": "Naaman",
+        "given": "Ofer"
+      },
+      {
+        "family": "Neill",
+        "given": "Charles"
+      },
+      {
+        "family": "Neukart",
+        "given": "Florian"
+      },
+      {
+        "family": "Niu",
+        "given": "Murphy Yuezhen"
+      },
+      {
+        "family": "O’Brien",
+        "given": "Thomas E."
+      },
+      {
+        "family": "O’Gorman",
+        "given": "Bryan"
+      },
+      {
+        "family": "Ostby",
+        "given": "Eric"
+      },
+      {
+        "family": "Petukhov",
+        "given": "Andre"
+      },
+      {
+        "family": "Putterman",
+        "given": "Harald"
+      },
+      {
+        "family": "Quintana",
+        "given": "Chris"
+      },
+      {
+        "family": "Roushan",
+        "given": "Pedram"
+      },
+      {
+        "family": "Rubin",
+        "given": "Nicholas C."
+      },
+      {
+        "family": "Sank",
+        "given": "Daniel"
+      },
+      {
+        "family": "Skolik",
+        "given": "Andrea"
+      },
+      {
+        "family": "Smelyanskiy",
+        "given": "Vadim"
+      },
+      {
+        "family": "Strain",
+        "given": "Doug"
+      },
+      {
+        "family": "Streif",
+        "given": "Michael"
+      },
+      {
+        "family": "Szalay",
+        "given": "Marco"
+      },
+      {
+        "family": "Vainsencher",
+        "given": "Amit"
+      },
+      {
+        "family": "White",
+        "given": "Theodore"
+      },
+      {
+        "family": "Yao",
+        "given": "Z. Jamie"
+      },
+      {
+        "family": "Yeh",
+        "given": "Ping"
+      },
+      {
+        "family": "Zalcman",
+        "given": "Adam"
+      },
+      {
+        "family": "Zhou",
+        "given": "Leo"
+      },
+      {
+        "family": "Neven",
+        "given": "Hartmut"
+      },
+      {
+        "family": "Bacon",
+        "given": "Dave"
+      },
+      {
+        "family": "Lucero",
+        "given": "Erik"
+      },
+      {
+        "family": "Farhi",
+        "given": "Edward"
+      },
+      {
+        "family": "Babbush",
+        "given": "Ryan"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Harrigan",
+        "given": "Matthew P."
+      },
+      {
+        "family": "Sung",
+        "given": "Kevin J."
+      },
+      {
+        "family": "Neeley",
+        "given": "Matthew"
+      },
+      {
+        "family": "Satzinger",
+        "given": "Kevin J."
+      },
+      {
+        "family": "Arute",
+        "given": "Frank"
+      },
+      {
+        "family": "Arya",
+        "given": "Kunal"
+      },
+      {
+        "family": "Atalaya",
+        "given": "Juan"
+      },
+      {
+        "family": "Bardin",
+        "given": "Joseph C."
+      },
+      {
+        "family": "Barends",
+        "given": "Rami"
+      },
+      {
+        "family": "Boixo",
+        "given": "Sergio"
+      },
+      {
+        "family": "Broughton",
+        "given": "Michael"
+      },
+      {
+        "family": "Buckley",
+        "given": "Bob B."
+      },
+      {
+        "family": "Buell",
+        "given": "David A."
+      },
+      {
+        "family": "Burkett",
+        "given": "Brian"
+      },
+      {
+        "family": "Bushnell",
+        "given": "Nicholas"
+      },
+      {
+        "family": "Chen",
+        "given": "Yu"
+      },
+      {
+        "family": "Chen",
+        "given": "Zijun"
+      },
+      {
+        "family": "Ben Chiaro",
+        "given": ""
+      },
+      {
+        "family": "Collins",
+        "given": "Roberto"
+      },
+      {
+        "family": "Courtney",
+        "given": "William"
+      },
+      {
+        "family": "Demura",
+        "given": "Sean"
+      },
+      {
+        "family": "Dunsworth",
+        "given": "Andrew"
+      },
+      {
+        "family": "Eppens",
+        "given": "Daniel"
+      },
+      {
+        "family": "Fowler",
+        "given": "Austin"
+      },
+      {
+        "family": "Foxen",
+        "given": "Brooks"
+      },
+      {
+        "family": "Gidney",
+        "given": "Craig"
+      },
+      {
+        "family": "Giustina",
+        "given": "Marissa"
+      },
+      {
+        "family": "Graff",
+        "given": "Rob"
+      },
+      {
+        "family": "Habegger",
+        "given": "Steve"
+      },
+      {
+        "family": "Ho",
+        "given": "Alan"
+      },
+      {
+        "family": "Hong",
+        "given": "Sabrina"
+      },
+      {
+        "family": "Huang",
+        "given": "Trent"
+      },
+      {
+        "family": "Ioffe",
+        "given": "L. B."
+      },
+      {
+        "family": "Isakov",
+        "given": "Sergei V."
+      },
+      {
+        "family": "Jeffrey",
+        "given": "Evan"
+      },
+      {
+        "family": "Jiang",
+        "given": "Zhang"
+      },
+      {
+        "family": "Jones",
+        "given": "Cody"
+      },
+      {
+        "family": "Kafri",
+        "given": "Dvir"
+      },
+      {
+        "family": "Kechedzhi",
+        "given": "Kostyantyn"
+      },
+      {
+        "family": "Kelly",
+        "given": "Julian"
+      },
+      {
+        "family": "Kim",
+        "given": "Seon"
+      },
+      {
+        "family": "Klimov",
+        "given": "Paul V."
+      },
+      {
+        "family": "Korotkov",
+        "given": "Alexander N."
+      },
+      {
+        "family": "Kostritsa",
+        "given": "Fedor"
+      },
+      {
+        "family": "Landhuis",
+        "given": "David"
+      },
+      {
+        "family": "Laptev",
+        "given": "Pavel"
+      },
+      {
+        "family": "Lindmark",
+        "given": "Mike"
+      },
+      {
+        "family": "Leib",
+        "given": "Martin"
+      },
+      {
+        "family": "Martin",
+        "given": "Orion"
+      },
+      {
+        "family": "Martinis",
+        "given": "John M."
+      },
+      {
+        "family": "McClean",
+        "given": "Jarrod R."
+      },
+      {
+        "family": "McEwen",
+        "given": "Matt"
+      },
+      {
+        "family": "Megrant",
+        "given": "Anthony"
+      },
+      {
+        "family": "Mi",
+        "given": "Xiao"
+      },
+      {
+        "family": "Mohseni",
+        "given": "Masoud"
+      },
+      {
+        "family": "Mruczkiewicz",
+        "given": "Wojciech"
+      },
+      {
+        "family": "Mutus",
+        "given": "Josh"
+      },
+      {
+        "family": "Naaman",
+        "given": "Ofer"
+      },
+      {
+        "family": "Neill",
+        "given": "Charles"
+      },
+      {
+        "family": "Neukart",
+        "given": "Florian"
+      },
+      {
+        "family": "Niu",
+        "given": "Murphy Yuezhen"
+      },
+      {
+        "family": "O’Brien",
+        "given": "Thomas E."
+      },
+      {
+        "family": "O’Gorman",
+        "given": "Bryan"
+      },
+      {
+        "family": "Ostby",
+        "given": "Eric"
+      },
+      {
+        "family": "Petukhov",
+        "given": "Andre"
+      },
+      {
+        "family": "Putterman",
+        "given": "Harald"
+      },
+      {
+        "family": "Quintana",
+        "given": "Chris"
+      },
+      {
+        "family": "Roushan",
+        "given": "Pedram"
+      },
+      {
+        "family": "Rubin",
+        "given": "Nicholas C."
+      },
+      {
+        "family": "Sank",
+        "given": "Daniel"
+      },
+      {
+        "family": "Skolik",
+        "given": "Andrea"
+      },
+      {
+        "family": "Smelyanskiy",
+        "given": "Vadim"
+      },
+      {
+        "family": "Strain",
+        "given": "Doug"
+      },
+      {
+        "family": "Streif",
+        "given": "Michael"
+      },
+      {
+        "family": "Szalay",
+        "given": "Marco"
+      },
+      {
+        "family": "Vainsencher",
+        "given": "Amit"
+      },
+      {
+        "family": "White",
+        "given": "Theodore"
+      },
+      {
+        "family": "Yao",
+        "given": "Z. Jamie"
+      },
+      {
+        "family": "Yeh",
+        "given": "Ping"
+      },
+      {
+        "family": "Zalcman",
+        "given": "Adam"
+      },
+      {
+        "family": "Zhou",
+        "given": "Leo"
+      },
+      {
+        "family": "Neven",
+        "given": "Hartmut"
+      },
+      {
+        "family": "Bacon",
+        "given": "Dave"
+      },
+      {
+        "family": "Lucero",
+        "given": "Erik"
+      },
+      {
+        "family": "Farhi",
+        "given": "Edward"
+      },
+      {
+        "family": "Babbush",
+        "given": "Ryan"
+      }
+    ]
+  },
+  {
+    "id": "lotshaw2021empirical",
+    "doi": "10.1007/s11128-021-03342-3",
+    "year": 2021,
+    "title": "Empirical performance bounds for quantum approximate optimization",
+    "journal": "Quantum Information Processing",
+    "volume": "20",
+    "issue": "12",
+    "page": "403",
+    "authors": [
+      {
+        "family": "Lotshaw",
+        "given": "Phillip C."
+      },
+      {
+        "family": "Humble",
+        "given": "Travis S."
+      },
+      {
+        "family": "Herrman",
+        "given": "Rebekah"
+      },
+      {
+        "family": "Ostrowski",
+        "given": "James"
+      },
+      {
+        "family": "Siopsis",
+        "given": "George"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Lotshaw",
+        "given": "Phillip C."
+      },
+      {
+        "family": "Humble",
+        "given": "Travis S."
+      },
+      {
+        "family": "Herrman",
+        "given": "Rebekah"
+      },
+      {
+        "family": "Ostrowski",
+        "given": "James"
+      },
+      {
+        "family": "Siopsis",
+        "given": "George"
+      }
+    ]
+  },
+  {
+    "id": "sack2021annealing",
+    "doi": "10.22331/q-2021-07-01-491",
+    "year": 2021,
+    "title": "Quantum annealing initialization of the quantum approximate optimization algorithm",
+    "journal": "Quantum",
+    "volume": "5",
+    "issue": "",
+    "page": "491",
+    "authors": [
+      {
+        "family": "Sack",
+        "given": "Stefan H."
+      },
+      {
+        "family": "Serbyn",
+        "given": "Maksym"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Sack",
+        "given": "Stefan H."
+      },
+      {
+        "family": "Serbyn",
+        "given": "Maksym"
+      }
+    ]
+  },
+  {
+    "id": "herrman2022ma_qaoa",
+    "doi": "10.1038/s41598-022-10555-8",
+    "year": 2022,
+    "title": "Multi-angle quantum approximate optimization algorithm",
+    "journal": "Scientific Reports",
+    "volume": "12",
+    "issue": "1",
+    "page": "6781",
+    "authors": [
+      {
+        "family": "Herrman",
+        "given": "Rebekah"
+      },
+      {
+        "family": "Lotshaw",
+        "given": "Phillip C."
+      },
+      {
+        "family": "Ostrowski",
+        "given": "James"
+      },
+      {
+        "family": "Humble",
+        "given": "Travis S."
+      },
+      {
+        "family": "Siopsis",
+        "given": "George"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Herrman",
+        "given": "Rebekah"
+      },
+      {
+        "family": "Lotshaw",
+        "given": "Phillip C."
+      },
+      {
+        "family": "Ostrowski",
+        "given": "James"
+      },
+      {
+        "family": "Humble",
+        "given": "Travis S."
+      },
+      {
+        "family": "Siopsis",
+        "given": "George"
+      }
+    ]
+  },
+  {
+    "id": "gaidai2024maqaoa",
+    "doi": "10.1038/s41598-024-69643-6",
+    "year": 2024,
+    "title": "Performance analysis of multi-angle QAOA for $$p &gt; 1$$",
+    "journal": "Scientific Reports",
+    "volume": "14",
+    "issue": "1",
+    "page": "18911",
+    "authors": [
+      {
+        "family": "Gaidai",
+        "given": "Igor"
+      },
+      {
+        "family": "Herrman",
+        "given": "Rebekah"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Gaidai",
+        "given": "Igor"
+      },
+      {
+        "family": "Herrman",
+        "given": "Rebekah"
+      }
+    ]
+  },
+  {
+    "id": "mohammad2024meta",
+    "doi": "10.1038/s41598-024-59618-y",
+    "year": 2024,
+    "title": "Meta-optimization of resources on quantum computers",
+    "journal": "Scientific Reports",
+    "volume": "14",
+    "issue": "1",
+    "page": "10312",
+    "authors": [
+      {
+        "family": "Mohammad",
+        "given": "Ijaz Ahamed"
+      },
+      {
+        "family": "Pivoluska",
+        "given": "Matej"
+      },
+      {
+        "family": "Plesch",
+        "given": "Martin"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Mohammad",
+        "given": "Ijaz Ahamed"
+      },
+      {
+        "family": "Pivoluska",
+        "given": "Matej"
+      },
+      {
+        "family": "Plesch",
+        "given": "Martin"
+      }
+    ]
+  },
+  {
+    "id": "optimizer2024scirep",
+    "doi": "10.1038/s41598-024-66625-6",
+    "year": 2024,
+    "title": "The effect of classical optimizers and Ansatz depth on QAOA performance in noisy devices",
+    "journal": "Scientific Reports",
+    "volume": "14",
+    "issue": "1",
+    "page": "16011",
+    "authors": [
+      {
+        "family": "Pellow-Jarman",
+        "given": "Aidan"
+      },
+      {
+        "family": "McFarthing",
+        "given": "Shane"
+      },
+      {
+        "family": "Sinayskiy",
+        "given": "Ilya"
+      },
+      {
+        "family": "Park",
+        "given": "Daniel K."
+      },
+      {
+        "family": "Pillay",
+        "given": "Anban"
+      },
+      {
+        "family": "Petruccione",
+        "given": "Francesco"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Pellow-Jarman",
+        "given": "Aidan"
+      },
+      {
+        "family": "McFarthing",
+        "given": "Shane"
+      },
+      {
+        "family": "Sinayskiy",
+        "given": "Ilya"
+      },
+      {
+        "family": "Park",
+        "given": "Daniel K."
+      },
+      {
+        "family": "Pillay",
+        "given": "Anban"
+      },
+      {
+        "family": "Petruccione",
+        "given": "Francesco"
+      }
+    ]
+  },
+  {
+    "id": "warmstart2024scirep",
+    "doi": "10.1038/s41598-023-50406-8",
+    "year": 2024,
+    "title": "Systematic study on the dependence of the warm-start quantum approximate optimization algorithm on approximate solutions",
+    "journal": "Scientific Reports",
+    "volume": "14",
+    "issue": "1",
+    "page": "1167",
+    "authors": [
+      {
+        "family": "Okada",
+        "given": "Ken N."
+      },
+      {
+        "family": "Nishi",
+        "given": "Hirofumi"
+      },
+      {
+        "family": "Kosugi",
+        "given": "Taichi"
+      },
+      {
+        "family": "Matsushita",
+        "given": "Yu-ichiro"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Okada",
+        "given": "Ken N."
+      },
+      {
+        "family": "Nishi",
+        "given": "Hirofumi"
+      },
+      {
+        "family": "Kosugi",
+        "given": "Taichi"
+      },
+      {
+        "family": "Matsushita",
+        "given": "Yu-ichiro"
+      }
+    ]
+  },
+  {
+    "id": "he2025qrao",
+    "doi": "10.1038/s41598-025-13543-w",
+    "year": 2025,
+    "title": "Non-variational quantum random access optimization with alternating operator ansatz",
+    "journal": "Scientific Reports",
+    "volume": "15",
+    "issue": "1",
+    "page": "29191",
+    "authors": [
+      {
+        "family": "He",
+        "given": "Zichang"
+      },
+      {
+        "family": "Raymond",
+        "given": "Rudy"
+      },
+      {
+        "family": "Shaydulin",
+        "given": "Ruslan"
+      },
+      {
+        "family": "Pistoia",
+        "given": "Marco"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "He",
+        "given": "Zichang"
+      },
+      {
+        "family": "Raymond",
+        "given": "Rudy"
+      },
+      {
+        "family": "Shaydulin",
+        "given": "Ruslan"
+      },
+      {
+        "family": "Pistoia",
+        "given": "Marco"
+      }
+    ]
+  },
+  {
+    "id": "otaru2026autoclave",
+    "doi": "10.1038/s41598-026-75912-3",
+    "year": 2026,
+    "title": "Resource-aware QAOA for autoclave batch scheduling in composite manufacturing using QUBO decomposition and parameter transfer",
+    "journal": "Scientific Reports",
+    "volume": "16",
+    "issue": "1",
+    "page": "37838",
+    "authors": [
+      {
+        "family": "Otaru",
+        "given": "Abdulrazak Jinadu"
+      },
+      {
+        "family": "Barah",
+        "given": "Obinna Onyebuchi"
+      },
+      {
+        "family": "Bori",
+        "given": "Ige"
+      },
+      {
+        "family": "Zaid",
+        "given": "Zaid Abdulhamid Alhulaybi Albin"
+      },
+      {
+        "family": "AlMuhaysh",
+        "given": "Khalad A."
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Otaru",
+        "given": "Abdulrazak Jinadu"
+      },
+      {
+        "family": "Barah",
+        "given": "Obinna Onyebuchi"
+      },
+      {
+        "family": "Bori",
+        "given": "Ige"
+      },
+      {
+        "family": "Zaid",
+        "given": "Zaid Abdulhamid Alhulaybi Albin"
+      },
+      {
+        "family": "AlMuhaysh",
+        "given": "Khalad A."
+      }
+    ]
+  },
+  {
+    "id": "azfar2026linearchain",
+    "doi": "10.1038/s41598-026-70696-y",
+    "year": 2026,
+    "title": "Improving QAOA feasibility and hardware performance for vehicle routing via linear chain and ramp schedules",
+    "journal": "Scientific Reports",
+    "volume": "16",
+    "issue": "1",
+    "page": "39508",
+    "authors": [
+      {
+        "family": "Azfar",
+        "given": "Talha"
+      },
+      {
+        "family": "Ke",
+        "given": "Ruimin"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Azfar",
+        "given": "Talha"
+      },
+      {
+        "family": "Ke",
+        "given": "Ruimin"
+      }
+    ]
+  },
+  {
+    "id": "takabayashi2026qubo",
+    "doi": "10.1038/s41598-026-73188-1",
+    "year": 2026,
+    "title": "QUBO sampling for mixed binary quadratic programming without continuous variable binarization",
+    "journal": "Scientific Reports",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "authors": [
+      {
+        "family": "Takabayashi",
+        "given": "Taisei"
+      },
+      {
+        "family": "Ohzeki",
+        "given": "Masayuki"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Takabayashi",
+        "given": "Taisei"
+      },
+      {
+        "family": "Ohzeki",
+        "given": "Masayuki"
+      }
+    ]
+  },
+  {
+    "id": "almaguer2026crosstalk",
+    "doi": "10.1038/s41598-026-70466-w",
+    "year": 2026,
+    "title": "Configuration dependent crosstalk amplification in superconducting quantum processors",
+    "journal": "Scientific Reports",
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "authors": [
+      {
+        "family": "Almaguer-Angeles",
+        "given": "Fernando"
+      },
+      {
+        "family": "Ruas-Dieguez",
+        "given": "Pedro"
+      },
+      {
+        "family": "Shenoy Hejmadi",
+        "given": "Akshata"
+      },
+      {
+        "family": "Pawłowski",
+        "given": "Marcin"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Almaguer-Angeles",
+        "given": "Fernando"
+      },
+      {
+        "family": "Ruas-Dieguez",
+        "given": "Pedro"
+      },
+      {
+        "family": "Shenoy Hejmadi",
+        "given": "Akshata"
+      },
+      {
+        "family": "Pawłowski",
+        "given": "Marcin"
+      }
+    ]
+  },
+  {
+    "id": "oleary2025surrogate",
+    "doi": "10.1038/s42005-025-02423-4",
+    "year": 2025,
+    "title": "Efficient online quantum circuit learning with no upfront training",
+    "journal": "Communications Physics",
+    "volume": "8",
+    "issue": "1",
+    "page": "514",
+    "authors": [
+      {
+        "family": "O’Leary",
+        "given": "Tom"
+      },
+      {
+        "family": "Czarnik",
+        "given": "Piotr"
+      },
+      {
+        "family": "Pelofske",
+        "given": "Elijah"
+      },
+      {
+        "family": "Sornborger",
+        "given": "Andrew T."
+      },
+      {
+        "family": "McKerns",
+        "given": "Michael"
+      },
+      {
+        "family": "Cincio",
+        "given": "Lukasz"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "O’Leary",
+        "given": "Tom"
+      },
+      {
+        "family": "Czarnik",
+        "given": "Piotr"
+      },
+      {
+        "family": "Pelofske",
+        "given": "Elijah"
+      },
+      {
+        "family": "Sornborger",
+        "given": "Andrew T."
+      },
+      {
+        "family": "McKerns",
+        "given": "Michael"
+      },
+      {
+        "family": "Cincio",
+        "given": "Lukasz"
+      }
+    ]
+  },
+  {
+    "id": "montanez2025linearramp",
+    "doi": "10.1038/s41534-025-01082-1",
+    "year": 2025,
+    "title": "Toward a linear-ramp QAOA protocol: evidence of a scaling advantage in solving some combinatorial optimization problems",
+    "journal": "npj Quantum Information",
+    "volume": "11",
+    "issue": "1",
+    "page": "131",
+    "authors": [
+      {
+        "family": "Montañez-Barrera",
+        "given": "J. A."
+      },
+      {
+        "family": "Michielsen",
+        "given": "Kristel"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Montañez-Barrera",
+        "given": "J. A."
+      },
+      {
+        "family": "Michielsen",
+        "given": "Kristel"
+      }
+    ]
+  },
+  {
+    "id": "barron2024cvar",
+    "doi": "10.1038/s43588-024-00709-1",
+    "year": 2024,
+    "title": "Provable bounds for noise-free expectation values computed from noisy samples",
+    "journal": "Nature Computational Science",
+    "volume": "4",
+    "issue": "11",
+    "page": "865-875",
+    "authors": [
+      {
+        "family": "Barron",
+        "given": "Samantha V."
+      },
+      {
+        "family": "Egger",
+        "given": "Daniel J."
+      },
+      {
+        "family": "Pelofske",
+        "given": "Elijah"
+      },
+      {
+        "family": "Bärtschi",
+        "given": "Andreas"
+      },
+      {
+        "family": "Eidenbenz",
+        "given": "Stephan"
+      },
+      {
+        "family": "Lehmkuehler",
+        "given": "Matthis"
+      },
+      {
+        "family": "Woerner",
+        "given": "Stefan"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Barron",
+        "given": "Samantha V."
+      },
+      {
+        "family": "Egger",
+        "given": "Daniel J."
+      },
+      {
+        "family": "Pelofske",
+        "given": "Elijah"
+      },
+      {
+        "family": "Bärtschi",
+        "given": "Andreas"
+      },
+      {
+        "family": "Eidenbenz",
+        "given": "Stephan"
+      },
+      {
+        "family": "Lehmkuehler",
+        "given": "Matthis"
+      },
+      {
+        "family": "Woerner",
+        "given": "Stefan"
+      }
+    ]
+  },
+  {
+    "id": "larocca2025barren",
+    "doi": "10.1038/s42254-025-00813-9",
+    "year": 2025,
+    "title": "Barren plateaus in variational quantum computing",
+    "journal": "Nature Reviews Physics",
+    "volume": "7",
+    "issue": "4",
+    "page": "174-189",
+    "authors": [
+      {
+        "family": "Larocca",
+        "given": "Martín"
+      },
+      {
+        "family": "Thanasilp",
+        "given": "Supanut"
+      },
+      {
+        "family": "Wang",
+        "given": "Samson"
+      },
+      {
+        "family": "Sharma",
+        "given": "Kunal"
+      },
+      {
+        "family": "Biamonte",
+        "given": "Jacob"
+      },
+      {
+        "family": "Coles",
+        "given": "Patrick J."
+      },
+      {
+        "family": "Cincio",
+        "given": "Lukasz"
+      },
+      {
+        "family": "McClean",
+        "given": "Jarrod R."
+      },
+      {
+        "family": "Holmes",
+        "given": "Zoë"
+      },
+      {
+        "family": "Cerezo",
+        "given": "M."
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Larocca",
+        "given": "Martín"
+      },
+      {
+        "family": "Thanasilp",
+        "given": "Supanut"
+      },
+      {
+        "family": "Wang",
+        "given": "Samson"
+      },
+      {
+        "family": "Sharma",
+        "given": "Kunal"
+      },
+      {
+        "family": "Biamonte",
+        "given": "Jacob"
+      },
+      {
+        "family": "Coles",
+        "given": "Patrick J."
+      },
+      {
+        "family": "Cincio",
+        "given": "Lukasz"
+      },
+      {
+        "family": "McClean",
+        "given": "Jarrod R."
+      },
+      {
+        "family": "Holmes",
+        "given": "Zoë"
+      },
+      {
+        "family": "Cerezo",
+        "given": "M."
+      }
+    ]
+  },
+  {
+    "id": "stilck2021limitations",
+    "doi": "10.1038/s41567-021-01356-3",
+    "year": 2021,
+    "title": "Limitations of optimization algorithms on noisy quantum devices",
+    "journal": "Nature Physics",
+    "volume": "17",
+    "issue": "11",
+    "page": "1221-1227",
+    "authors": [
+      {
+        "family": "Stilck França",
+        "given": "Daniel"
+      },
+      {
+        "family": "García-Patrón",
+        "given": "Raul"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Stilck França",
+        "given": "Daniel"
+      },
+      {
+        "family": "García-Patrón",
+        "given": "Raul"
+      }
+    ]
+  },
+  {
+    "id": "arrasmith2021frugal",
+    "doi": "10.22331/q-2021-10-05-558",
+    "year": 2021,
+    "title": "Effect of barren plateaus on gradient-free optimization",
+    "journal": "Quantum",
+    "volume": "5",
+    "issue": "",
+    "page": "558",
+    "authors": [
+      {
+        "family": "Arrasmith",
+        "given": "Andrew"
+      },
+      {
+        "family": "Cerezo",
+        "given": "M."
+      },
+      {
+        "family": "Czarnik",
+        "given": "Piotr"
+      },
+      {
+        "family": "Cincio",
+        "given": "Lukasz"
+      },
+      {
+        "family": "Coles",
+        "given": "Patrick J."
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Arrasmith",
+        "given": "Andrew"
+      },
+      {
+        "family": "Cerezo",
+        "given": "M."
+      },
+      {
+        "family": "Czarnik",
+        "given": "Piotr"
+      },
+      {
+        "family": "Cincio",
+        "given": "Lukasz"
+      },
+      {
+        "family": "Coles",
+        "given": "Patrick J."
+      }
+    ]
+  },
+  {
+    "id": "boulebnane2024sat",
+    "doi": "10.1103/PRXQuantum.5.030348",
+    "year": 2024,
+    "title": "Solving Boolean Satisfiability Problems With The Quantum Approximate Optimization Algorithm",
+    "journal": "PRX Quantum",
+    "volume": "5",
+    "issue": "3",
+    "page": "030348",
+    "authors": [
+      {
+        "family": "Boulebnane",
+        "given": "Sami"
+      },
+      {
+        "family": "Montanaro",
+        "given": "Ashley"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Boulebnane",
+        "given": "Sami"
+      },
+      {
+        "family": "Montanaro",
+        "given": "Ashley"
+      }
+    ]
+  },
+  {
+    "id": "bravyi2022coloring",
+    "doi": "10.22331/q-2022-03-30-678",
+    "year": 2022,
+    "title": "Hybrid quantum-classical algorithms for approximate graph coloring",
+    "journal": "Quantum",
+    "volume": "6",
+    "issue": "",
+    "page": "678",
+    "authors": [
+      {
+        "family": "Bravyi",
+        "given": "Sergey"
+      },
+      {
+        "family": "Kliesch",
+        "given": "Alexander"
+      },
+      {
+        "family": "Koenig",
+        "given": "Robert"
+      },
+      {
+        "family": "Tang",
+        "given": "Eugene"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Bravyi",
+        "given": "Sergey"
+      },
+      {
+        "family": "Kliesch",
+        "given": "Alexander"
+      },
+      {
+        "family": "Koenig",
+        "given": "Robert"
+      },
+      {
+        "family": "Tang",
+        "given": "Eugene"
+      }
+    ]
+  },
+  {
+    "id": "qst2024maxcut",
+    "doi": "10.1088/2058-9565/ad200a",
+    "year": 2024,
+    "title": "An expressive ansatz for low-depth quantum approximate optimisation",
+    "journal": "Quantum Science and Technology",
+    "volume": "9",
+    "issue": "2",
+    "page": "025010",
+    "authors": [
+      {
+        "family": "Vijendran",
+        "given": "V"
+      },
+      {
+        "family": "Das",
+        "given": "Aritra"
+      },
+      {
+        "family": "Koh",
+        "given": "Dax Enshan"
+      },
+      {
+        "family": "Assad",
+        "given": "Syed M"
+      },
+      {
+        "family": "Lam",
+        "given": "Ping Koy"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Vijendran",
+        "given": "V"
+      },
+      {
+        "family": "Das",
+        "given": "Aritra"
+      },
+      {
+        "family": "Koh",
+        "given": "Dax Enshan"
+      },
+      {
+        "family": "Assad",
+        "given": "Syed M"
+      },
+      {
+        "family": "Lam",
+        "given": "Ping Koy"
+      }
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "stage_name": "smoke",
+  "description": "Fast end-to-end smoke check verifying dual-GPU/CPU hybrid execution, atomic checkpoints, validation lock, and analysis.",
+  "dataset": {
+    "master_seed": 130001,
+    "sizes": [12],
+    "splits": {
+      "train": { "count_per_size": 4, "weight_dists": ["source"] },
+      "validation": { "count_per_size": 4, "weight_dists": ["source"] },
+      "test": { "count_per_size": 6, "weight_dists": ["source", "target_shift"] }
+    }
+  },
+  "experiment": {
+    "depths": [1, 2],
+    "budgets": [256],
+    "replicates": 2,
+    "scale_mode": "mean",
+    "probe_step_rad": 0.1,
+    "compare_linear_ramp": true,
+    "validation_tune_fractions": [0.25, 0.50],
+    "validation_optimizers": ["cobyla", "coord_search"],
+    "validation_taus": [0.0, 1.0, 2.0],
+    "refine_batch_size": 16,
+    "readout_error": 0.0,
+    "test_policies": [
+      "A_transfer",
+      "B_retune",
+      "C_adaptive",
+      "D_probe_reuse",
+      "D_probe_retune",
+      "C_feature_selector",
+      "E_uniform",
+      "E_local_search_1x",
+      "E_local_search_4x"
+    ]
+  }
+}

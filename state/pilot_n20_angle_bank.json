@@ -1,0 +1,194 @@
+{
+  "bank_hash": "3c89aafa7deef3207fabbfe916407b4c9cde9d084b9cad4626dcae847036e1ae",
+  "device_calibrated": "cuda:0",
+  "entries": {
+    "n20_p2": {
+      "depth": 2,
+      "linear_ramp": {
+        "angles": [
+          0.3990841043141897,
+          0.7981682086283794,
+          0.5315952299425946,
+          0.2657976149712973
+        ],
+        "betas": [
+          0.5315952299425946,
+          0.2657976149712973
+        ],
+        "depth": 2,
+        "gammas": [
+          0.3990841043141897,
+          0.7981682086283794
+        ],
+        "init_name": "linear_ramp",
+        "offline_graph_evals": 708,
+        "offline_simulator_evals": 59,
+        "offline_wall_seconds": 8.261996199958958,
+        "perturbation": {
+          "all_candidate_scores": [
+            {
+              "coord": 0,
+              "mean_expected_cut": 70.31867500646682,
+              "sign": 1.0
+            },
+            {
+              "coord": 0,
+              "mean_expected_cut": 69.37779031710484,
+              "sign": -1.0
+            },
+            {
+              "coord": 1,
+              "mean_expected_cut": 69.79028092409564,
+              "sign": 1.0
+            },
+            {
+              "coord": 1,
+              "mean_expected_cut": 70.20420304113055,
+              "sign": -1.0
+            },
+            {
+              "coord": 2,
+              "mean_expected_cut": 69.09846854774321,
+              "sign": 1.0
+            },
+            {
+              "coord": 2,
+              "mean_expected_cut": 69.69044111406923,
+              "sign": -1.0
+            },
+            {
+              "coord": 3,
+              "mean_expected_cut": 69.72697878258042,
+              "sign": 1.0
+            },
+            {
+              "coord": 3,
+              "mean_expected_cut": 68.59104935493974,
+              "sign": -1.0
+            }
+          ],
+          "candidate_angles": [
+            0.4990841043141897,
+            0.7981682086283794,
+            0.5315952299425946,
+            0.2657976149712973
+          ],
+          "coord_index": 0,
+          "delta": [
+            0.1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offline_graph_evals": 96,
+          "offline_simulator_evals": 8,
+          "offline_wall_seconds": 0.8402988999150693,
+          "sign": 1.0,
+          "step_rad": 0.1,
+          "train_mean_expected_cut": 70.31867500646682
+        },
+        "ramp_params": {
+          "beta_max": 0.5315952299425946,
+          "gamma_max": 0.7981682086283794
+        },
+        "scale_mode": "mean",
+        "train_mean_expected_cut": 70.55485063528042
+      },
+      "n_nodes": 20,
+      "transfer_scaled": {
+        "angles": [
+          0.42644938272610583,
+          0.7967426349243167,
+          0.542674426175997,
+          0.28736533875443654
+        ],
+        "betas": [
+          0.542674426175997,
+          0.28736533875443654
+        ],
+        "depth": 2,
+        "gammas": [
+          0.42644938272610583,
+          0.7967426349243167
+        ],
+        "init_name": "transfer_scaled",
+        "offline_graph_evals": 960,
+        "offline_simulator_evals": 80,
+        "offline_wall_seconds": 10.6360462999437,
+        "perturbation": {
+          "all_candidate_scores": [
+            {
+              "coord": 0,
+              "mean_expected_cut": 69.9607740600916,
+              "sign": 1.0
+            },
+            {
+              "coord": 0,
+              "mean_expected_cut": 69.95320135187016,
+              "sign": -1.0
+            },
+            {
+              "coord": 1,
+              "mean_expected_cut": 70.0022090303102,
+              "sign": 1.0
+            },
+            {
+              "coord": 1,
+              "mean_expected_cut": 70.07635259626831,
+              "sign": -1.0
+            },
+            {
+              "coord": 2,
+              "mean_expected_cut": 69.15917329326662,
+              "sign": 1.0
+            },
+            {
+              "coord": 2,
+              "mean_expected_cut": 69.79855491396721,
+              "sign": -1.0
+            },
+            {
+              "coord": 3,
+              "mean_expected_cut": 69.26230280990369,
+              "sign": 1.0
+            },
+            {
+              "coord": 3,
+              "mean_expected_cut": 69.24218902816516,
+              "sign": -1.0
+            }
+          ],
+          "candidate_angles": [
+            0.42644938272610583,
+            0.6967426349243168,
+            0.542674426175997,
+            0.28736533875443654
+          ],
+          "coord_index": 1,
+          "delta": [
+            0.0,
+            -0.1,
+            0.0,
+            0.0
+          ],
+          "offline_graph_evals": 96,
+          "offline_simulator_evals": 8,
+          "offline_wall_seconds": 0.8347955000353977,
+          "sign": -1.0,
+          "step_rad": 0.1,
+          "train_mean_expected_cut": 70.07635259626831
+        },
+        "reference_angles": [
+          0.488,
+          0.897,
+          0.555,
+          0.293
+        ],
+        "reference_origin": "3-regular MaxCut p=2 literature center, negative-exponent mean-scaled",
+        "scale_mode": "mean",
+        "train_mean_expected_cut": 70.65201407294201
+      }
+    }
+  },
+  "stage_name": "pilot_n20"
+}

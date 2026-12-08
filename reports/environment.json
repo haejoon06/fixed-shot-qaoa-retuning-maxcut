@@ -1,0 +1,46 @@
+{
+  "cpu_logical_count": 32,
+  "machine": "AMD64",
+  "nvidia_gpus": [
+    {
+      "driver_version": "610.88",
+      "index": 0,
+      "memory_total": "12288 MiB",
+      "name": "NVIDIA GeForce RTX 3080 Ti"
+    },
+    {
+      "driver_version": "610.88",
+      "index": 1,
+      "memory_total": "12288 MiB",
+      "name": "NVIDIA GeForce RTX 3080 Ti"
+    }
+  ],
+  "packages": {
+    "matplotlib": "3.10.9",
+    "networkx": "3.6.1",
+    "numba": "0.65.1",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "pennylane": "0.44.1",
+    "qiskit": "2.4.1",
+    "qiskit_aer": "0.17.2",
+    "scipy": "1.17.1",
+    "seaborn": "0.13.2",
+    "torch": "2.5.1+cu124"
+  },
+  "platform": "Windows-10-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 8 Stepping 2, AuthenticAMD",
+  "python_executable": "C:\\Users\\Admin Riset\\miniconda3\\envs\\quantum_env\\python.exe",
+  "python_version": "3.11.15 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:12:15) [MSC v.1942 64 bit (AMD64)]",
+  "qiskit_aer_devices": [
+    "CPU"
+  ],
+  "ram_total_gb": 127.85,
+  "timestamp": "2026-12-07T19:32:07+0700",
+  "torch_cuda_available": true,
+  "torch_cuda_device_count": 2,
+  "torch_cuda_devices": [
+    "NVIDIA GeForce RTX 3080 Ti",
+    "NVIDIA GeForce RTX 3080 Ti"
+  ]
+}

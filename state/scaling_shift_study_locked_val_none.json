@@ -1,0 +1,28 @@
+{
+  "A_val_mean_gap": 0.004592918419883652,
+  "B_val_mean_gap": 0.004261843081523663,
+  "C_val_mean_gap": 0.004087401033334432,
+  "best_B_optimizer": "coord_search",
+  "best_B_tune_fraction": 0.25,
+  "best_C_tau": 0.0,
+  "best_cv_threshold": 0.45346801005396703,
+  "best_fixed_policy": "B_retune",
+  "best_init": "transfer_scaled",
+  "budget": 1024,
+  "depth": 2,
+  "n_nodes": 20,
+  "validation_summary": {
+    "A_by_init": {
+      "transfer_scaled": 0.004592918419883652
+    },
+    "B_by_cfg": {
+      "tf=0.25_opt=cobyla": 0.005060943629429809,
+      "tf=0.25_opt=coord_search": 0.004261843081523663
+    },
+    "C_by_tau": {
+      "0.0": 0.004087401033334432,
+      "1.0": 0.004818648448792373,
+      "2.0": 0.004972749918683317
+    }
+  }
+}

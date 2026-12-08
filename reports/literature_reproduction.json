@@ -1,0 +1,102 @@
+{
+  "comm_physics_2025_16node_hamiltonian_crosscheck": {
+    "doi": "10.1038/s42005-025-02423-4",
+    "max_abs_probability_diff_vs_qiskit": 4.336808689942018e-18,
+    "n_nodes": 16,
+    "passed_atol_1e_11": true
+  },
+  "device": "cuda:0",
+  "elapsed_seconds": 12.12,
+  "hao_2025_cobyla_reproduction": {
+    "batch_size": 16,
+    "budget": 1024,
+    "modifications_from_original": "Fixed total shot budget B=1024 (256 tuning shots + 768 final shots); all tuning shots are eligible for best-cut tracking rather than discarded.",
+    "optimizer": "COBYLA",
+    "results": [
+      {
+        "best_cut_gap_A_pct": 0.0,
+        "best_cut_gap_B_pct": 0.0,
+        "expected_ratio_cobyla_tuned": 0.8577750775102297,
+        "expected_ratio_gain": 0.0146817424664622,
+        "expected_ratio_transfer": 0.8430933350437675,
+        "graph_id": "hao_0",
+        "optimal_cut": 168.1642
+      },
+      {
+        "best_cut_gap_A_pct": 0.0,
+        "best_cut_gap_B_pct": 0.0,
+        "expected_ratio_cobyla_tuned": 0.8363600116611046,
+        "expected_ratio_gain": 0.020119991727046635,
+        "expected_ratio_transfer": 0.816240019934058,
+        "graph_id": "hao_1",
+        "optimal_cut": 203.4719
+      },
+      {
+        "best_cut_gap_A_pct": 0.0,
+        "best_cut_gap_B_pct": 0.0,
+        "expected_ratio_cobyla_tuned": 0.7496405171962324,
+        "expected_ratio_gain": 0.001312342219124367,
+        "expected_ratio_transfer": 0.748328174977108,
+        "graph_id": "hao_2",
+        "optimal_cut": 229.8182
+      },
+      {
+        "best_cut_gap_A_pct": 1.9884518159166449,
+        "best_cut_gap_B_pct": 2.0549636072190585,
+        "expected_ratio_cobyla_tuned": 0.8442937597121821,
+        "expected_ratio_gain": 0.005167916857449519,
+        "expected_ratio_transfer": 0.8391258428547326,
+        "graph_id": "hao_3",
+        "optimal_cut": 386.84869999999995
+      },
+      {
+        "best_cut_gap_A_pct": 0.0,
+        "best_cut_gap_B_pct": 0.0,
+        "expected_ratio_cobyla_tuned": 0.8050008926532434,
+        "expected_ratio_gain": 0.0027832190763081317,
+        "expected_ratio_transfer": 0.8022176735769353,
+        "graph_id": "hao_4",
+        "optimal_cut": 144.4923
+      }
+    ],
+    "tune_fraction": 0.25
+  },
+  "hao_repo": {
+    "cloned": true,
+    "commit": "64cf26a84af79393812dec9060374c9a82975f6c",
+    "path": "D:\\Quantum\\article13_qaoa_retuning\\references\\hao_2025",
+    "url": "https://github.com/jpmorganchase/End-to-End_Protocol_for_High-Quality_QAOA_Parameters.git"
+  },
+  "shaydulin_2023_rescaling_reproduction": {
+    "depth": 2,
+    "n_nodes": 16,
+    "n_test_topologies": 10,
+    "results": [
+      {
+        "mean_approx_ratio_mean": 0.8412123653370971,
+        "mean_approx_ratio_none": 0.765544420724811,
+        "mean_approx_ratio_rms": 0.8411455956154436,
+        "weight_dist": "source"
+      },
+      {
+        "mean_approx_ratio_mean": 0.7292050071604426,
+        "mean_approx_ratio_none": 0.7225697555393478,
+        "mean_approx_ratio_rms": 0.8241033988797899,
+        "weight_dist": "target_shift"
+      },
+      {
+        "mean_approx_ratio_mean": 0.518862381933908,
+        "mean_approx_ratio_none": 0.23842521988266507,
+        "mean_approx_ratio_rms": 0.7882418283438689,
+        "weight_dist": "heavy_tail_shift"
+      },
+      {
+        "mean_approx_ratio_mean": 0.7484321339799422,
+        "mean_approx_ratio_none": 0.573771222267582,
+        "mean_approx_ratio_rms": 0.8138953142198512,
+        "weight_dist": "scale_and_heavy_shift"
+      }
+    ]
+  },
+  "timestamp": "2026-12-07T19:31:52+0700"
+}

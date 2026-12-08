@@ -1,0 +1,182 @@
+{
+  "figures_dir": "D:\\Quantum\\article13_qaoa_retuning\\artifacts\\figures\\confirmation",
+  "locked_validation_summary": {
+    "n20_p2_B1024": {
+      "A_val_mean_gap": 6.25e-05,
+      "B_val_mean_gap": 0.0,
+      "C_val_mean_gap": 0.0,
+      "best_B_optimizer": "coord_search",
+      "best_B_tune_fraction": 0.25,
+      "best_C_tau": 2.0,
+      "best_cv_threshold": 0.4413777493299069,
+      "best_fixed_policy": "B_retune",
+      "best_init": "transfer_scaled",
+      "budget": 1024,
+      "depth": 2,
+      "n_nodes": 20,
+      "validation_summary": {
+        "A_by_init": {
+          "linear_ramp": 6.25e-05,
+          "transfer_scaled": 6.25e-05
+        },
+        "B_by_cfg": {
+          "tf=0.25_opt=cobyla": 0.00031311687509312866,
+          "tf=0.25_opt=coord_search": 0.0,
+          "tf=0.5_opt=cobyla": 5.882352941176471e-05,
+          "tf=0.5_opt=coord_search": 0.00018518518518518518
+        },
+        "C_by_tau": {
+          "0.0": 0.0,
+          "1.0": 0.0,
+          "2.0": 0.0
+        }
+      }
+    }
+  },
+  "paired_effects": [
+    {
+      "baseline_policy": "B_retune",
+      "candidate_policy": "C_adaptive",
+      "ci_high_pp": 0.054296969929524326,
+      "ci_low_pp": 0.003968253968253968,
+      "frac_topologies_improved": 0.06666666666666667,
+      "half_width_pp": 0.02516435798063518,
+      "is_primary_fixed_comparison": false,
+      "mean_diff_pp": 0.02551002136014223,
+      "n_topologies": 60,
+      "regime": "n20_p2_B1024",
+      "std_topology_diff_pp": 0.10204700590805049,
+      "weight_dist": "source"
+    },
+    {
+      "baseline_policy": "A_transfer",
+      "candidate_policy": "C_adaptive",
+      "ci_high_pp": 0.01176470588235294,
+      "ci_low_pp": 0.0,
+      "frac_topologies_improved": 0.016666666666666666,
+      "half_width_pp": 0.00588235294117647,
+      "is_primary_fixed_comparison": false,
+      "mean_diff_pp": 0.00392156862745098,
+      "n_topologies": 60,
+      "regime": "n20_p2_B1024",
+      "std_topology_diff_pp": 0.03037633997025425,
+      "weight_dist": "source"
+    },
+    {
+      "baseline_policy": "D_probe_reuse",
+      "candidate_policy": "C_adaptive",
+      "ci_high_pp": 0.0,
+      "ci_low_pp": 0.0,
+      "frac_topologies_improved": 0.0,
+      "half_width_pp": 0.0,
+      "is_primary_fixed_comparison": false,
+      "mean_diff_pp": 0.0,
+      "n_topologies": 60,
+      "regime": "n20_p2_B1024",
+      "std_topology_diff_pp": 0.0,
+      "weight_dist": "source"
+    },
+    {
+      "baseline_policy": "D_probe_retune",
+      "candidate_policy": "C_adaptive",
+      "ci_high_pp": 0.020788309148914275,
+      "ci_low_pp": 0.0,
+      "frac_topologies_improved": 0.03333333333333333,
+      "half_width_pp": 0.010394154574457137,
+      "is_primary_fixed_comparison": false,
+      "mean_diff_pp": 0.008284449933106926,
+      "n_topologies": 60,
+      "regime": "n20_p2_B1024",
+      "std_topology_diff_pp": 0.04499769599039106,
+      "weight_dist": "source"
+    },
+    {
+      "baseline_policy": "C_feature_selector",
+      "candidate_policy": "C_adaptive",
+      "ci_high_pp": 0.0,
+      "ci_low_pp": 0.0,
+      "frac_topologies_improved": 0.0,
+      "half_width_pp": 0.0,
+      "is_primary_fixed_comparison": false,
+      "mean_diff_pp": 0.0,
+      "n_topologies": 60,
+      "regime": "n20_p2_B1024",
+      "std_topology_diff_pp": 0.0,
+      "weight_dist": "source"
+    },
+    {
+      "baseline_policy": "B_retune",
+      "candidate_policy": "C_adaptive",
+      "ci_high_pp": 0.10741827164878728,
+      "ci_low_pp": -0.1186649614254017,
+      "frac_topologies_improved": 0.35,
+      "half_width_pp": 0.11304161653709449,
+      "is_primary_fixed_comparison": true,
+      "mean_diff_pp": -0.007184010208245477,
+      "n_topologies": 60,
+      "regime": "n20_p2_B1024",
+      "std_topology_diff_pp": 0.452639506095382,
+      "weight_dist": "target_shift"
+    },
+    {
+      "baseline_policy": "A_transfer",
+      "candidate_policy": "C_adaptive",
+      "ci_high_pp": 0.08957117246342229,
+      "ci_low_pp": -0.09103398497535797,
+      "frac_topologies_improved": 0.3,
+      "half_width_pp": 0.09030257871939013,
+      "is_primary_fixed_comparison": false,
+      "mean_diff_pp": -0.0015018351598514743,
+      "n_topologies": 60,
+      "regime": "n20_p2_B1024",
+      "std_topology_diff_pp": 0.3627562814085186,
+      "weight_dist": "target_shift"
+    },
+    {
+      "baseline_policy": "D_probe_reuse",
+      "candidate_policy": "C_adaptive",
+      "ci_high_pp": 0.06074306112043627,
+      "ci_low_pp": -0.08209124122205641,
+      "frac_topologies_improved": 0.25,
+      "half_width_pp": 0.07141715117124633,
+      "is_primary_fixed_comparison": false,
+      "mean_diff_pp": -0.010858406963402989,
+      "n_topologies": 60,
+      "regime": "n20_p2_B1024",
+      "std_topology_diff_pp": 0.2848221917885653,
+      "weight_dist": "target_shift"
+    },
+    {
+      "baseline_policy": "D_probe_retune",
+      "candidate_policy": "C_adaptive",
+      "ci_high_pp": 0.0853790029988286,
+      "ci_low_pp": -0.13342193687845708,
+      "frac_topologies_improved": 0.31666666666666665,
+      "half_width_pp": 0.10940046993864283,
+      "is_primary_fixed_comparison": false,
+      "mean_diff_pp": -0.024065574288879562,
+      "n_topologies": 60,
+      "regime": "n20_p2_B1024",
+      "std_topology_diff_pp": 0.438808056273942,
+      "weight_dist": "target_shift"
+    },
+    {
+      "baseline_policy": "C_feature_selector",
+      "candidate_policy": "C_adaptive",
+      "ci_high_pp": -0.011142969926753246,
+      "ci_low_pp": -0.23419183107191763,
+      "frac_topologies_improved": 0.26666666666666666,
+      "half_width_pp": 0.11152443057258218,
+      "is_primary_fixed_comparison": false,
+      "mean_diff_pp": -0.11622711390441741,
+      "n_topologies": 60,
+      "regime": "n20_p2_B1024",
+      "std_topology_diff_pp": 0.44601497222632314,
+      "weight_dist": "target_shift"
+    }
+  ],
+  "shot_conservation_all_quantum_ok": true,
+  "stage_name": "confirmation",
+  "tables_dir": "D:\\Quantum\\article13_qaoa_retuning\\artifacts\\tables\\confirmation",
+  "total_test_runs": 5400
+}

@@ -1,0 +1,14 @@
+{
+  "completed_tasks": 648,
+  "completed_this_session": 648,
+  "device_completed_counts": {
+    "cuda:0": 318,
+    "cuda:1": 330
+  },
+  "elapsed_seconds": 34.6,
+  "pending_tasks": 0,
+  "stage": "pilot_n20:test",
+  "status": "COMPLETE",
+  "total_tasks": 648,
+  "updated_at": "2026-12-07T15:46:26+0700"
+}

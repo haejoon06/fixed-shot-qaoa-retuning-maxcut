@@ -1,0 +1,14 @@
+{
+  "completed_tasks": 15300,
+  "completed_this_session": 15300,
+  "device_completed_counts": {
+    "cuda:0": 7641,
+    "cuda:1": 7659
+  },
+  "elapsed_seconds": 638.29,
+  "pending_tasks": 0,
+  "stage": "scaling_shift_study:test",
+  "status": "COMPLETE",
+  "total_tasks": 15300,
+  "updated_at": "2026-12-07T19:48:14+0700"
+}

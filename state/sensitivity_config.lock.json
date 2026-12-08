@@ -1,0 +1,86 @@
+{
+  "config": {
+    "dataset": {
+      "master_seed": 139000,
+      "optional_n20_size": 20,
+      "sizes": [
+        12,
+        16,
+        20
+      ],
+      "splits": {
+        "test": {
+          "count_per_size": 30,
+          "weight_dists": [
+            "source",
+            "target_shift"
+          ]
+        },
+        "train": {
+          "count_per_size": 24,
+          "weight_dists": [
+            "source"
+          ]
+        },
+        "validation": {
+          "count_per_size": 24,
+          "weight_dists": [
+            "source"
+          ]
+        }
+      }
+    },
+    "description": "Section 3 & 7 sensitivity analyses: 12 nodes (256/1024/4096), 16 nodes (256/4096), optional 20 nodes (--include-n20), and separate 2% readout-error run.",
+    "experiment": {
+      "budgets_by_size": {
+        "12": [
+          256,
+          1024,
+          4096
+        ],
+        "16": [
+          256,
+          4096
+        ],
+        "20": [
+          1024
+        ]
+      },
+      "compare_linear_ramp": false,
+      "depths": [
+        2
+      ],
+      "probe_step_rad": 0.1,
+      "readout_error": 0.0,
+      "readout_sensitivity_error": 0.02,
+      "refine_batch_size": 16,
+      "replicates": 3,
+      "scale_mode": "mean",
+      "test_policies": [
+        "A_transfer",
+        "B_retune",
+        "C_adaptive",
+        "D_probe_reuse",
+        "D_probe_retune",
+        "C_feature_selector",
+        "E_uniform"
+      ],
+      "validation_optimizers": [
+        "cobyla",
+        "coord_search"
+      ],
+      "validation_taus": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "validation_tune_fractions": [
+        0.25,
+        0.5
+      ]
+    },
+    "stage_name": "sensitivity"
+  },
+  "config_hash": "e573bdef115fb77d9a95c0ed83ab193c0ffc8410c6bc55ef7b44702897582568",
+  "stage_name": "sensitivity"
+}

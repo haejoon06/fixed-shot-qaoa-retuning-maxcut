@@ -1,0 +1,37 @@
+{
+  "stage_name": "pilot",
+  "description": "Section 3 & 7 seven-day pilot: 12 and 16 nodes, depths 1 and 2, budgets 256 and 1024, 12 topologies per size, 3 replicates.",
+  "dataset": {
+    "master_seed": 130700,
+    "sizes": [12, 16],
+    "splits": {
+      "train": { "count_per_size": 12, "weight_dists": ["source"] },
+      "validation": { "count_per_size": 12, "weight_dists": ["source"] },
+      "test": { "count_per_size": 12, "weight_dists": ["source", "target_shift"] }
+    }
+  },
+  "experiment": {
+    "depths": [1, 2],
+    "budgets": [256, 1024],
+    "replicates": 3,
+    "scale_mode": "mean",
+    "probe_step_rad": 0.1,
+    "compare_linear_ramp": true,
+    "validation_tune_fractions": [0.25, 0.50],
+    "validation_optimizers": ["cobyla", "coord_search"],
+    "validation_taus": [0.0, 1.0, 2.0],
+    "refine_batch_size": 16,
+    "readout_error": 0.0,
+    "test_policies": [
+      "A_transfer",
+      "B_retune",
+      "C_adaptive",
+      "D_probe_reuse",
+      "D_probe_retune",
+      "C_feature_selector",
+      "E_uniform",
+      "E_local_search_1x",
+      "E_local_search_4x"
+    ]
+  }
+}

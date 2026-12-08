@@ -1,0 +1,11 @@
+n_topologies,baseline_policy,candidate_policy,mean_diff_pp,ci_low_pp,ci_high_pp,half_width_pp,std_topology_diff_pp,frac_topologies_improved,regime,weight_dist,is_primary_fixed_comparison
+12,A_transfer,C_adaptive,0.0,0.0,0.0,0.0,0.0,0.0,n20_p2_B1024,source,False
+12,B_retune,C_adaptive,0.0,0.0,0.0,0.0,0.0,0.0,n20_p2_B1024,source,False
+12,D_probe_reuse,C_adaptive,0.0,0.0,0.0,0.0,0.0,0.0,n20_p2_B1024,source,False
+12,D_probe_retune,C_adaptive,0.0,0.0,0.0,0.0,0.0,0.0,n20_p2_B1024,source,False
+12,C_feature_selector,C_adaptive,0.0,0.0,0.0,0.0,0.0,0.0,n20_p2_B1024,source,False
+12,A_transfer,C_adaptive,0.09084551908825707,-0.2329559808952232,0.4045231867531433,0.31873958382418327,0.588581067789039,0.4166666666666667,n20_p2_B1024,target_shift,True
+12,B_retune,C_adaptive,-0.14118877509292974,-0.4252724522243832,0.07309941520467836,0.2491859337145308,0.4742919283925934,0.16666666666666666,n20_p2_B1024,target_shift,False
+12,D_probe_reuse,C_adaptive,0.09926593259926596,-0.06616786277803223,0.2551562862297326,0.1606620745038824,0.30111844333750376,0.3333333333333333,n20_p2_B1024,target_shift,False
+12,D_probe_retune,C_adaptive,0.055230669265757,-0.09416195856873821,0.2029713329148358,0.14856664574178702,0.2737702489245109,0.25,n20_p2_B1024,target_shift,False
+12,C_feature_selector,C_adaptive,0.04389971422490472,-0.25346335422954874,0.3145809832904281,0.2840221687599884,0.5245251274326395,0.3333333333333333,n20_p2_B1024,target_shift,False

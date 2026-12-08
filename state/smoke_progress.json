@@ -1,0 +1,9 @@
+{
+  "backend": "hybrid",
+  "completed_tasks": 432,
+  "pending_tasks": 0,
+  "stage": "smoke:test",
+  "status": "COMPLETE",
+  "total_tasks": 432,
+  "updated_at": "2026-12-06T22:12:13+0700"
+}

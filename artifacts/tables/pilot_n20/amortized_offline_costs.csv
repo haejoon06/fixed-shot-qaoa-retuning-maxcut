@@ -1,0 +1,4 @@
+entry,horizon_H,offline_graph_evals_total,amortized_offline_evals_per_graph,offline_wall_seconds_total,amortized_offline_seconds_per_graph
+n20_p2,1,1056,1056.0,11.470841799979098,11.470841799979098
+n20_p2,10,1056,105.6,11.470841799979098,1.14708417999791
+n20_p2,100,1056,10.56,11.470841799979098,0.11470841799979098

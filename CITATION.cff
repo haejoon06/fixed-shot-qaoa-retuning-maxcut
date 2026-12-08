@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark dataset, please cite it as below."
+title: "When Is It Worth Retuning QAOA? A Fixed-Shot Benchmark for Weighted MaxCut Under Weight Distribution Shift"
+type: software
+version: 1.0.0
+date-released: 2026-12-08
+license: MIT
+repository-code: "https://github.com/haejoon06/fixed-shot-qaoa-retuning-maxcut"
+authors:
+  - family-names: Juanda
+    given-names: Fajri Yanuar Shiddiq
+    email: fajriyanuar1@gmail.com
+    orcid: "https://orcid.org/0009-0007-8894-0265"
+    affiliation: "Universitas Buana Perjuangan Karawang"
+  - family-names: Baihaqi
+    given-names: Kiki Ahmad
+    orcid: "https://orcid.org/0000-0002-2430-9235"
+    affiliation: "Universitas Buana Perjuangan Karawang"
+keywords:
+  - QAOA
+  - weighted MaxCut
+  - parameter transfer
+  - finite-shot budgeting
+  - weight distribution shift
+  - RMS scaling
+  - quantum optimization

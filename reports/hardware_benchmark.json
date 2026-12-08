@@ -1,0 +1,127 @@
+{
+  "benchmarks": [
+    {
+      "batch16_per_eval_ms": 0.596,
+      "batch16_total_ms": 9.532,
+      "depth": 2,
+      "device": "cpu",
+      "n_nodes": 12,
+      "single_eval_ms": 1.983
+    },
+    {
+      "batch16_per_eval_ms": 0.305,
+      "batch16_total_ms": 4.873,
+      "depth": 2,
+      "device": "cuda:0",
+      "n_nodes": 12,
+      "single_eval_ms": 3.791
+    },
+    {
+      "batch16_per_eval_ms": 0.285,
+      "batch16_total_ms": 4.556,
+      "depth": 2,
+      "device": "cuda:1",
+      "n_nodes": 12,
+      "single_eval_ms": 4.217
+    },
+    {
+      "batch16_per_eval_ms": 7.144,
+      "batch16_total_ms": 114.31,
+      "depth": 2,
+      "device": "cpu",
+      "n_nodes": 16,
+      "single_eval_ms": 9.737
+    },
+    {
+      "batch16_per_eval_ms": 0.52,
+      "batch16_total_ms": 8.321,
+      "depth": 2,
+      "device": "cuda:0",
+      "n_nodes": 16,
+      "single_eval_ms": 5.316
+    },
+    {
+      "batch16_per_eval_ms": 0.517,
+      "batch16_total_ms": 8.269,
+      "depth": 2,
+      "device": "cuda:1",
+      "n_nodes": 16,
+      "single_eval_ms": 5.342
+    },
+    {
+      "batch16_per_eval_ms": 310.155,
+      "batch16_total_ms": 4962.48,
+      "depth": 2,
+      "device": "cpu",
+      "n_nodes": 20,
+      "single_eval_ms": 140.392
+    },
+    {
+      "batch16_per_eval_ms": 8.714,
+      "batch16_total_ms": 139.429,
+      "depth": 2,
+      "device": "cuda:0",
+      "n_nodes": 20,
+      "single_eval_ms": 13.708
+    },
+    {
+      "batch16_per_eval_ms": 8.425,
+      "batch16_total_ms": 134.799,
+      "depth": 2,
+      "device": "cuda:1",
+      "n_nodes": 20,
+      "single_eval_ms": 13.25
+    }
+  ],
+  "environment": {
+    "cpu_logical_count": 32,
+    "machine": "AMD64",
+    "nvidia_gpus": [
+      {
+        "driver_version": "610.88",
+        "index": 0,
+        "memory_total": "12288 MiB",
+        "name": "NVIDIA GeForce RTX 3080 Ti"
+      },
+      {
+        "driver_version": "610.88",
+        "index": 1,
+        "memory_total": "12288 MiB",
+        "name": "NVIDIA GeForce RTX 3080 Ti"
+      }
+    ],
+    "packages": {
+      "matplotlib": "3.10.9",
+      "networkx": "3.6.1",
+      "numba": "0.65.1",
+      "numpy": "2.4.6",
+      "pandas": "3.0.3",
+      "pennylane": "0.44.1",
+      "qiskit": "2.4.1",
+      "qiskit_aer": "0.17.2",
+      "scipy": "1.17.1",
+      "seaborn": "0.13.2",
+      "torch": "2.5.1+cu124"
+    },
+    "platform": "Windows-10-10.0.26200-SP0",
+    "processor": "AMD64 Family 25 Model 8 Stepping 2, AuthenticAMD",
+    "python_executable": "C:\\Users\\Admin Riset\\miniconda3\\envs\\quantum_env\\python.exe",
+    "python_version": "3.11.15 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:12:15) [MSC v.1942 64 bit (AMD64)]",
+    "qiskit_aer_devices": [
+      "CPU"
+    ],
+    "ram_total_gb": 127.85,
+    "timestamp": "2026-12-06T22:11:20+0700",
+    "torch_cuda_available": true,
+    "torch_cuda_device_count": 2,
+    "torch_cuda_devices": [
+      "NVIDIA GeForce RTX 3080 Ti",
+      "NVIDIA GeForce RTX 3080 Ti"
+    ]
+  },
+  "recommended_hybrid_policy": {
+    "n_12": "Multi-process CPU workers (Threadripper PRO 5955WX) \u2014 faster than CUDA kernel launch overhead.",
+    "n_16": "Hybrid pool: 2x RTX 3080 Ti (cuda:0, cuda:1) + Threadripper CPU workers simultaneously.",
+    "n_20": "Dedicated 2x RTX 3080 Ti (cuda:0, cuda:1) \u2014 >13x speedup over single-thread CPU."
+  }
+}

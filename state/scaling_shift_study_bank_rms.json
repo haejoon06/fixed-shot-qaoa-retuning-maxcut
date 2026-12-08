@@ -1,0 +1,97 @@
+{
+  "bank_hash": "28b86dea20e5391c7f15ddc58ed9ef67b9790d0a4ddc7c6f6b2aece0c2c3ad49",
+  "scale_mode": "rms",
+  "transfer_scaled": {
+    "angles": [
+      0.4774075233175565,
+      0.8780757744919137,
+      0.5212847968060307,
+      0.281038389346419
+    ],
+    "betas": [
+      0.5212847968060307,
+      0.281038389346419
+    ],
+    "depth": 2,
+    "gammas": [
+      0.4774075233175565,
+      0.8780757744919137
+    ],
+    "init_name": "transfer_scaled",
+    "offline_graph_evals": 2400,
+    "offline_simulator_evals": 80,
+    "offline_wall_seconds": 25.621535500045866,
+    "perturbation": {
+      "all_candidate_scores": [
+        {
+          "coord": 0,
+          "mean_expected_cut": 68.84286146301217,
+          "sign": 1.0
+        },
+        {
+          "coord": 0,
+          "mean_expected_cut": 68.83429770780076,
+          "sign": -1.0
+        },
+        {
+          "coord": 1,
+          "mean_expected_cut": 68.91255927180613,
+          "sign": 1.0
+        },
+        {
+          "coord": 1,
+          "mean_expected_cut": 68.94189083708096,
+          "sign": -1.0
+        },
+        {
+          "coord": 2,
+          "mean_expected_cut": 68.25374057488504,
+          "sign": 1.0
+        },
+        {
+          "coord": 2,
+          "mean_expected_cut": 68.24732410597117,
+          "sign": -1.0
+        },
+        {
+          "coord": 3,
+          "mean_expected_cut": 68.05547171037524,
+          "sign": 1.0
+        },
+        {
+          "coord": 3,
+          "mean_expected_cut": 68.05419505220102,
+          "sign": -1.0
+        }
+      ],
+      "candidate_angles": [
+        0.4774075233175565,
+        0.7780757744919137,
+        0.5212847968060307,
+        0.281038389346419
+      ],
+      "coord_index": 1,
+      "delta": [
+        0.0,
+        -0.1,
+        0.0,
+        0.0
+      ],
+      "offline_graph_evals": 240,
+      "offline_simulator_evals": 8,
+      "offline_wall_seconds": 2.1050825000274926,
+      "sign": -1.0,
+      "step_rad": 0.1,
+      "train_mean_expected_cut": 68.94189083708096
+    },
+    "reference_angles": [
+      0.488,
+      0.897,
+      0.555,
+      0.293
+    ],
+    "reference_origin": "3-regular MaxCut p=2 literature center, negative-exponent mean-scaled",
+    "scale_mode": "rms",
+    "train_mean_expected_cut": 69.3895388568629
+  }
+}

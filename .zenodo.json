@@ -1,0 +1,28 @@
+{
+  "title": "When Is It Worth Retuning QAOA? A Fixed-Shot Benchmark for Weighted MaxCut Under Weight Distribution Shift",
+  "upload_type": "software",
+  "description": "Preregistered, zero-leakage fixed-shot benchmark for weighted MaxCut QAOA parameter transfer versus per-instance angle retuning under edge-weight distribution shift, including split-isolated 3-regular graph manifests, atomic shot accounting, 240 exact per-graph 20-qubit QAOA oracles, 39 CrossRef-verified references (2021-2026), draw.io architecture diagrams, SVG/300 DPI figures, and reproducible Jupyter notebooks.",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Juanda, Fajri Yanuar Shiddiq",
+      "affiliation": "Informatics Engineering Study Program, Faculty of Computer Science, Universitas Buana Perjuangan Karawang",
+      "orcid": "0009-0007-8894-0265"
+    },
+    {
+      "name": "Baihaqi, Kiki Ahmad",
+      "affiliation": "Informatics Engineering Study Program, Faculty of Computer Science, Universitas Buana Perjuangan Karawang",
+      "orcid": "0000-0002-2430-9235"
+    }
+  ],
+  "keywords": [
+    "QAOA",
+    "weighted MaxCut",
+    "parameter transfer",
+    "finite-shot budgeting",
+    "weight distribution shift",
+    "RMS scaling",
+    "quantum optimization",
+    "ACM Transactions on Quantum Computing"
+  ]
+}
