@@ -340,6 +340,206 @@
     ]
   },
   {
+    "id": "willsch2022gpu",
+    "doi": "10.1016/j.cpc.2022.108411",
+    "year": 2022,
+    "title": "GPU-accelerated simulations of quantum annealing and the quantum approximate optimization algorithm",
+    "journal": "Computer Physics Communications",
+    "volume": "278",
+    "issue": "",
+    "page": "108411",
+    "authors": [
+      {
+        "family": "Willsch",
+        "given": "Dennis"
+      },
+      {
+        "family": "Willsch",
+        "given": "Madita"
+      },
+      {
+        "family": "Jin",
+        "given": "Fengping"
+      },
+      {
+        "family": "Michielsen",
+        "given": "Kristel"
+      },
+      {
+        "family": "De Raedt",
+        "given": "Hans"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Willsch",
+        "given": "Dennis"
+      },
+      {
+        "family": "Willsch",
+        "given": "Madita"
+      },
+      {
+        "family": "Jin",
+        "given": "Fengping"
+      },
+      {
+        "family": "Michielsen",
+        "given": "Kristel"
+      },
+      {
+        "family": "De Raedt",
+        "given": "Hans"
+      }
+    ]
+  },
+  {
+    "id": "brown2026multigpu",
+    "doi": "10.1016/j.cpc.2026.110126",
+    "year": 2026,
+    "title": "Multi-GPU quantum circuit simulation and the impact of network performance",
+    "journal": "Computer Physics Communications",
+    "volume": "324",
+    "issue": "",
+    "page": "110126",
+    "authors": [
+      {
+        "family": "Brown",
+        "given": "W. Michael"
+      },
+      {
+        "family": "Ramesh",
+        "given": "Anurag"
+      },
+      {
+        "family": "Lubinski",
+        "given": "Thomas"
+      },
+      {
+        "family": "Nguyen",
+        "given": "Thien"
+      },
+      {
+        "family": "Bernal Neira",
+        "given": "David E."
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Brown",
+        "given": "W. Michael"
+      },
+      {
+        "family": "Ramesh",
+        "given": "Anurag"
+      },
+      {
+        "family": "Lubinski",
+        "given": "Thomas"
+      },
+      {
+        "family": "Nguyen",
+        "given": "Thien"
+      },
+      {
+        "family": "Bernal Neira",
+        "given": "David E."
+      }
+    ]
+  },
+  {
+    "id": "wu2024bridge",
+    "doi": "10.1016/j.cpc.2024.109117",
+    "year": 2024,
+    "title": "Variational quantum eigenvalue solver algorithm utilizing bridge-inspired quantum circuits and a gradient filter module",
+    "journal": "Computer Physics Communications",
+    "volume": "298",
+    "issue": "",
+    "page": "109117",
+    "authors": [
+      {
+        "family": "Wu",
+        "given": "Guojian"
+      },
+      {
+        "family": "Huang",
+        "given": "Dejian"
+      },
+      {
+        "family": "Shuang",
+        "given": "Feng"
+      },
+      {
+        "family": "Gao",
+        "given": "Fang"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Wu",
+        "given": "Guojian"
+      },
+      {
+        "family": "Huang",
+        "given": "Dejian"
+      },
+      {
+        "family": "Shuang",
+        "given": "Feng"
+      },
+      {
+        "family": "Gao",
+        "given": "Fang"
+      }
+    ]
+  },
+  {
+    "id": "xu2024mpsvqe",
+    "doi": "10.1016/j.cpc.2023.108897",
+    "year": 2024,
+    "title": "MPS-VQE: A variational quantum computational chemistry simulator with matrix product states",
+    "journal": "Computer Physics Communications",
+    "volume": "294",
+    "issue": "",
+    "page": "108897",
+    "authors": [
+      {
+        "family": "Xu",
+        "given": "Zhiqian"
+      },
+      {
+        "family": "Fan",
+        "given": "Yi"
+      },
+      {
+        "family": "Guo",
+        "given": "Chu"
+      },
+      {
+        "family": "Shang",
+        "given": "Honghui"
+      }
+    ],
+    "csl_authors": [
+      {
+        "family": "Xu",
+        "given": "Zhiqian"
+      },
+      {
+        "family": "Fan",
+        "given": "Yi"
+      },
+      {
+        "family": "Guo",
+        "given": "Chu"
+      },
+      {
+        "family": "Shang",
+        "given": "Honghui"
+      }
+    ]
+  },
+  {
     "id": "hao2025endtoend",
     "doi": "10.1103/24gg-7p8z",
     "year": 2025,

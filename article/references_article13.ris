@@ -97,6 +97,64 @@ UR  - https://doi.org/10.1145/3549554
 ER  -
 
 TY  - JOUR
+AU  - Willsch, Dennis
+AU  - Willsch, Madita
+AU  - Jin, Fengping
+AU  - Michielsen, Kristel
+AU  - De Raedt, Hans
+PY  - 2022
+TI  - GPU-accelerated simulations of quantum annealing and the quantum approximate optimization algorithm
+JO  - Computer Physics Communications
+VL  - 278
+SP  - 108411
+DO  - 10.1016/j.cpc.2022.108411
+UR  - https://doi.org/10.1016/j.cpc.2022.108411
+ER  -
+
+TY  - JOUR
+AU  - Brown, W. Michael
+AU  - Ramesh, Anurag
+AU  - Lubinski, Thomas
+AU  - Nguyen, Thien
+AU  - Bernal Neira, David E.
+PY  - 2026
+TI  - Multi-GPU quantum circuit simulation and the impact of network performance
+JO  - Computer Physics Communications
+VL  - 324
+SP  - 110126
+DO  - 10.1016/j.cpc.2026.110126
+UR  - https://doi.org/10.1016/j.cpc.2026.110126
+ER  -
+
+TY  - JOUR
+AU  - Wu, Guojian
+AU  - Huang, Dejian
+AU  - Shuang, Feng
+AU  - Gao, Fang
+PY  - 2024
+TI  - Variational quantum eigenvalue solver algorithm utilizing bridge-inspired quantum circuits and a gradient filter module
+JO  - Computer Physics Communications
+VL  - 298
+SP  - 109117
+DO  - 10.1016/j.cpc.2024.109117
+UR  - https://doi.org/10.1016/j.cpc.2024.109117
+ER  -
+
+TY  - JOUR
+AU  - Xu, Zhiqian
+AU  - Fan, Yi
+AU  - Guo, Chu
+AU  - Shang, Honghui
+PY  - 2024
+TI  - MPS-VQE: A variational quantum computational chemistry simulator with matrix product states
+JO  - Computer Physics Communications
+VL  - 294
+SP  - 108897
+DO  - 10.1016/j.cpc.2023.108897
+UR  - https://doi.org/10.1016/j.cpc.2023.108897
+ER  -
+
+TY  - JOUR
 AU  - Hao, Tianyi
 AU  - He, Zichang
 AU  - Shaydulin, Ruslan

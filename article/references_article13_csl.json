@@ -242,6 +242,150 @@
     "page": "1-39"
   },
   {
+    "id": "willsch2022gpu",
+    "type": "article-journal",
+    "title": "GPU-accelerated simulations of quantum annealing and the quantum approximate optimization algorithm",
+    "container-title": "Computer Physics Communications",
+    "author": [
+      {
+        "family": "Willsch",
+        "given": "Dennis"
+      },
+      {
+        "family": "Willsch",
+        "given": "Madita"
+      },
+      {
+        "family": "Jin",
+        "given": "Fengping"
+      },
+      {
+        "family": "Michielsen",
+        "given": "Kristel"
+      },
+      {
+        "family": "De Raedt",
+        "given": "Hans"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.cpc.2022.108411",
+    "volume": "278",
+    "page": "108411"
+  },
+  {
+    "id": "brown2026multigpu",
+    "type": "article-journal",
+    "title": "Multi-GPU quantum circuit simulation and the impact of network performance",
+    "container-title": "Computer Physics Communications",
+    "author": [
+      {
+        "family": "Brown",
+        "given": "W. Michael"
+      },
+      {
+        "family": "Ramesh",
+        "given": "Anurag"
+      },
+      {
+        "family": "Lubinski",
+        "given": "Thomas"
+      },
+      {
+        "family": "Nguyen",
+        "given": "Thien"
+      },
+      {
+        "family": "Bernal Neira",
+        "given": "David E."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.cpc.2026.110126",
+    "volume": "324",
+    "page": "110126"
+  },
+  {
+    "id": "wu2024bridge",
+    "type": "article-journal",
+    "title": "Variational quantum eigenvalue solver algorithm utilizing bridge-inspired quantum circuits and a gradient filter module",
+    "container-title": "Computer Physics Communications",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "Guojian"
+      },
+      {
+        "family": "Huang",
+        "given": "Dejian"
+      },
+      {
+        "family": "Shuang",
+        "given": "Feng"
+      },
+      {
+        "family": "Gao",
+        "given": "Fang"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.cpc.2024.109117",
+    "volume": "298",
+    "page": "109117"
+  },
+  {
+    "id": "xu2024mpsvqe",
+    "type": "article-journal",
+    "title": "MPS-VQE: A variational quantum computational chemistry simulator with matrix product states",
+    "container-title": "Computer Physics Communications",
+    "author": [
+      {
+        "family": "Xu",
+        "given": "Zhiqian"
+      },
+      {
+        "family": "Fan",
+        "given": "Yi"
+      },
+      {
+        "family": "Guo",
+        "given": "Chu"
+      },
+      {
+        "family": "Shang",
+        "given": "Honghui"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.cpc.2023.108897",
+    "volume": "294",
+    "page": "108897"
+  },
+  {
     "id": "hao2025endtoend",
     "type": "article-journal",
     "title": "End-to-end protocol for high-quality quantum approximate optimization algorithm parameters with few shots",

@@ -126,7 +126,7 @@ def build_drawio_fig1() -> Path:
         _mx_cell("a1", "<b>Exact Per-Graph QAOA Oracles</b><br/>240 depth-2 oracles on dual GPUs<br/>Splits headroom vs. finite-shot tax", 826, 68, 224, 102, box_green),
         _mx_cell("a2", "<b>Topology-Clustered Bootstrap</b><br/>Averages 5 replicates per graph first<br/>10,000 resamples (CI half-width ≤ 0.14 pp)", 826, 198, 224, 102, box_blue),
         _mx_cell("a3", "<b>Saturation &amp; Tail Diagnostics</b><br/>Exact uniform bound <i>P</i><sub>unif</sub> &amp; E[Cut] vs. best<br/>Amortized offline cost (<i>H</i> = 1, 10, 100)", 826, 328, 224, 102, box_amber),
-        _mx_cell("a4", "<b>Publication Artifacts</b><br/>ACM TQC paper, booktabs tables, 6 SVGs<br/>GitHub repo, 39 refs &amp; 6 notebooks", 826, 458, 224, 76, box_slate),
+        _mx_cell("a4", "<b>Publication Artifacts</b><br/>Manuscript, booktabs tables, 6 SVGs<br/>GitHub repo, 43 refs &amp; 6 notebooks", 826, 458, 224, 76, box_slate),
     ]
 
     v_solid = "edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#475569;strokeWidth=1.5;endArrow=block;endFill=1;"

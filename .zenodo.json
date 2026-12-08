@@ -1,7 +1,7 @@
 {
   "title": "When Is It Worth Retuning QAOA? A Fixed-Shot Benchmark for Weighted MaxCut Under Weight Distribution Shift",
   "upload_type": "software",
-  "description": "Preregistered, zero-leakage fixed-shot benchmark for weighted MaxCut QAOA parameter transfer versus per-instance angle retuning under edge-weight distribution shift, including split-isolated 3-regular graph manifests, atomic shot accounting, 240 exact per-graph 20-qubit QAOA oracles, 39 CrossRef-verified references (2021-2026), draw.io architecture diagrams, SVG/300 DPI figures, and reproducible Jupyter notebooks.",
+  "description": "Preregistered, zero-leakage fixed-shot benchmark for weighted MaxCut QAOA parameter transfer versus per-instance angle retuning under edge-weight distribution shift, including split-isolated 3-regular graph manifests, atomic shot accounting, 240 exact per-graph 20-qubit QAOA oracles, 43 CrossRef-verified references (2021-2026), draw.io architecture diagrams, SVG/300 DPI figures, and reproducible Jupyter notebooks.",
   "license": "MIT",
   "creators": [
     {

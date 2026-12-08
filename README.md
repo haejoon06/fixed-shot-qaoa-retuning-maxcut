@@ -2,7 +2,7 @@
 
 Reproducible code, split-isolated graph manifests, summary CSV ledgers, exact 20-qubit per-graph QAOA oracles, vector figures (SVG + 300 DPI PNG + `draw.io` sources), CrossRef-verified bibliography, Jupyter notebooks, and manuscript deliverables for:
 
-> **Fajri Yanuar Shiddiq Juanda\*, Kiki Ahmad Baihaqi** (2026). *When Is It Worth Retuning QAOA? A Fixed-Shot Benchmark for Weighted MaxCut Under Weight Distribution Shift*. Prepared for *ACM Transactions on Quantum Computing*.  
+> **Fajri Yanuar Shiddiq Juanda\*, Kiki Ahmad Baihaqi** (2026). *When Is It Worth Retuning QAOA? A Fixed-Shot Benchmark for Weighted MaxCut Under Weight Distribution Shift*. Prepared for *Computer Physics Communications* (Elsevier).  
 > \*Corresponding author: `fajriyanuar1@gmail.com` | ORCID: [0009-0007-8894-0265](https://orcid.org/0009-0007-8894-0265) / [0000-0002-2430-9235](https://orcid.org/0000-0002-2430-9235)
 
 ---
@@ -31,7 +31,7 @@ Under a strict total shot budget $B = 1{,}024$ where **every purchased bitstring
 - `tests/` — Unit and Qiskit statevector cross-validation tests (`test_core.py`).
 - `artifacts/` & `reports/` — Aggregated summary CSV tables, oracle decomposition tables, bootstrap CIs, and JSON audit reports.
 - `state/` — Locked angle banks, validation selections, exact 20-qubit oracle tables (`scaling_shift_study_oracles.json`), and stage completion sentinels.
-- `article/` — ACM TQC manuscript (`.docx`, `.pdf`, `.tex`), cover letter, CrossRef-verified bibliography (`.ris`, `.bib`, `.json`), `draw.io` architecture diagrams, and SVG / 300 DPI PNG figures.
+- `article/` — Submission packages (including `elsevier_cpc/` for *Computer Physics Communications* and legacy `ACM_TQC` drafts), CrossRef-verified bibliography (43 refs, 2021–2026), `draw.io` architecture diagrams, and SVG / 300 DPI PNG figures.
 
 *(Note: Raw per-run checkpoint JSON caches in `runs/` are excluded from Git via `.gitignore`; all summary tables and exact oracle ledgers needed to reproduce figures and statistical tests are included in `artifacts/`, `state/`, and `reports/`.)*
 
@@ -43,14 +43,14 @@ Under a strict total shot budget $B = 1{,}024$ where **every purchased bitstring
 # 1. Verify Qiskit-vs-PyTorch statevector parity & CRN invariants (8 tests)
 python -m pytest -v
 
-# 2. Rebuild CrossRef-verified 2021-2026 bibliography (39 references, incl. 6 ACM TQC)
+# 2. Rebuild CrossRef-verified 2021-2026 bibliography (43 references, incl. 4 CPC & 6 ACM TQC)
 python scripts/build_bibliography.py
 
 # 3. Regenerate SVG + 300 DPI PNG figures
 python scripts/build_article_figures.py
 
-# 4. Rebuild ACM TQC manuscript (.docx, .pdf, .tex) & cover letter
-python scripts/build_manuscript_acm.py
+# 4. Rebuild Elsevier Computer Physics Communications submission package
+python scripts/build_manuscript_elsevier_cpc.py
 ```
 
 ---
